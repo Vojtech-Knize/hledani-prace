@@ -128,6 +128,8 @@ button.pri{background:linear-gradient(135deg,#4f46e5,#0ea5e9);border-color:trans
 .tw td button{background:none;border:0;padding:0;text-align:left;color:var(--acc);font-weight:650;border-radius:0}
 .tw a{color:var(--acc)}.tw .mu{color:var(--mut)}
 .tw .tag{display:inline-block}
+.tw.kt th{cursor:default}.tw.kt th,.tw.kt td,.tw.kt th:first-child,.tw.kt td:first-child{white-space:normal;min-width:0;max-width:none;padding:8px 6px}
+.tw.kt .mu{display:block;font-size:11px}
 @media(max-width:560px){.tabs button{font-size:13px;padding:9px 2px}.tw th:first-child,.tw td:first-child{min-width:105px;max-width:125px}}
 </style>
 </head>
@@ -135,7 +137,7 @@ button.pri{background:linear-gradient(135deg,#4f46e5,#0ea5e9);border-color:trans
 <div class="wrap">
   <div class="hero"><div><h1>Hledání práce</h1>
   <div class="sub" id="sync">Načítám…</div></div><svg viewBox="0 0 160 110" aria-hidden="true"><circle cx="128" cy="24" r="14" fill="#fbbf24"/><g fill="#fff" opacity=".28"><rect x="8" y="48" width="22" height="50"/><rect x="34" y="30" width="26" height="68"/><rect x="64" y="56" width="20" height="42"/><rect x="88" y="40" width="24" height="58"/></g><rect x="70" y="62" width="62" height="38" rx="4" fill="#1b2236"/><rect x="75" y="67" width="52" height="28" rx="2" fill="#38bdf8"/><path d="M90 81l6 6 12-13" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M62 100h78l-6 8H68z" fill="#e5e7eb"/><rect x="18" y="74" width="40" height="30" rx="5" fill="#f59e0b"/><path d="M30 74v-6a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v6" fill="none" stroke="#b45309" stroke-width="3"/><rect x="18" y="86" width="40" height="3" fill="#b45309"/><rect x="35" y="84" width="6" height="7" rx="1" fill="#fde68a"/></svg></div>
-  <div class="tabs" id="tabs"><button data-t="apps" class="on">Moje oslovení</button><button data-t="jobs">Inzeráty<b id="newBadge"></b></button><button data-t="search">Hledání</button><button data-t="summary">Summary</button></div>
+  <div class="tabs" id="tabs"><button data-t="apps" class="on">Moje oslovení</button><button data-t="jobs">Inzeráty<b id="newBadge"></b></button><button data-t="search">Hledání</button><button data-t="rounds">Kola</button><button data-t="summary">Summary</button></div>
   <div id="viewApps">
   <div class="stats" id="stats"></div>
   <p class="hint">Klikni na dlaždici a zobrazí se ti ty firmy. Kolo nebo ukončení nastavíš tlačítky přímo na kartě.</p>
@@ -185,6 +187,10 @@ button.pri{background:linear-gradient(135deg,#4f46e5,#0ea5e9);border-color:trans
     <label>Obnovit ze zálohy (vyber soubor nebo vlož text)</label><input type="file" id="bkIn" accept=".json,application/json">
     <textarea id="bkText" rows="3" placeholder="Sem vlož zálohu" style="margin-top:8px"></textarea>
     <div class="act"><button id="bkRestore">Obnovit</button></div><div class="hint" id="bkMsg"></div></div>
+  </div>
+  <div id="viewRounds" hidden>
+    <p class="hint">Firmy, kde právě probíhá výběrové řízení. Klepnutím na název záznam upravíš (kolo, datum, plat).</p>
+    <div class="tw kt" id="kolaBody"></div>
   </div>
   <div id="viewSummary" hidden>
     <p class="hint">Přehled všech firem. Klepnutím na název záznam upravíš (kolo, požadovaný plat, další krok). Řadí se klepnutím na záhlaví sloupce. „Dopis připraven“ znamená, že u inzerátu zatím není zaškrtnuto „Odpověděl jsem“.</p>
@@ -319,7 +325,7 @@ async function remove(id){
 
 /* ---------- render ---------- */
 function render(){
-  renderSummary();
+  renderSummary();renderRounds();
   const q=$('#q').value.toLowerCase(),f=$('#f').value,fc=$('#fc').value,fm=$('#fm').value;
   const open=items.filter(i=>i.status==='open').length;
   const iv=items.filter(i=>reached(i)>=1).length;
@@ -661,7 +667,7 @@ function toChat(t,msg){
   const okm='Zadání je zkopírované. Otevři projekt, začni nový chat a vlož ho (podrž pole, Vložit).';
   if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(()=>bar(okm),()=>{window.prompt('Zkopíruj si zadání:',t);bar('Zadání vlož do nového chatu v projektu.')})}else{window.prompt('Zkopíruj si zadání:',t);bar('Zadání vlož do nového chatu v projektu.')}
 }
-function showTab(t){['apps','jobs','search','summary'].forEach(k=>{$('#view'+k[0].toUpperCase()+k.slice(1)).hidden=k!==t});
+function showTab(t){['apps','jobs','search','rounds','summary'].forEach(k=>{$('#view'+k[0].toUpperCase()+k.slice(1)).hidden=k!==t});
   document.querySelectorAll('#tabs button').forEach(b=>b.classList.toggle('on',b.dataset.t===t));
   $('#add').style.display=t==='apps'?'':'none';renderBackup()}
 function jobCard(j){
@@ -681,7 +687,7 @@ function jobCard(j){
 }
 function renderJobs(){
   const box=$('#jobsBody');if(!box)return;
-  renderSummary();
+  renderSummary();renderRounds();
   const all=allJobs(),S=jobState,act=all.filter(j=>!S.hid[j.id]);
   const actAB=act.filter(j=>j.fit!=='C');
   const nNew=actAB.filter(j=>!S.seen[j.id]&&!j.arch).length,nApp=act.filter(j=>S.applied[j.id]).length,nTodo=actAB.filter(j=>!S.applied[j.id]).length;
@@ -769,6 +775,22 @@ async function initJobs(){
   try{const r2=await fetch('replies.json?'+Date.now(),{cache:'no-store'});if(r2.ok){const d2=await r2.json();REPLIES=d2.replies||[]}}catch(e){}
   renderJobs();renderSearch();
 }
+/* ---------- kola ---------- */
+function renderRounds(){
+  const box=$('#kolaBody');if(!box)return;
+  const ad=new Map(buildSummary().map(r=>[r.key,r.adSal]));
+  const rows=items.filter(i=>(i.status||'open')==='open'&&reached(i)>=1).map(i=>{const n=reached(i),r=(i.rounds||[])[n-1]||{};return{i,n,r,date:r.date||''}})
+    .sort((a,b)=>b.date.localeCompare(a.date)||(a.i.name||'').localeCompare(b.i.name||'','cs'));
+  if(!rows.length){box.innerHTML='<div class="empty">Zatím nikde neprobíhá žádné kolo.</div>';return}
+  const dash='<span class="mu">—</span>';
+  const pay=i=>{const p=[];if(i.payOffered)p.push(`${esc(i.payOffered)}<span class="mu">nabízí firma</span>`);if(+i.salary)p.push(`${money(i.salary)}<span class="mu">požaduji</span>`);
+    const a=ad.get('i:'+i.id);if(!p.length&&a)p.push(`${esc(a)}<span class="mu">v inzerátu</span>`);return p.join('')||dash};
+  box.innerHTML='<table><thead><tr><th>Firma</th><th>Kolo</th><th>Datum posledního kola</th><th>Plat</th></tr></thead><tbody>'+
+    rows.map(({i,n,r,date})=>`<tr><td><button data-kid="${esc(i.id)}">${esc(i.name||'(bez názvu)')}</button></td>
+    <td><span class="tag">${n}. kolo</span>${r.form?`<span class="mu">${r.form==='osobne'?'osobně':'online'}</span>`:''}</td>
+    <td>${date?fmtD(date):dash}</td><td>${pay(i)}</td></tr>`).join('')+'</tbody></table>';
+}
+$('#kolaBody').addEventListener('click',e=>{const b=e.target.closest('[data-kid]');if(b)openForm(items.find(x=>x.id===b.dataset.kid))});
 $('#tabs').onclick=e=>{const t=e.target.closest('[data-t]');if(t)showTab(t.dataset.t)};
 try{const sv=localStorage.getItem('hp_jfit');if(sv&&[...$('#jf').options].some(o=>o.value===sv))$('#jf').value=sv}catch(e){}
 $('#jstats').addEventListener('click',e=>{if(!e.target.closest('[data-app]'))return;$('#js').value=$('#js').value==='app'?'':'app';renderJobs();if($('#js').value==='app')$('#jobsBody').scrollIntoView({behavior:'smooth',block:'start'})});
