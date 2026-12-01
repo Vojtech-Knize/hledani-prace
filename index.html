@@ -183,6 +183,9 @@ button.pri{background:linear-gradient(135deg,#4f46e5,#0ea5e9);border-color:trans
     <div class="note" id="jinfo"></div>
   </div>
   <div id="viewSearch" hidden>
+    <div class="item"><div class="name">Moje dopisy</div>
+    <p class="hint" style="margin:4px 0 8px">Nahraje dopisy ze souboru od Claude. Soubor zůstane jen v aplikaci (a ve tvém soukromém úložišti), na veřejný web se nedostane.</p>
+    <input type="file" id="rpIn" accept=".json,application/json"><div class="hint" id="rpMsg" style="margin-top:8px"></div><details class="rs" id="rpBox"><summary id="rpSum">Uložené dopisy</summary><div id="rpList"></div></details></div>
     <p class="hint">Přednastavená hledání. Tlačítko „Otevřít hledání“ otevře portál rovnou s vyplněnými filtry. Nové inzeráty z nich pak přibývají do záložky Inzeráty.</p>
     <div id="searchBody"></div>
     <button class="pri" id="sAdd">+ Nové hledání</button>
@@ -193,9 +196,6 @@ button.pri{background:linear-gradient(135deg,#4f46e5,#0ea5e9);border-color:trans
     <label>Obnovit ze zálohy (vyber soubor nebo vlož text)</label><input type="file" id="bkIn" accept=".json,application/json">
     <textarea id="bkText" rows="3" placeholder="Sem vlož zálohu" style="margin-top:8px"></textarea>
     <div class="act"><button id="bkRestore">Obnovit</button><button id="bkPre" hidden>Stáhnout stav před aktualizací</button></div><div class="hint" id="bkMsg"></div></div>
-    <div class="item"><div class="name">Moje dopisy</div>
-    <p class="hint" style="margin:4px 0 8px">Nahraje dopisy ze souboru od Claude. Soubor zůstane jen v aplikaci (a ve tvém soukromém úložišti), na veřejný web se nedostane.</p>
-    <input type="file" id="rpIn" accept=".json,application/json"><div class="hint" id="rpMsg" style="margin-top:8px"></div></div>
     <div class="item"><div class="name">Synchronizace telefon a počítač</div>
     <p class="hint" style="margin:4px 0 8px">Soukromé úložiště na tvém webhostingu. Na obou zařízeních zadej stejnou adresu a heslo (aspoň 10 znaků). Začni na telefonu.</p>
     <label>Adresa souboru sync.php</label><input id="syUrl" type="url" placeholder="https://tvoje-domena.cz/hp-sync/sync.php" autocapitalize="off" autocorrect="off">
@@ -352,7 +352,7 @@ async function remove(id){
 
 /* ---------- render ---------- */
 function render(){
-  renderSummary();renderRounds();
+  refreshReplies();renderLetters();renderSummary();renderRounds();
   const q=$('#q').value.toLowerCase(),f=$('#f').value,fc=$('#fc').value,fm=$('#fm').value;
   const open=items.filter(i=>i.status==='open').length;
   const iv=items.filter(i=>reached(i)>=1).length;
@@ -389,7 +389,7 @@ function render(){
       ${i.workmode&&WM[i.workmode]?`<span class="tag ${WM[i.workmode][1]}">${WM[i.workmode][0]}</span>`:''}
       ${i.salary?`<span class="tag">Fix: ${money(i.salary)}</span>`:''}${i.payOffered?`<span class="tag ok">Nabízejí: ${esc(i.payOffered)}</span>`:''}</div>
       <div class="rows">${rounds}${i.contact?`<div><i>Kontakt:</i> ${esc(i.contact)}</div>`:''}${i.note?`<div><i>Poznámka:</i> ${esc(i.note)}</div>`:''}</div>
-      ${replyHtml(replyOf(i.contact))}
+      ${replyHtml(replyFor(i))}
       ${hasRs(i)?`<details class="rs" data-rsd="${i.id}"><summary>Research o firmě</summary><div>${esc(i.research).replace(/\n/g,'<br>')}</div></details>`:`<div class="act"><button data-rs="${i.id}">Doplnit research o firmě</button></div>`}
       ${i.next||i.nextDate?`<div class="next ${late?'late':''}"><b>Další krok:</b> ${esc(i.next)}${i.nextDate?' — '+fmtD(i.nextDate):''}${late?' (po termínu)':''}</div>`:''}
       ${stageBtns(i)}
@@ -637,6 +637,12 @@ const DEFAULT_SEARCHES=[
 function normState(s){s=s||{};return {kind:'jobstate',id:'jobstate',applied:s.applied||{},replied:s.replied||{},fu:s.fu||{},tracked:s.tracked||{},del:s.del||{},seen:s.seen||{},hid:s.hid||{},manual:s.manual||[],gone:s.gone||{},replies:s.replies||{},searches:((s.searches&&s.searches.length)?s.searches:JSON.parse(JSON.stringify(DEFAULT_SEARCHES))).map(x=>+x.salary===80000?{...x,salary:75000}:x)}}
 let jobState=normState((()=>{try{return JSON.parse(localStorage.getItem('hp_jobstate')||'null')}catch(e){return null}})());
 let JOBS=[],REPLIES=[],PUB=[],jobsInfo={updated:'',error:''},sEdit=null;
+/* dopis k firmě: přes inzerát, ze kterého záznam vznikl, jinak přes odkaz v kontaktu */
+function replyFor(i){const id=Object.keys(jobState.tracked).find(k=>jobState.tracked[k]===i.id);const u=((i.contact||'').match(/https?:\/\/\S+/)||[''])[0];
+  return (id&&replyOf(id))||(u&&REPLIES.find(r=>r.id===u||r.url===u))||undefined}
+function renderLetters(){const box=$('#rpList');if(!box)return;const l=[...REPLIES].sort((a,b)=>(b.date||'').localeCompare(a.date||''));
+  $('#rpSum').textContent='Uložené dopisy ('+l.length+')';
+  box.innerHTML=l.map(r=>`<div class="item"><div class="name">${esc(r.company)}</div><div class="pos">${esc(r.title)}</div>${replyHtml(r)}${/^https?:\/\//.test(r.url||r.id)?`<div><a href="${esc(r.url||r.id)}" target="_blank" rel="noopener">Otevřít inzerát</a></div>`:''}</div>`).join('')||'<div class="hint">Zatím žádný dopis.</div>'}
 /* soukromé dopisy (v telefonu / úložišti) mají přednost před veřejným replies.json */
 function refreshReplies(){const m=new Map(PUB.map(r=>[r.id,r]));Object.values(jobState.replies).forEach(r=>m.set(r.id,{...m.get(r.id),...r}));REPLIES=[...m.values()]}
 function replyOf(id){return REPLIES.find(r=>r.id===id)}
@@ -720,7 +726,7 @@ function jobCard(j){
 }
 function renderJobs(){
   const box=$('#jobsBody');if(!box)return;
-  refreshReplies();renderSummary();renderRounds();
+  refreshReplies();renderLetters();renderSummary();renderRounds();
   const all=allJobs(),S=jobState,act=all.filter(j=>!S.hid[j.id]);
   const actAB=act.filter(j=>j.fit!=='C'&&!isGone(j));
   const nNew=actAB.filter(j=>!S.seen[j.id]&&!j.arch).length,nApp=act.filter(j=>S.applied[j.id]).length,nTodo=actAB.filter(j=>!S.applied[j.id]).length;
@@ -929,7 +935,7 @@ $('#rmSave').onclick=()=>{const body=$('#rmBody').value.trim();if(!body){$('#rmB
 $('#rpIn').onchange=e=>{const f=e.target.files[0];if(!f)return;f.text().then(t=>{
   const d=JSON.parse(t);if(!d||!Array.isArray(d.replies))throw new Error('bad');let add=0,kept=0;
   d.replies.forEach(r=>{if(!r||!r.id||!r.body)return;const o=jobState.replies[r.id];if(!o||(r.date||'')>(o.date||'')){jobState.replies[r.id]=r;add++}else kept++});
-  refreshReplies();render();saveJobState();$('#rpMsg').textContent='Nahráno dopisů: '+add+(kept?' · už v aplikaci: '+kept:'')+'.'}).catch(()=>{$('#rpMsg').textContent='Soubor s dopisy se nepodařilo přečíst.'});e.target.value=''};
+  refreshReplies();render();saveJobState();$('#rpBox').open=true;$('#rpMsg').textContent='Nahráno dopisů: '+add+(kept?' · už v aplikaci: '+kept:'')+'.'}).catch(()=>{$('#rpMsg').textContent='Soubor s dopisy se nepodařilo přečíst.'});e.target.value=''};
 /* ---------- synchronizace ---------- */
 const lsJson=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))||d}catch(e){return d}};
 let syncCfg=lsJson('hp_sync',null),syncTimer=0,syncBusy=false,syncAgain=false,syncApplying=false;
