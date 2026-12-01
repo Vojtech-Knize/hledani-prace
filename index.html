@@ -270,7 +270,9 @@ const fmtD=d=>{if(!d)return'';const[y,m,dd]=d.split('-');return `${+dd}. ${+m}. 
 const money=n=>n?Number(n).toLocaleString('cs-CZ')+' Kč':'';
 const esc=s=>(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const STATUS={open:['Probíhá',''],offer:['Nabídka','ok'],accepted:['Přijato','ok'],rejected:['Zamítnuto firmou','bad'],declined:['Odmítl jsem já','g'],ended:['Nepokračuje dál','g']};
-const reached=i=>{if(i.stage!==undefined&&i.stage!==null&&i.stage!=='')return +i.stage||0;let n=0;(i.rounds||[]).forEach((r,k)=>{if(r&&(r.form||r.date||r.result))n=k+1});return n};
+const filledRounds=rs=>{let n=0;(rs||[]).forEach((r,k)=>{if(r&&(r.form||r.date||r.result))n=k+1});return n};
+/* ručně zvolená fáze (stageSet) má přednost, jinak platí i vyplněné údaje o kole */
+const reached=i=>{const s=+i.stage||0;return i.stageSet?s:Math.max(s,filledRounds(i.rounds))};
 function stageBtns(i){
   const s=i.status||'open',r=reached(i),live=s==='open';
   const b=(k,label,on,cls)=>`<button class="${cls||''}${on?' on':''}" data-q="${k}" data-qi="${i.id}">${label}</button>`;
@@ -279,7 +281,7 @@ function stageBtns(i){
 function toast(t){let el=$('#toast');if(!el){el=document.createElement('div');el.id='toast';el.className='toast';document.body.appendChild(el)}el.textContent=t;el.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>el.classList.remove('on'),2200)}
 const RES={'':'— čeká se —',pass:'Postupuju dál',fail:'Neúspěch',offer:'Nabídka'};
 const WM={office:['Kancelář','wm-o'],hybrid:['Hybrid','wm-h'],remote:['Full remote','wm-r']};
-let pendingJob=null,items=[],editing=null,col=null,mode='local';
+let pendingJob=null,items=[],editing=null,stageAtOpen=0,col=null,mode='local';
 const today=new Date().toISOString().slice(0,10);
 
 /* ---------- storage ---------- */
@@ -547,7 +549,7 @@ function openForm(it){
   $('#fDate').value=it.date||today;$('#fWho').value=it.who||'me';
   $('#fName').value=it.name||'';$('#fType').value=it.type||'firma';
   $('#fPos').value=it.pos||'';$('#fContact').value=it.contact||'';$('#fContract').value=it.contract||'';$('#fMode').value=it.workmode||'';$('#fOutcome').value=it.outcome||'';
-  $('#fStatus').value=it.status||'open';$('#fStage').value=String(reached(it));$('#fSalary').value=it.salary||'';
+  stageAtOpen=reached(it);$('#fStatus').value=it.status||'open';$('#fStage').value=String(stageAtOpen);$('#fSalary').value=it.salary||'';
   $('#fOffer').value=it.payOffered||'';pendingJob=null;$('#fNext').value=it.next||'';$('#fNextDate').value=it.nextDate||'';$('#fNote').value=it.note||'';$('#fResearch').value=hasRs(it)?it.research:'';
   const rs=it.rounds||[];
   $('#rounds').innerHTML=[0,1,2].map(n=>roundHtml(n+1,rs[n])).join('');
@@ -560,8 +562,9 @@ async function save(){
   const rounds=[...document.querySelectorAll('#rounds .round')].map(el=>{
     const o={};el.querySelectorAll('[data-r]').forEach(x=>o[x.dataset.r]=x.value);return o});
   const old=items.find(x=>x.id===editing)||{};
-  const it={...old,id:editing||uid(),date:$('#fDate').value,who:$('#fWho').value,name,type:$('#fType').value,
-    pos:$('#fPos').value.trim(),contract:$('#fContract').value,workmode:$('#fMode').value,outcome:$('#fOutcome').value,contact:$('#fContact').value.trim(),rounds,stage:+$('#fStage').value,status:$('#fStatus').value,
+  const stage=+$('#fStage').value,stageSet=stage!==stageAtOpen?1:(filledRounds(rounds)>filledRounds(old.rounds)?0:(old.stageSet||0));
+  const it={...old,stageSet,id:editing||uid(),date:$('#fDate').value,who:$('#fWho').value,name,type:$('#fType').value,
+    pos:$('#fPos').value.trim(),contract:$('#fContract').value,workmode:$('#fMode').value,outcome:$('#fOutcome').value,contact:$('#fContact').value.trim(),rounds,stage,status:$('#fStatus').value,
     salary:$('#fSalary').value,payOffered:$('#fOffer').value.trim(),next:$('#fNext').value.trim(),nextDate:$('#fNextDate').value,note:$('#fNote').value.trim(),research:$('#fResearch').value.trim()};
   if(pendingJob){jobState.tracked[pendingJob]=it.id;persistJobState();pendingJob=null}
   closeForm();await put(it);
@@ -585,7 +588,7 @@ async function quick(id,k){
   const o={...it},s=o.status||'open',r=reached(o);
   if(k==='end')o.status=s==='ended'?'open':'ended';
   else if(k==='offer')o.status=(s==='offer'||s==='accepted')?'open':'offer';
-  else{const n=+k;o.stage=(s==='open'&&r===n)?n-1:n;o.status='open'}
+  else{const n=+k;o.stage=(s==='open'&&r===n)?n-1:n;o.stageSet=1;o.status='open'}
   const lbl=o.status==='ended'?'nepokračuješ dál':o.status==='offer'?'nabídka':reached(o)&&o.status==='open'?reached(o)+'. kolo':'probíhá';
   await put(o);toast((o.name||'Firma')+': '+lbl);
 }
