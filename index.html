@@ -438,7 +438,8 @@ function drawCharts(){
 }
 
 /* ---------- podrobný research (zadání pro Claude + import výsledku) ---------- */
-const deepFor=n=>(jobState.deep||{})[normName(n)]||'';
+let PUBRES={};
+const deepFor=n=>{const k=normName(n);return (jobState.deep||{})[k]||PUBRES[k]||''};
 const DEEP_FMT=`=== <název firmy bez názvu pozice> ===
 Co dělá: ...
 Sídlo: ...
@@ -641,6 +642,7 @@ async function save(){
     pos:$('#fPos').value.trim(),contract:$('#fContract').value,workmode:$('#fMode').value,outcome:$('#fOutcome').value,contact:$('#fContact').value.trim(),rounds,stage,status:$('#fStatus').value,
     salary:$('#fSalary').value,payOffered:$('#fOffer').value.trim(),next:$('#fNext').value.trim(),nextDate:$('#fNextDate').value,note:$('#fNote').value.trim(),research:$('#fResearch').value.trim()};
   if(pendingJob){jobState.tracked[pendingJob]=it.id;persistJobState();pendingJob=null}
+  {const k=normName(name);if(it.research&&it.research!==deepFor(name)){(jobState.deep=jobState.deep||{})[k]=it.research;persistJobState()}else if(!it.research&&(jobState.deep||{})[k]){delete jobState.deep[k];persistJobState()}}
   closeForm();await put(it);
 }
 
@@ -868,6 +870,7 @@ async function initJobs(){
     jobsInfo.updated=d.updated||'';
   }catch(e){jobsInfo.error='Seznam inzerátů (jobs.json) se nepodařilo načíst.'}
   try{const r2=await fetch('replies.json?'+Date.now(),{cache:'no-store'});if(r2.ok){const d2=await r2.json();PUB=d2.replies||[];let add=0;PUB.forEach(r=>{if(!jobState.replies[r.id]){jobState.replies[r.id]=r;add++}});if(add)persistJobState()}}catch(e){}
+  try{const r3=await fetch('research.json?'+Date.now(),{cache:'no-store'});if(r3.ok){const d3=await r3.json();PUBRES={};Object.keys(d3.research||{}).forEach(k=>PUBRES[normName(k)]=d3.research[k])}}catch(e){}
   refreshReplies();
   render();renderJobs();renderSearch();
 }
