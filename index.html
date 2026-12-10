@@ -62,7 +62,7 @@ label{display:block;font-size:12.5px;color:var(--mut);margin:10px 0 3px}
 .bt{flex:1;background:var(--acc2);border-radius:6px;height:12px;overflow:hidden}
 .bf{height:100%;background:var(--acc);border-radius:6px}
 .bn{width:26px;text-align:right;font-weight:600}
-.rs{margin-top:8px;font-size:13.5px}.rs summary{cursor:pointer;color:var(--acc);font-weight:600}.rs div{margin-top:4px}
+.srcl{margin-top:6px;font-size:12.5px;color:#64748b}.srcl a,.rs a{color:var(--acc)}.rs{margin-top:8px;font-size:13.5px}.rs summary{cursor:pointer;color:var(--acc);font-weight:600}.rs div{margin-top:4px}
 .rsbar{display:flex;justify-content:space-between;align-items:center;gap:8px}
 @media(max-width:560px){.cg{grid-template-columns:1fr}}
 .note{font-size:12px;color:var(--mut);margin-top:18px;text-align:center}
@@ -302,6 +302,11 @@ const uid=()=>Math.random().toString(36).slice(2,10)+Date.now().toString(36).sli
 const fmtD=d=>{if(!d)return'';const[y,m,dd]=d.split('-');return `${+dd}. ${+m}. ${y}`};
 const money=n=>n?Number(n).toLocaleString('cs-CZ')+' Kč':'';
 const esc=s=>(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+/* Research: text s klikacími odkazy + řádek odkazů na ověření firmy (rejstřík, hodnocení, novinky). */
+const rsHtml=t=>esc(t).replace(/(https?:\/\/[^\s<)]+)/g,u=>`<a href="${u}" target="_blank" rel="noopener">${u.replace(/^https?:\/\/(www\.)?/,'').slice(0,48)}</a>`).replace(/\n/g,'<br>');
+const srcLinks=n=>{const q=encodeURIComponent((n||'').replace(/[,\s]+(spol\.?\s*s\s*r\.?\s*o\.?|s\.?\s*r\.?\s*o\.?|a\.\s*s\.?)\s*$/i,''));
+  const L=[['Rejstřík a účetní závěrky','https://or.justice.cz/ias/ui/rejstrik-$firma?nazev='+q],['Hodnocení zaměstnavatele','https://www.google.com/search?q='+q+'+atmoskop+OR+glassdoor+hodnocení+zaměstnavatele'],['LinkedIn firmy','https://www.linkedin.com/search/results/companies/?keywords='+q],['Novinky','https://news.google.com/search?q='+q+'&hl=cs&gl=CZ&ceid=CZ:cs'],['Firmy.cz','https://www.firmy.cz/?q='+q]];
+  return '<div class="srcl">Dohledat: '+L.map(([t,u])=>`<a href="${u}" target="_blank" rel="noopener">${t}</a>`).join(' · ')+'</div>'};
 const STATUS={open:['Probíhá',''],offer:['Nabídka','ok'],accepted:['Přijato','ok'],rejected:['Zamítnuto firmou','bad'],declined:['Odmítl jsem já','g'],ended:['Nepokračuje dál','g']};
 const filledRounds=rs=>{let n=0;(rs||[]).forEach((r,k)=>{if(r&&(r.form||r.date||r.result))n=k+1});return n};
 /* ručně zvolená fáze (stageSet) má přednost, jinak platí i vyplněné údaje o kole */
@@ -390,7 +395,7 @@ function render(){
       ${i.salary?`<span class="tag">Fix: ${money(i.salary)}</span>`:''}${i.payOffered?`<span class="tag ok">Nabízejí: ${esc(i.payOffered)}</span>`:''}</div>
       <div class="rows">${rounds}${i.contact?`<div><i>Kontakt:</i> ${esc(i.contact)}</div>`:''}${i.note?`<div><i>Poznámka:</i> ${esc(i.note)}</div>`:''}</div>
       ${replyHtml(replyFor(i))}
-      ${hasRs(i)?`<details class="rs" data-rsd="${i.id}"><summary>Research o firmě</summary><div>${esc(i.research).replace(/\n/g,'<br>')}</div></details>`:`<div class="act"><button data-rs="${i.id}">Doplnit research o firmě</button></div>`}
+      ${hasRs(i)?`<details class="rs" data-rsd="${i.id}"><summary>Research o firmě</summary><div>${rsHtml(i.research)}${srcLinks(i.name)}</div></details>`:`<div class="act"><button data-rs="${i.id}">Doplnit research o firmě</button></div>`}
       ${i.next||i.nextDate?`<div class="next ${late?'late':''}"><b>Další krok:</b> ${esc(i.next)}${i.nextDate?' — '+fmtD(i.nextDate):''}${late?' (po termínu)':''}</div>`:''}
       ${stageBtns(i)}
       <div class="act"><button data-e="${i.id}">Upravit</button><button class="del" data-d="${i.id}">Smazat</button></div>
@@ -522,7 +527,9 @@ async function publicResearch(name){
     'Sídlo: '+((A&&A.seat)||(w&&w.seat)||'nevím'),
     'Počet zaměstnanců: '+((w&&w.emp)||(A&&A.emp)||'nevím'),
     'Pobočka v Praze: '+((A&&A.prague)||(w&&w.prague)?'ano (sídlo v Praze)':'nevím'),
-    'Odhadovaný roční obrat: '+((w&&w.rev)||'nevím'),
+    'Odhadovaný roční obrat: '+((w&&w.rev)||'nevím – viz závěrky v rejstříku (odkaz níže)'),
+    'Vlastník a skupina: '+((w&&w.owner)||'nevím'),
+    'Hodnocení zaměstnavatele, novinky, konkurence: nevím – dohledej v odkazech níže',
     'Zajímavost: '+(extra.join('; ')||'nevím')
   ];
   if(w)out.push('Nalezeno: '+w.label+(w.desc?' – '+w.desc:''));
@@ -716,6 +723,7 @@ function jobCard(j){
   <span class="tag ${ap?'ok':nw?'new':'g'}">${ap?'Odpovězeno':nw?'Nové':'Viděno'}</span></div>
   <div class="tags">${gone?'<span class="tag bad">Už neaktivní</span>':''}<span class="tag ${SRCC[j.src]||'g'}">Zdroj: ${SRC[j.src]||'Jiný portál'}</span>${j.salary?`<span class="tag">${esc(j.salary)}</span>`:'<span class="tag g">plat neuveden</span>'}${j.fit?`<span class="tag ${j.fit==='A'?'ok':j.fit==='B'?'new':'g'}" title="${esc(j.why||'')}">Shoda ${j.fit}</span>`:''}${wm?`<span class="tag ${wm[1]}">${wm[0]}</span>`:''}${ap?`<span class="tag ok">odpovězeno ${fmtD(ap)}</span>`:''}${rec&&rec.payOffered?`<span class="tag ok">Nabízejí: ${esc(rec.payOffered)}</span>`:''}${rec&&rec.salary?`<span class="tag">Můj fix: ${money(rec.salary)}</span>`:''}${S.replied[j.id]?`<span class="tag ok">ozvali se ${fmtD(S.replied[j.id])}</span>`:''}${fuDue(j.id)?`<span class="tag" style="background:#fde68a;color:#92400e">Ozvi se znovu · ${fuDays(j.id)} dní bez odpovědi</span>`:''}</div>
   ${j.why?`<div class="rows"><div><i>Proč:</i> ${esc(j.why)}</div></div>`:''}${j.note?`<div class="rows"><div><i>Poznámka:</i> ${esc(j.note)}</div></div>`:''}
+  ${j.research?`<details class="rs"><summary>Research o firmě</summary><div>${rsHtml(j.research)}${srcLinks(j.company)}</div></details>`:(j.fit&&j.fit!=='C'&&j.type!=='agentura'?srcLinks(j.company):'')}
   ${recordHtml(rec)}
   ${replyHtml(replyOf(j.id))}
   <div class="act"><a class="lnk" href="${esc(j.url)}" target="_blank" rel="noopener" data-open="${esc(j.id)}">Otevřít inzerát</a>
