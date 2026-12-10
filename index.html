@@ -413,7 +413,6 @@ function render(){
       <div class="rows">${rounds}${i.contact?`<div><i>Kontakt:</i> ${esc(i.contact)}</div>`:''}${i.note?`<div><i>Poznámka:</i> ${esc(i.note)}</div>`:''}</div>
       ${replyHtml(replyFor(i))}
       ${(deepFor(i.name)||hasRs(i))?`<details class="rs" data-rsd="${i.id}"><summary>Research o firmě</summary><div>${rsHtml(deepFor(i.name)||i.research)}${srcLinks(i.name)}</div></details>`:`<div class="act"><button data-rs="${i.id}">Doplnit research o firmě</button></div>`}
-      ${i.type!=='agentura'?`<div class="act"><button data-rsdeep="${i.id}">Podrobný research (Claude)</button><button data-deeppaste="1">Vložit research ze schránky</button></div>`:''}
       ${i.next||i.nextDate?`<div class="next ${late?'late':''}"><b>Další krok:</b> ${esc(i.next)}${i.nextDate?' — '+fmtD(i.nextDate):''}${late?' (po termínu)':''}</div>`:''}
       ${stageBtns(i)}
       <div class="act"><button data-e="${i.id}">Upravit</button><button class="del" data-d="${i.id}">Smazat</button></div>
@@ -787,7 +786,7 @@ function jobCard(j){
   <label class="ck"><input type="checkbox" data-ap="${esc(j.id)}"${ap?' checked':''}> Odpověděl jsem</label>
   ${ap?`<label class="ck"><input type="checkbox" data-rp="${esc(j.id)}"${S.replied[j.id]?' checked':''}> Ozvali se</label>`:''}
   ${fuDue(j.id)?`<button data-fu="${esc(j.id)}">Follow-up</button><label class="ck"><input type="checkbox" data-fud="${esc(j.id)}"> Follow-up poslán</label>`:''}
-  ${ap?`<button data-deep="${esc(j.id)}">Podrobný research</button><button data-deeppaste="1">Vložit research ze schránky</button>`:''}${ap?`<button class="pri" data-edit="${esc(j.id)}">Upravit</button>`:''}<button data-reply="${esc(j.id)}">Odpověď</button><button data-mine="${esc(j.id)}">Moje odpověď</button><button data-gone="${esc(j.id)}">${gone?'Je aktivní':'Už neaktivní'}</button><button data-adopt="${esc(j.id)}">Do oslovení</button><button data-hide="${esc(j.id)}">${S.hid[j.id]?'Vrátit':'Skrýt'}</button><button data-del="${esc(j.id)}">Smazat</button></div></div>`;
+  ${ap?`<button class="pri" data-edit="${esc(j.id)}">Upravit</button>`:''}<button data-reply="${esc(j.id)}">Odpověď</button><button data-mine="${esc(j.id)}">Moje odpověď</button><button data-gone="${esc(j.id)}">${gone?'Je aktivní':'Už neaktivní'}</button><button data-adopt="${esc(j.id)}">Do oslovení</button><button data-hide="${esc(j.id)}">${S.hid[j.id]?'Vrátit':'Skrýt'}</button><button data-del="${esc(j.id)}">Smazat</button></div></div>`;
 }
 function renderJobs(){
   const box=$('#jobsBody');if(!box)return;
