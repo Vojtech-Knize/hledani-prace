@@ -1076,6 +1076,7 @@ $('#syKey').onclick=async()=>{try{const g=await api('inbox_token');if(!g.ok)thro
 $('#syKeyOff').onclick=async()=>{try{await api('inbox_off');$('#syKeyOut').hidden=true;$('#syKeyOut').value='';syncStatus('Klíč pro Clauda je zrušený.')}catch(e){syncStatus('Klíč se nepodařilo zrušit.',true)}};
 $('#syOff').onclick=()=>{syncCfg=null;localStorage.removeItem('hp_sync');localStorage.removeItem('hp_syncbase');syncUi();syncStatus('Odpojeno. Data v zařízení zůstala.')};
 document.addEventListener('visibilitychange',()=>{if(syncCfg){clearTimeout(syncTimer);if(document.visibilityState==='visible')initJobs();syncRun()}});
+setInterval(()=>{if(!syncCfg||syncBusy||document.visibilityState!=='visible')return;const e=document.activeElement;if(e&&/^(INPUT|TEXTAREA|SELECT)$/.test(e.tagName))return;syncRun()},60000);
 $('#bkPre').hidden=!localStorage.getItem('hp_pre_v2');
 $('#bkPre').onclick=()=>{const b=new Blob([localStorage.getItem('hp_pre_v2')],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='hledani-prace-pred-aktualizaci.json';document.body.appendChild(a);a.click();a.remove()};
 /* ---------- záloha ---------- */
