@@ -168,7 +168,7 @@ button.pri{background:linear-gradient(135deg,#4f46e5,#0ea5e9);border-color:trans
     <div id="jfu"></div>
     <details id="jdeep" style="margin:0 0 10px;padding:10px 12px;border:1px solid var(--line,#d0d5dd);border-radius:10px;font-size:14px"><summary style="cursor:pointer;font-weight:600">Podrobný research odpovězených firem</summary>
             <div class="hint" style="margin:8px 0">1) Zkopíruj zadání pro všechny inzeráty, na které jsi odpověděl, a vlož ho do nového chatu v projektu Claude. 2) Hotový text (bloky „=== Firma ===“) vlož sem a ulož. Research se pak ukáže u inzerátu i u záznamu firmy.</div>
-      <div class="act"><button data-deepall="1">Kopírovat zadání pro všechny odpovězené</button></div>
+      <div class="act"><button data-deepall="1">Kopírovat zadání pro všechny odpovězené</button><button data-deeppaste="1">Vložit research ze schránky</button></div>
       <textarea id="deepTxt" rows="5" style="width:100%;margin-top:8px" placeholder="Sem vlož hotový research (=== Firma === …)"></textarea>
       <div class="act"><button class="pri" data-deepsave="1">Uložit research</button></div></details>
     <div class="bar"><input id="jq" placeholder="Hledat firmu, pozici…"><select id="js"><option value="">Aktivní</option><option value="new">Jen nové</option><option value="todo">Neodpovězené</option><option value="app">Odpovězené</option><option value="fu">Ozvat se znovu</option><option value="hid">Skryté</option></select><select id="jf"><option value="AB">Shoda A + B</option><option value="A">Jen shoda A</option><option value="B">Jen shoda B</option><option value="C">Jen shoda C</option><option value="arch">Archiv (C starší 7 dní)</option><option value="ALL">Všechny (A, B, C)</option></select><select id="jp"><option value="">Všechny portály</option><option value="jobs">jobs.cz</option><option value="linkedin">LinkedIn</option><option value="startupjobs">StartupJobs</option><option value="jooble">Jooble</option><option value="other">Jiný portál</option></select></div>
@@ -401,7 +401,7 @@ function render(){
       <div class="rows">${rounds}${i.contact?`<div><i>Kontakt:</i> ${esc(i.contact)}</div>`:''}${i.note?`<div><i>Poznámka:</i> ${esc(i.note)}</div>`:''}</div>
       ${replyHtml(replyFor(i))}
       ${(deepFor(i.name)||hasRs(i))?`<details class="rs" data-rsd="${i.id}"><summary>Research o firmě</summary><div>${rsHtml(deepFor(i.name)||i.research)}${srcLinks(i.name)}</div></details>`:`<div class="act"><button data-rs="${i.id}">Doplnit research o firmě</button></div>`}
-      ${i.type!=='agentura'?`<div class="act"><button data-rsdeep="${i.id}">Podrobný research (Claude)</button></div>`:''}
+      ${i.type!=='agentura'?`<div class="act"><button data-rsdeep="${i.id}">Podrobný research (Claude)</button><button data-deeppaste="1">Vložit research ze schránky</button></div>`:''}
       ${i.next||i.nextDate?`<div class="next ${late?'late':''}"><b>Další krok:</b> ${esc(i.next)}${i.nextDate?' — '+fmtD(i.nextDate):''}${late?' (po termínu)':''}</div>`:''}
       ${stageBtns(i)}
       <div class="act"><button data-e="${i.id}">Upravit</button><button class="del" data-d="${i.id}">Smazat</button></div>
@@ -439,7 +439,7 @@ function drawCharts(){
 
 /* ---------- podrobný research (zadání pro Claude + import výsledku) ---------- */
 const deepFor=n=>(jobState.deep||{})[normName(n)]||'';
-const DEEP_FMT=`=== <název firmy přesně jako v seznamu> ===
+const DEEP_FMT=`=== <název firmy bez názvu pozice> ===
 Co dělá: ...
 Sídlo: ...
 IČO a právní forma: ...
@@ -450,16 +450,19 @@ Vlastník a skupina: ...
 Zákazníci a konkurence: ...
 Hodnocení zaměstnavatele: ... (Atmoskop, Glassdoor, LinkedIn)
 Aktuální zprávy: ... (datum)
-Co to znamená pro mě: ... (jak firma sedí k mému profilu a jaké jsou rizika)
-Zdroje: odkazy`;
+Co to znamená pro mě: ... (jak firma sedí k mému profilu a jaké jsou rizika)`;
 function deepPrompt(list){
   const rows=list.map((j,i)=>(i+1)+'. '+j.company+' – '+j.title+(j.loc?' ('+j.loc+')':'')+(j.url?'\n   '+j.url:'')).join('\n');
-  return 'Udělej podrobný research těchto firem, kam jsem odpověděl na inzerát. U každé hledej na webu více zdrojů (web firmy, rejstřík a účetní závěrky na justice.cz nebo kurzy.cz, Atmoskop, Glassdoor, LinkedIn firmy, aktuální zprávy) a vycházej z mého CV v projektu. Čísla uváděj s rokem, co nenajdeš, napiš „nenalezeno“, nic si nevymýšlej. Každou firmu napiš jako samostatný blok přesně v tomto formátu, bloky za sebou v jednom textu, abych je mohl celé zkopírovat do aplikace:\n\n'+DEEP_FMT+'\n\nFirmy:\n'+rows;
+  return 'Udělej podrobný research těchto firem, kam jsem odpověděl na inzerát. U každé hledej na webu více zdrojů (web firmy, rejstřík a účetní závěrky na justice.cz nebo kurzy.cz, Atmoskop, Glassdoor, LinkedIn firmy, aktuální zprávy) a vycházej z mého CV v projektu. Čísla uváděj s rokem, co nenajdeš, napiš „nenalezeno“, nic si nevymýšlej. Každou firmu napiš jako samostatný blok přesně v tomto formátu, bloky za sebou v jednom textu, abych je mohl celé zkopírovat do aplikace. Odkazy na zdroje neuváděj:\n\n'+DEEP_FMT+'\n\nFirmy:\n'+rows;
 }
 function deepCompanies(){return allJobs().filter(j=>jobState.applied[j.id]).filter((j,i,a)=>a.findIndex(x=>normName(x.company)===normName(j.company))===i)}
 function deepImport(txt){
-  const parts=txt.split(/^\s*={3}\s*(.+?)\s*={3}\s*$/m);let n=0;
-  for(let i=1;i<parts.length;i+=2){const name=parts[i].trim(),body=(parts[i+1]||'').trim();if(name&&body){jobState.deep[normName(name)]=body;n++}}
+  const parts=String(txt||'').split(/^\s*={3}\s*(.+?)\s*={3}\s*$/m);let n=0;
+  for(let i=1;i<parts.length;i+=2){
+    const name=parts[i].split(/\s+[–—-]\s+/)[0].trim();               /* „Dateio – Enterprise Account Manager“ → „Dateio“ */
+    const body=(parts[i+1]||'').replace(/\n\s*Zdroje:[\s\S]*$/i,'').trim();  /* odkazy na zdroje se neukládají */
+    if(name&&body){(jobState.deep=jobState.deep||{})[normName(name)]=body;n++}
+  }
   return n;
 }
 /* ---------- research ---------- */
@@ -739,10 +742,18 @@ const isGone=j=>jobState.gone[j.id]!==undefined?!!jobState.gone[j.id]:!!j.gone;
 const isOld=j=>j.fit==='C'&&!jobState.applied[j.id]&&!j.arch&&!!j.first&&(Date.parse(today)-Date.parse(j.first))/864e5>=ARCH_DAYS;
 function fuDays(id){const S=jobState;if(!S.applied[id]||S.replied[id])return -1;const b=S.fu[id]||S.applied[id];return Math.floor((Date.parse(today)-Date.parse(b))/86400000)}
 function fuDue(id){return fuDays(id)>=FU_DAYS}
+async function pasteDeep(){
+  let t='';
+  try{t=await navigator.clipboard.readText()}catch(e){t=window.prompt('Vlož hotový research (bloky „=== Firma ===“):','')||''}
+  const n=deepImport(t);
+  if(n){saveJobState();render();toast('Research uložen pro '+n+(n===1?' firmu':' firmy'))}
+  else toast('Ve schránce nejsou bloky ve tvaru „=== Firma ===“. Zkopíruj celý výsledek z chatu a zkus to znovu.');
+}
+document.addEventListener('click',e=>{if(e.target.closest('[data-deeppaste]'))pasteDeep()});
 function toChat(t,msg){
   const U='https://claude.ai/project/01a1ef94-7415-706d-b65a-a697a689abad';
   const bar=m=>{const el=document.createElement('div');el.innerHTML='<div>'+m+'</div><a href="'+U+'" target="_blank" rel="noopener" style="display:block;margin-top:8px;padding:10px;background:#3b82f6;color:#fff;text-align:center;border-radius:8px;text-decoration:none;font-weight:600">Otevřít projekt v Claude</a>';el.style.cssText='position:fixed;left:12px;right:12px;bottom:18px;background:#1f2937;color:#fff;padding:12px 14px;border-radius:10px;font-size:14px;z-index:99;box-shadow:0 4px 16px rgba(0,0,0,.3)';el.onclick=e=>{if(e.target.tagName==='A')setTimeout(()=>el.remove(),300)};document.body.appendChild(el);setTimeout(()=>el.remove(),20000)};
-  const okm='Zadání je zkopírované. Otevři projekt, začni nový chat a vlož ho (podrž pole, Vložit).';
+  const okm='Zadání je zkopírované. Otevři projekt, začni nový chat a vlož ho. Až bude research hotový, zkopíruj ho celý a vrať se sem na „Vložit research ze schránky“.';
   if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(()=>bar(okm),()=>{window.prompt('Zkopíruj si zadání:',t);bar('Zadání vlož do nového chatu v projektu.')})}else{window.prompt('Zkopíruj si zadání:',t);bar('Zadání vlož do nového chatu v projektu.')}
 }
 function showTab(t){['today','apps','jobs','search','rounds','summary'].forEach(k=>{$('#view'+k[0].toUpperCase()+k.slice(1)).hidden=k!==t});
@@ -762,7 +773,7 @@ function jobCard(j){
   <label class="ck"><input type="checkbox" data-ap="${esc(j.id)}"${ap?' checked':''}> Odpověděl jsem</label>
   ${ap?`<label class="ck"><input type="checkbox" data-rp="${esc(j.id)}"${S.replied[j.id]?' checked':''}> Ozvali se</label>`:''}
   ${fuDue(j.id)?`<button data-fu="${esc(j.id)}">Follow-up</button><label class="ck"><input type="checkbox" data-fud="${esc(j.id)}"> Follow-up poslán</label>`:''}
-  ${ap?`<button data-deep="${esc(j.id)}">Podrobný research</button>`:''}${ap?`<button class="pri" data-edit="${esc(j.id)}">Upravit</button>`:''}<button data-reply="${esc(j.id)}">Odpověď</button><button data-mine="${esc(j.id)}">Moje odpověď</button><button data-gone="${esc(j.id)}">${gone?'Je aktivní':'Už neaktivní'}</button><button data-adopt="${esc(j.id)}">Do oslovení</button><button data-hide="${esc(j.id)}">${S.hid[j.id]?'Vrátit':'Skrýt'}</button><button data-del="${esc(j.id)}">Smazat</button></div></div>`;
+  ${ap?`<button data-deep="${esc(j.id)}">Podrobný research</button><button data-deeppaste="1">Vložit research ze schránky</button>`:''}${ap?`<button class="pri" data-edit="${esc(j.id)}">Upravit</button>`:''}<button data-reply="${esc(j.id)}">Odpověď</button><button data-mine="${esc(j.id)}">Moje odpověď</button><button data-gone="${esc(j.id)}">${gone?'Je aktivní':'Už neaktivní'}</button><button data-adopt="${esc(j.id)}">Do oslovení</button><button data-hide="${esc(j.id)}">${S.hid[j.id]?'Vrátit':'Skrýt'}</button><button data-del="${esc(j.id)}">Smazat</button></div></div>`;
 }
 function renderJobs(){
   const box=$('#jobsBody');if(!box)return;
