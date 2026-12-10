@@ -83,6 +83,35 @@ if ($store === null) out(404, ['error' => 'no_store']);
 $fails = readGuarded("$dir/fails.php") ?? ['list' => []];
 $list  = array_values(array_filter((array)$fails['list'], fn($t) => $t > time() - 900));
 if (count($list) >= 10) out(429, ['error' => 'locked']);
+
+// Schránka na research: samostatný klíč, který umí jen přidat text researche (ne číst data, ne mazat)
+if ($action === 'inbox_put') {
+    $tok = (string)($in->token ?? '');
+    if (empty($store['inbox_hash']) || $tok === '' || !password_verify($tok, (string)$store['inbox_hash'])) {
+        $list[] = time();
+        writeGuarded("$dir/fails.php", ['list' => $list]);
+        sleep(1);
+        out(401, ['error' => 'auth']);
+    }
+    $add = $in->deep ?? null;
+    if (!is_object($add) || count((array)$add) < 1 || count((array)$add) > 30) out(400, ['error' => 'data']);
+    $rev = (int)$store['rev'];
+    $data = $store['data'];
+    if (!is_object($data)) { $data = new stdClass(); $data->items = new stdClass(); }
+    $deep = (isset($data->deep) && is_object($data->deep)) ? $data->deep : new stdClass();
+    foreach ($add as $k => $v) {
+        $k = trim((string)$k);
+        if ($k === '' || strlen($k) > 120 || !is_string($v) || strlen($v) > 20000) out(400, ['error' => 'data']);
+        $deep->$k = $v;
+    }
+    $data->deep = $deep;
+    if ($store['data'] !== null) writeGuarded("$dir/rev-$rev.php", $store);
+    $store['rev'] = $rev + 1;
+    $store['data'] = $data;
+    writeGuarded("$dir/store.php", $store);
+    prune("$dir/rev-*.php", KEEP_REVS);
+    out(200, ['ok' => true, 'rev' => $rev + 1, 'saved' => count((array)$add)]);
+}
 if (!password_verify($pass, (string)$store['hash'])) {
     $list[] = time();
     writeGuarded("$dir/fails.php", ['list' => $list]);
@@ -92,6 +121,18 @@ if (!password_verify($pass, (string)$store['hash'])) {
 
 $rev = (int)$store['rev'];
 if ($action === 'get') out(200, ['ok' => true, 'rev' => $rev, 'data' => $store['data']]);
+
+if ($action === 'inbox_token') {
+    $tok = bin2hex(random_bytes(20));
+    $store['inbox_hash'] = password_hash($tok, PASSWORD_DEFAULT);
+    writeGuarded("$dir/store.php", $store);
+    out(200, ['ok' => true, 'token' => $tok]);
+}
+if ($action === 'inbox_off') {
+    unset($store['inbox_hash']);
+    writeGuarded("$dir/store.php", $store);
+    out(200, ['ok' => true]);
+}
 
 if ($action === 'put') {
     if (!isset($in->data) || !is_object($in->data) || !isset($in->data->items)) out(400, ['error' => 'data']);

@@ -206,6 +206,9 @@ button.pri{background:linear-gradient(135deg,#4f46e5,#0ea5e9);border-color:trans
     <label>Adresa souboru sync.php</label><input id="syUrl" type="url" placeholder="https://tvoje-domena.cz/hp-sync/sync.php" autocapitalize="off" autocorrect="off">
     <label>Heslo</label><input id="syPass" type="password" autocomplete="current-password">
     <div class="act"><button class="pri" id="syOn">Připojit</button><button id="syNow" hidden>Synchronizovat teď</button><button id="syOff" hidden>Odpojit</button></div>
+    <div id="syInbox" hidden style="margin-top:10px"><div class="hint">Klíč pro Clauda: umí jen přidat text researche o firmách do tvého úložiště. Nic přečíst ani smazat nemůže. Nový klíč starý zneplatní.</div>
+    <div class="act"><button id="syKey">Vytvořit klíč pro Clauda</button><button id="syKeyOff">Zrušit klíč</button></div>
+    <input id="syKeyOut" readonly hidden style="margin-top:6px;font-family:monospace" onclick="this.select()"></div>
     <div class="hint" id="syMsg" style="margin-top:8px"></div></div>
   </div>
   <div id="viewRounds" hidden>
@@ -1055,7 +1058,7 @@ async function syncRun(){
   }catch(e){syncStatus((SYERR[e.message]||'Synchronizace se nepovedla (adresa nebo připojení).')+' Data jsou uložená v tomto zařízení.',true)}
   finally{syncBusy=false;if(syncAgain){syncAgain=false;syncSoon()}}
 }
-function syncUi(){const on=!!syncCfg;$('#syNow').hidden=!on;$('#syOff').hidden=!on;$('#syOn').hidden=on;$('#syUrl').disabled=on;$('#syPass').disabled=on;
+function syncUi(){const on=!!syncCfg;$('#syInbox').hidden=!on;$('#syNow').hidden=!on;$('#syOff').hidden=!on;$('#syOn').hidden=on;$('#syUrl').disabled=on;$('#syPass').disabled=on;
   $('#syUrl').value=on?syncCfg.url:$('#syUrl').value;$('#syPass').value=on?syncCfg.pass:''}
 function syncInit(){syncUi();if(syncCfg){syncStatus('Synchronizuji…');syncSoon()}else $('#sync').textContent='Ukládá se jen v tomto zařízení'}
 $('#syOn').onclick=async()=>{
@@ -1069,6 +1072,8 @@ $('#syOn').onclick=async()=>{
   }catch(e){syncCfg=null;syncStatus(SYERR[e.message]||'Nepodařilo se připojit. Zkontroluj adresu.',true);return}
   localStorage.setItem('hp_sync',JSON.stringify(syncCfg));localStorage.removeItem('hp_syncbase');syncUi();syncRun()};
 $('#syNow').onclick=syncRun;
+$('#syKey').onclick=async()=>{try{const g=await api('inbox_token');if(!g.ok)throw new Error(g.error==='action'?'old':g.error);const o=$('#syKeyOut');o.value=g.token;o.hidden=false;o.select();syncStatus('Klíč vytvořen. Zkopíruj ho a pošli Claudovi. Znovu se už nezobrazí.')}catch(e){syncStatus(e.message==='old'?'Na serveru je stará verze sync.php. Nahraj novou.':'Klíč se nepodařilo vytvořit.',true)}};
+$('#syKeyOff').onclick=async()=>{try{await api('inbox_off');$('#syKeyOut').hidden=true;$('#syKeyOut').value='';syncStatus('Klíč pro Clauda je zrušený.')}catch(e){syncStatus('Klíč se nepodařilo zrušit.',true)}};
 $('#syOff').onclick=()=>{syncCfg=null;localStorage.removeItem('hp_sync');localStorage.removeItem('hp_syncbase');syncUi();syncStatus('Odpojeno. Data v zařízení zůstala.')};
 document.addEventListener('visibilitychange',()=>{if(syncCfg){clearTimeout(syncTimer);if(document.visibilityState==='visible')initJobs();syncRun()}});
 $('#bkPre').hidden=!localStorage.getItem('hp_pre_v2');
