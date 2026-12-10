@@ -308,7 +308,16 @@ const fmtD=d=>{if(!d)return'';const[y,m,dd]=d.split('-');return `${+dd}. ${+m}. 
 const money=n=>n?Number(n).toLocaleString('cs-CZ')+' Kč':'';
 const esc=s=>(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 /* Research: text s klikacími odkazy + řádek odkazů na ověření firmy (rejstřík, hodnocení, novinky). */
-const rsHtml=t=>esc(t).replace(/(https?:\/\/[^\s<)]+)/g,u=>`<a href="${u}" target="_blank" rel="noopener">${u.replace(/^https?:\/\/(www\.)?/,'').slice(0,48)}</a>`).replace(/\n/g,'<br>');
+const RSC={'co dělá':'#6366f1','sídlo':'#0ea5e9','ičo a právní forma':'#0ea5e9','počet zaměstnanců':'#10b981','pobočka v praze':'#10b981','obrat a zisk':'#f59e0b','vlastník a skupina':'#8b5cf6','zákazníci a konkurence':'#ec4899','hodnocení zaměstnavatele':'#14b8a6','aktuální zprávy':'#ef4444'};
+const rsLink=x=>x.replace(/(https?:\/\/[^\s<)]+)/g,u=>`<a href="${u}" target="_blank" rel="noopener">${u.replace(/^https?:\/\/(www\.)?/,'').slice(0,48)}</a>`).replace(/nenalezeno/gi,m=>`<span style="background:rgba(245,158,11,.2);color:#b45309;border-radius:6px;padding:0 5px">${m}</span>`);
+const rsHtml=t=>esc(t).split('\n').map(l=>{
+  const m=l.match(/^\s*([^:<>]{2,40}?):\s*(.*)$/);
+  if(!m)return `<div>${rsLink(l)}</div>`;
+  const k=m[1].trim().toLowerCase(),body=rsLink(m[2]);
+  if(k==='co to znamená pro mě')return `<div style="margin:8px 0;padding:8px 10px;border-left:4px solid #4f46e5;background:rgba(79,70,229,.12);border-radius:8px"><b style="color:#4f46e5">${m[1].trim()}:</b> ${body}</div>`;
+  const c=RSC[k]||'#64748b';
+  return `<div style="margin:6px 0;padding-left:8px;border-left:3px solid ${c}"><b style="color:${c}">${m[1].trim()}:</b> ${body}</div>`;
+}).join('');
 const srcLinks=n=>{const q=encodeURIComponent((n||'').replace(/[,\s]+(spol\.?\s*s\s*r\.?\s*o\.?|s\.?\s*r\.?\s*o\.?|a\.\s*s\.?)\s*$/i,''));
   const L=[['Rejstřík a účetní závěrky','https://or.justice.cz/ias/ui/rejstrik-$firma?nazev='+q],['Hodnocení zaměstnavatele','https://www.google.com/search?q='+q+'+atmoskop+OR+glassdoor+hodnocení+zaměstnavatele'],['LinkedIn firmy','https://www.linkedin.com/search/results/companies/?keywords='+q],['Novinky','https://news.google.com/search?q='+q+'&hl=cs&gl=CZ&ceid=CZ:cs'],['Firmy.cz','https://www.firmy.cz/?q='+q]];
   return '<div class="srcl">Dohledat: '+L.map(([t,u])=>`<a href="${u}" target="_blank" rel="noopener">${t}</a>`).join(' · ')+'</div>'};
