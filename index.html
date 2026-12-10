@@ -265,8 +265,8 @@ button.pri{background:linear-gradient(135deg,#4f46e5,#0ea5e9);border-color:trans
   </div>
   <label>Poznámky</label>
   <textarea id="fNote" rows="3"></textarea>
-  <div class="rsbar"><label>Research o firmě</label><button type="button" id="rsBtn">Doplnit research</button></div>
-  <textarea id="fResearch" rows="7" placeholder="Co firma dělá, sídlo, počet zaměstnanců, pobočka v Praze, odhadovaný obrat… Vyplní se podle názvu firmy, můžeš ručně upravit."></textarea>
+  <div class="rsbar"><label>Research o firmě</label></div>
+  <textarea id="fResearch" rows="7" placeholder="Co firma dělá, sídlo, počet zaměstnanců, pobočka v Praze, obrat… Podrobný research se sem vloží sám, můžeš ho ručně upravit."></textarea>
   <div class="foot"><button id="cancel">Zrušit</button><button class="pri" id="save">Uložit</button></div>
 </div></div>
 
@@ -624,7 +624,7 @@ function openForm(it){
   $('#fName').value=it.name||'';$('#fType').value=it.type||'firma';
   $('#fPos').value=it.pos||'';$('#fContact').value=it.contact||'';$('#fContract').value=it.contract||'';$('#fMode').value=it.workmode||'';$('#fOutcome').value=it.outcome||'';
   stageAtOpen=reached(it);$('#fStatus').value=it.status||'open';$('#fStage').value=String(stageAtOpen);$('#fSalary').value=it.salary||'';
-  $('#fOffer').value=it.payOffered||'';pendingJob=null;$('#fNext').value=it.next||'';$('#fNextDate').value=it.nextDate||'';$('#fNote').value=it.note||'';$('#fResearch').value=hasRs(it)?it.research:'';
+  $('#fOffer').value=it.payOffered||'';pendingJob=null;$('#fNext').value=it.next||'';$('#fNextDate').value=it.nextDate||'';$('#fNote').value=it.note||'';$('#fResearch').value=deepFor(it.name)||(hasRs(it)?it.research:'');
   const rs=it.rounds||[];
   $('#rounds').innerHTML=[0,1,2].map(n=>roundHtml(n+1,rs[n])).join('');
   $('#m').classList.add('on');
@@ -646,7 +646,7 @@ async function save(){
 
 $('#add').onclick=()=>openForm();
 $('#cancel').onclick=closeForm;
-$('#save').onclick=save;$('#rsBtn').onclick=doResearch;
+$('#save').onclick=save;
 $('#m').addEventListener('click',e=>{if(e.target.id==='m')closeForm()});
 $('#q').oninput=render;$('#f').onchange=render;$('#fc').onchange=render;$('#fm').onchange=render;
 $('#list').addEventListener('click',e=>{
