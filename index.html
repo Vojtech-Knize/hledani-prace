@@ -166,6 +166,11 @@ button.pri{background:linear-gradient(135deg,#4f46e5,#0ea5e9);border-color:trans
   <div id="viewJobs" hidden>
     <div class="stats" id="jstats"></div>
     <div id="jfu"></div>
+    <details id="jdeep" style="margin:0 0 10px;padding:10px 12px;border:1px solid var(--line,#d0d5dd);border-radius:10px;font-size:14px"><summary style="cursor:pointer;font-weight:600">Podrobný research odpovězených firem</summary>
+            <div class="hint" style="margin:8px 0">1) Zkopíruj zadání pro všechny inzeráty, na které jsi odpověděl, a vlož ho do nového chatu v projektu Claude. 2) Hotový text (bloky „=== Firma ===“) vlož sem a ulož. Research se pak ukáže u inzerátu i u záznamu firmy.</div>
+      <div class="act"><button data-deepall="1">Kopírovat zadání pro všechny odpovězené</button></div>
+      <textarea id="deepTxt" rows="5" style="width:100%;margin-top:8px" placeholder="Sem vlož hotový research (=== Firma === …)"></textarea>
+      <div class="act"><button class="pri" data-deepsave="1">Uložit research</button></div></details>
     <div class="bar"><input id="jq" placeholder="Hledat firmu, pozici…"><select id="js"><option value="">Aktivní</option><option value="new">Jen nové</option><option value="todo">Neodpovězené</option><option value="app">Odpovězené</option><option value="fu">Ozvat se znovu</option><option value="hid">Skryté</option></select><select id="jf"><option value="AB">Shoda A + B</option><option value="A">Jen shoda A</option><option value="B">Jen shoda B</option><option value="C">Jen shoda C</option><option value="arch">Archiv (C starší 7 dní)</option><option value="ALL">Všechny (A, B, C)</option></select><select id="jp"><option value="">Všechny portály</option><option value="jobs">jobs.cz</option><option value="linkedin">LinkedIn</option><option value="startupjobs">StartupJobs</option><option value="jooble">Jooble</option><option value="other">Jiný portál</option></select></div>
     <details style="margin:0 0 10px;padding:10px 12px;border:1px solid var(--line,#d0d5dd);border-radius:10px;font-size:14px"><summary style="cursor:pointer;font-weight:600">Jak odpovědět na inzerát (motivační dopis)</summary>
     <ol style="margin:8px 0 0;padding-left:20px;line-height:1.5">
@@ -395,7 +400,8 @@ function render(){
       ${i.salary?`<span class="tag">Fix: ${money(i.salary)}</span>`:''}${i.payOffered?`<span class="tag ok">Nabízejí: ${esc(i.payOffered)}</span>`:''}</div>
       <div class="rows">${rounds}${i.contact?`<div><i>Kontakt:</i> ${esc(i.contact)}</div>`:''}${i.note?`<div><i>Poznámka:</i> ${esc(i.note)}</div>`:''}</div>
       ${replyHtml(replyFor(i))}
-      ${hasRs(i)?`<details class="rs" data-rsd="${i.id}"><summary>Research o firmě</summary><div>${rsHtml(i.research)}${srcLinks(i.name)}</div></details>`:`<div class="act"><button data-rs="${i.id}">Doplnit research o firmě</button></div>`}
+      ${(deepFor(i.name)||hasRs(i))?`<details class="rs" data-rsd="${i.id}"><summary>Research o firmě</summary><div>${rsHtml(deepFor(i.name)||i.research)}${srcLinks(i.name)}</div></details>`:`<div class="act"><button data-rs="${i.id}">Doplnit research o firmě</button></div>`}
+      ${i.type!=='agentura'?`<div class="act"><button data-rsdeep="${i.id}">Podrobný research (Claude)</button></div>`:''}
       ${i.next||i.nextDate?`<div class="next ${late?'late':''}"><b>Další krok:</b> ${esc(i.next)}${i.nextDate?' — '+fmtD(i.nextDate):''}${late?' (po termínu)':''}</div>`:''}
       ${stageBtns(i)}
       <div class="act"><button data-e="${i.id}">Upravit</button><button class="del" data-d="${i.id}">Smazat</button></div>
@@ -431,6 +437,31 @@ function drawCharts(){
     ${salTxt}</div>`;
 }
 
+/* ---------- podrobný research (zadání pro Claude + import výsledku) ---------- */
+const deepFor=n=>(jobState.deep||{})[normName(n)]||'';
+const DEEP_FMT=`=== <název firmy přesně jako v seznamu> ===
+Co dělá: ...
+Sídlo: ...
+IČO a právní forma: ...
+Počet zaměstnanců: ... (rok)
+Pobočka v Praze: ...
+Obrat a zisk: ... (rok)
+Vlastník a skupina: ...
+Zákazníci a konkurence: ...
+Hodnocení zaměstnavatele: ... (Atmoskop, Glassdoor, LinkedIn)
+Aktuální zprávy: ... (datum)
+Co to znamená pro mě: ... (jak firma sedí k mému profilu a jaké jsou rizika)
+Zdroje: odkazy`;
+function deepPrompt(list){
+  const rows=list.map((j,i)=>(i+1)+'. '+j.company+' – '+j.title+(j.loc?' ('+j.loc+')':'')+(j.url?'\n   '+j.url:'')).join('\n');
+  return 'Udělej podrobný research těchto firem, kam jsem odpověděl na inzerát. U každé hledej na webu více zdrojů (web firmy, rejstřík a účetní závěrky na justice.cz nebo kurzy.cz, Atmoskop, Glassdoor, LinkedIn firmy, aktuální zprávy) a vycházej z mého CV v projektu. Čísla uváděj s rokem, co nenajdeš, napiš „nenalezeno“, nic si nevymýšlej. Každou firmu napiš jako samostatný blok přesně v tomto formátu, bloky za sebou v jednom textu, abych je mohl celé zkopírovat do aplikace:\n\n'+DEEP_FMT+'\n\nFirmy:\n'+rows;
+}
+function deepCompanies(){return allJobs().filter(j=>jobState.applied[j.id]).filter((j,i,a)=>a.findIndex(x=>normName(x.company)===normName(j.company))===i)}
+function deepImport(txt){
+  const parts=txt.split(/^\s*={3}\s*(.+?)\s*={3}\s*$/m);let n=0;
+  for(let i=1;i<parts.length;i+=2){const name=parts[i].trim(),body=(parts[i+1]||'').trim();if(name&&body){jobState.deep[normName(name)]=body;n++}}
+  return n;
+}
 /* ---------- research ---------- */
 /* Mimo claude.ai (aplikace z GitHubu, telefon) se research skládá zdarma z veřejných zdrojů: Wikidata, Wikipedie a ARES. */
 const ARES='https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/',WD='https://www.wikidata.org/w/api.php?format=json&origin=*&';
@@ -634,6 +665,7 @@ async function quick(id,k){
 }
 $('#list').addEventListener('click',e=>{const b=e.target.closest('[data-q]');if(b)quick(b.dataset.qi,b.dataset.q)});
 $('#list').addEventListener('click',e=>{const b=e.target.closest('[data-rs]');if(b)cardResearch(b)});
+$('#list').addEventListener('click',e=>{const b=e.target.closest('[data-rsdeep]');if(!b)return;const it=items.find(x=>x.id===b.dataset.rsdeep);if(it)toChat(deepPrompt([{company:it.name,title:it.pos||'',loc:'',url:(it.contact||'').match(/https?:\/\/\S+/)?.[0]||''}]),'')});
 $('#stats').addEventListener('click',e=>{const t=e.target.closest('.stat');if(!t)return;const v=t.dataset.flt||'';$('#f').value=($('#f').value===v&&v!=='')?'':v;render();const bar=document.querySelector('#viewApps .bar');if(bar)bar.scrollIntoView({behavior:'smooth',block:'start'})});
 /* ---------- inzeráty a hledání ---------- */
 const DEFAULT_SEARCHES=[
@@ -641,7 +673,7 @@ const DEFAULT_SEARCHES=[
  {id:'s2',portal:'linkedin',name:'Obchod – Praha',kw:'Key Account Manager, Account Manager, Sales Manager, Business Development Manager',loc:'Praha, Česko',radius:20,salary:75000,remote:false},
  {id:'s3',portal:'linkedin',name:'Obchod – remote Česko',kw:'Key Account Manager, Account Manager, Sales Manager, Business Development Manager',loc:'Česko',radius:0,salary:75000,remote:true}
 ];
-function normState(s){s=s||{};return {kind:'jobstate',id:'jobstate',applied:s.applied||{},replied:s.replied||{},fu:s.fu||{},tracked:s.tracked||{},del:s.del||{},seen:s.seen||{},hid:s.hid||{},manual:s.manual||[],gone:s.gone||{},replies:s.replies||{},searches:((s.searches&&s.searches.length)?s.searches:JSON.parse(JSON.stringify(DEFAULT_SEARCHES))).map(x=>+x.salary===80000?{...x,salary:75000}:x)}}
+function normState(s){s=s||{};return {kind:'jobstate',id:'jobstate',applied:s.applied||{},replied:s.replied||{},fu:s.fu||{},tracked:s.tracked||{},del:s.del||{},seen:s.seen||{},hid:s.hid||{},manual:s.manual||[],gone:s.gone||{},deep:s.deep||{},replies:s.replies||{},searches:((s.searches&&s.searches.length)?s.searches:JSON.parse(JSON.stringify(DEFAULT_SEARCHES))).map(x=>+x.salary===80000?{...x,salary:75000}:x)}}
 let jobState=normState((()=>{try{return JSON.parse(localStorage.getItem('hp_jobstate')||'null')}catch(e){return null}})());
 let JOBS=[],REPLIES=[],PUB=[],jobsInfo={updated:'',error:''},sEdit=null;
 /* dopis k firmě: přes inzerát, ze kterého záznam vznikl, jinak přes odkaz v kontaktu */
@@ -723,14 +755,14 @@ function jobCard(j){
   <span class="tag ${ap?'ok':nw?'new':'g'}">${ap?'Odpovězeno':nw?'Nové':'Viděno'}</span></div>
   <div class="tags">${gone?'<span class="tag bad">Už neaktivní</span>':''}<span class="tag ${SRCC[j.src]||'g'}">Zdroj: ${SRC[j.src]||'Jiný portál'}</span>${j.salary?`<span class="tag">${esc(j.salary)}</span>`:'<span class="tag g">plat neuveden</span>'}${j.fit?`<span class="tag ${j.fit==='A'?'ok':j.fit==='B'?'new':'g'}" title="${esc(j.why||'')}">Shoda ${j.fit}</span>`:''}${wm?`<span class="tag ${wm[1]}">${wm[0]}</span>`:''}${ap?`<span class="tag ok">odpovězeno ${fmtD(ap)}</span>`:''}${rec&&rec.payOffered?`<span class="tag ok">Nabízejí: ${esc(rec.payOffered)}</span>`:''}${rec&&rec.salary?`<span class="tag">Můj fix: ${money(rec.salary)}</span>`:''}${S.replied[j.id]?`<span class="tag ok">ozvali se ${fmtD(S.replied[j.id])}</span>`:''}${fuDue(j.id)?`<span class="tag" style="background:#fde68a;color:#92400e">Ozvi se znovu · ${fuDays(j.id)} dní bez odpovědi</span>`:''}</div>
   ${j.why?`<div class="rows"><div><i>Proč:</i> ${esc(j.why)}</div></div>`:''}${j.note?`<div class="rows"><div><i>Poznámka:</i> ${esc(j.note)}</div></div>`:''}
-  ${j.research?`<details class="rs"><summary>Research o firmě</summary><div>${rsHtml(j.research)}${srcLinks(j.company)}</div></details>`:(j.fit&&j.fit!=='C'&&j.type!=='agentura'?srcLinks(j.company):'')}
+  ${(deepFor(j.company)||j.research)?`<details class="rs"><summary>${deepFor(j.company)?'Podrobný research o firmě':'Research o firmě'}</summary><div>${rsHtml(deepFor(j.company)||j.research)}${srcLinks(j.company)}</div></details>`:(j.fit&&j.fit!=='C'&&j.type!=='agentura'?srcLinks(j.company):'')}
   ${recordHtml(rec)}
   ${replyHtml(replyOf(j.id))}
   <div class="act"><a class="lnk" href="${esc(j.url)}" target="_blank" rel="noopener" data-open="${esc(j.id)}">Otevřít inzerát</a>
   <label class="ck"><input type="checkbox" data-ap="${esc(j.id)}"${ap?' checked':''}> Odpověděl jsem</label>
   ${ap?`<label class="ck"><input type="checkbox" data-rp="${esc(j.id)}"${S.replied[j.id]?' checked':''}> Ozvali se</label>`:''}
   ${fuDue(j.id)?`<button data-fu="${esc(j.id)}">Follow-up</button><label class="ck"><input type="checkbox" data-fud="${esc(j.id)}"> Follow-up poslán</label>`:''}
-  ${ap?`<button class="pri" data-edit="${esc(j.id)}">Upravit</button>`:''}<button data-reply="${esc(j.id)}">Odpověď</button><button data-mine="${esc(j.id)}">Moje odpověď</button><button data-gone="${esc(j.id)}">${gone?'Je aktivní':'Už neaktivní'}</button><button data-adopt="${esc(j.id)}">Do oslovení</button><button data-hide="${esc(j.id)}">${S.hid[j.id]?'Vrátit':'Skrýt'}</button><button data-del="${esc(j.id)}">Smazat</button></div></div>`;
+  ${ap?`<button data-deep="${esc(j.id)}">Podrobný research</button>`:''}${ap?`<button class="pri" data-edit="${esc(j.id)}">Upravit</button>`:''}<button data-reply="${esc(j.id)}">Odpověď</button><button data-mine="${esc(j.id)}">Moje odpověď</button><button data-gone="${esc(j.id)}">${gone?'Je aktivní':'Už neaktivní'}</button><button data-adopt="${esc(j.id)}">Do oslovení</button><button data-hide="${esc(j.id)}">${S.hid[j.id]?'Vrátit':'Skrýt'}</button><button data-del="${esc(j.id)}">Smazat</button></div></div>`;
 }
 function renderJobs(){
   const box=$('#jobsBody');if(!box)return;
@@ -870,6 +902,9 @@ const onCardClick=e=>{
   const g=a=>{const el=e.target.closest('['+a+']');return el?el.getAttribute(a):null};
   const ed=g('data-edit');if(ed){editJob(ed);return}
   if(g('data-more')){shown+=PAGE;renderJobs();return}
+  const dp=g('data-deep');if(dp){const j=allJobs().find(x=>x.id===dp);if(j)toChat(deepPrompt([j]),'');return}
+  if(g('data-deepall')){const l=deepCompanies();if(!l.length){toast('Zatím nemáš žádný odpovězený inzerát');return}toChat(deepPrompt(l),'');return}
+  if(g('data-deepsave')){const n=deepImport($('#deepTxt').value);if(n){$('#deepTxt').value='';saveJobState();toast('Research uložen pro '+n+' firem')}else toast('Nenašel jsem bloky ve tvaru „=== Firma ===“');return}
   const mine=g('data-mine');if(mine){openReply(mine);return}
   const gn=g('data-gone');if(gn){const j=allJobs().find(x=>x.id===gn);if(j){jobState.gone[gn]=isGone(j)?0:today;saveJobState()}return}
   const o=g('data-open'),h=g('data-hide'),ad=g('data-adopt'),rp=g('data-reply'),fu=g('data-fu'),dl=g('data-del');
@@ -897,7 +932,7 @@ const onCardChange=e=>{
   saveJobState();
   if(e.target.checked){const j=allJobs().find(x=>x.id===id);if(j)trackJob(j)}
 };
-['#jobsBody','#todayBody'].forEach(q=>{$(q).addEventListener('click',onCardClick);$(q).addEventListener('change',onCardChange)});
+['#jobsBody','#todayBody','#jdeep'].forEach(q=>{$(q).addEventListener('click',onCardClick);$(q).addEventListener('change',onCardChange)});
 $('#searchBody').addEventListener('click',e=>{
   const se=e.target.dataset.se,sd=e.target.dataset.sd;
   if(se)openSearch(jobState.searches.find(x=>x.id===se));
@@ -947,7 +982,7 @@ $('#rpIn').onchange=e=>{const f=e.target.files[0];if(!f)return;f.text().then(t=>
 /* ---------- synchronizace ---------- */
 const lsJson=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))||d}catch(e){return d}};
 let syncCfg=lsJson('hp_sync',null),syncTimer=0,syncBusy=false,syncAgain=false,syncApplying=false;
-const MAPS=['applied','replied','fu','tracked','del','seen','hid','gone','replies'],LISTS=['manual','searches'];
+const MAPS=['applied','replied','fu','tracked','del','seen','hid','gone','deep','replies'],LISTS=['manual','searches'];
 const byId=a=>Object.fromEntries((a||[]).filter(x=>x&&x.id).map(x=>[x.id,x]));
 function snapshot(){const o={items:byId(items)};MAPS.forEach(k=>o[k]={...jobState[k]});LISTS.forEach(k=>o[k]=byId(jobState[k]));return JSON.parse(JSON.stringify(o))}
 const canon=v=>v&&typeof v==='object'?(Array.isArray(v)?'['+v.map(canon).join(',')+']':'{'+Object.keys(v).sort().map(k=>JSON.stringify(k)+':'+canon(v[k])).join(',')+'}'):JSON.stringify(v);
@@ -965,7 +1000,7 @@ function merge3(base,loc,rem){const out={};
     out[sec]=o});
   return out}
 function applySnapshot(d){syncApplying=true;
-  items=Object.values(d.items);MAPS.forEach(k=>jobState[k]=d[k]);LISTS.forEach(k=>jobState[k]=Object.values(d[k]));
+  items=Object.values(d.items);MAPS.forEach(k=>jobState[k]=d[k]||{});LISTS.forEach(k=>jobState[k]=Object.values(d[k]));
   lsSave();persistJobState();syncApplying=false;refreshReplies();render();renderJobs();renderSearch()}
 async function api(action,extra){
   const c=new AbortController(),t=setTimeout(()=>c.abort(),20000);
