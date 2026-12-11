@@ -28271,6 +28271,25 @@
    "why": "Náborová agentura, klient i produkt jsou v alertu neuvedené; neověřeno z textu inzerátu.",
    "type": "agentura",
    "applyVia": "LinkedIn"
+  },
+  {
+   "id": "https://www.jobs.cz/rpd/2001575436/",
+   "src": "jobs",
+   "title": "SENIOR SALES REPRESENTATIVE pro prodej IT služeb (IČO+fix)",
+   "company": "Algotech, a.s.",
+   "loc": "Praha-Karlín",
+   "salary": "fix + provize (IČO)",
+   "mode": "hybrid",
+   "url": "https://www.jobs.cz/rpd/2001575436/",
+   "first": "2026-12-11",
+   "note": "",
+   "fit": "A",
+   "why": "Prodej IT řešení středním a velkým firmám, 7+ let IT obchodu, CRM/ERP, sedí na ESET, Signi, Konica Minolta.",
+   "type": "firma",
+   "contract": "ico",
+   "brief": "Rozvoj klientů a hledání nových obchodů, jednání, spolupráce s delivery týmy, plnění obchodního plánu. Požadují 7+ let obchodu v IT, prodej IT řešení středním a velkým firmám, orientaci v LMS/CRM/ERP, zájem o cloud (IaaS). IČO, fix + provize. Inzerát uvádí práci převážně z domova i jen občasný home office – ověřit.",
+   "contactPerson": "",
+   "applyVia": "formulář na jobs.cz"
   }
  ]
 }
