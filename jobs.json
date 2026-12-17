@@ -2,6 +2,25 @@
  "updated": "2026-12-17",
  "jobs": [
   {
+   "id": "https://tym.k2.cz/obchodnik",
+   "src": "web",
+   "title": "Obchodník",
+   "company": "K2 atmitec",
+   "loc": "Praha (i Brno, Ostrava)",
+   "salary": "",
+   "mode": "",
+   "url": "https://tym.k2.cz/obchodnik",
+   "first": "2026-12-17",
+   "note": "",
+   "fit": "A",
+   "why": "Český ERP systém; navazuje na prodej ERP a CRM v Konica Minolta.",
+   "type": "firma",
+   "contract": "hpp",
+   "brief": "Péče o stávající klienty a jejich rozvoj, oslovování nových, zpracování poptávek, nabídky a jejich prezentace, reporting. Nabízejí fix a provize, služební auto, notebook, telefon, 5 týdnů dovolené.",
+   "contactPerson": "",
+   "applyVia": "formulář na webu (přílohy max. 2 MB), kariera@k2.cz"
+  },
+  {
    "id": "https://www.cocuma.co/job/account-manager/9399/",
    "src": "cocuma",
    "title": "Account Manager",
