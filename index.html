@@ -113,6 +113,8 @@ button[data-reply],button[data-mine]{background:#fae8ff;border-color:#f0abfc;col
 .toast{position:fixed;left:50%;bottom:80px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:9px 16px;border-radius:99px;font-size:13.5px;opacity:0;pointer-events:none;transition:opacity .2s;z-index:20;max-width:90vw;text-align:center}
 .toast.on{opacity:1}
 [hidden]{display:none!important}
+.appsearch{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);padding:8px 0;margin-bottom:4px}
+.appsearch .hint{margin:6px 0 0}
 .tabs{display:flex;gap:6px;margin-bottom:12px}
 .tabs button{flex:1;padding:10px 6px;font-weight:600}
 .tabs button.on{background:var(--acc);border-color:var(--acc);color:#fff}
@@ -159,11 +161,13 @@ button[data-reply],button[data-mine]{background:#fae8ff;border-color:#f0abfc;col
   <div class="tabs" id="tabs"><button data-t="today" class="on">Dnes<b id="todayBadge"></b></button><button data-t="apps">Moje oslovení</button><button data-t="jobs">Inzeráty<b id="newBadge"></b></button><button data-t="search">Hledání</button><button data-t="rounds">Kola</button><button data-t="summary">Summary</button></div>
   <div id="viewToday"><div id="todayBody"></div></div>
   <div id="viewApps" hidden>
+  <div class="appsearch"><input id="q" type="search" placeholder="🔍 Hledat oslovenou firmu…" aria-label="Hledat oslovenou firmu" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="search"><div class="hint" id="qInfo" hidden></div></div>
+  <div id="appsTop">
   <div class="stats" id="stats"></div>
   <p class="hint">Klikni na dlaždici a zobrazí se ti ty firmy. Kolo nebo ukončení nastavíš tlačítky přímo na kartě.</p>
   <details class="charts" id="charts" open><summary>Grafy</summary><div id="chartBody"></div></details>
+  </div>
   <div class="bar">
-    <input id="q" placeholder="Hledat firmu, pozici…">
     <select id="f">
       <option value="">Vše</option>
       <option value="open">Probíhá</option>
@@ -387,9 +391,11 @@ async function remove(id){
 }
 
 /* ---------- render ---------- */
+/* hledání bez ohledu na velikost písmen a diakritiku */
+function plain(s){return String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()}
 function render(){
   refreshReplies();renderLetters();renderSummary();renderRounds();
-  const q=$('#q').value.toLowerCase(),f=$('#f').value,fc=$('#fc').value,fm=$('#fm').value;
+  const q=plain($('#q').value.trim()),f=$('#f').value,fc=$('#fc').value,fm=$('#fm').value;
   const open=items.filter(i=>i.status==='open').length;
   const iv=items.filter(i=>reached(i)>=1).length;
   const offers=items.filter(i=>i.status==='offer'||i.status==='accepted').length;
@@ -400,13 +406,15 @@ function render(){
   let list=items.filter(i=>{
     if(fc&&!(i.contract===fc||i.contract==='both'))return false;
     if(fm&&i.workmode!==fm)return false;
-    if(q&&!((i.name||'')+(i.pos||'')+(i.note||'')).toLowerCase().includes(q))return false;
+    if(q&&!plain([i.name,i.pos,i.note,i.contact].join(' ')).includes(q))return false;
     if(f==='open')return i.status==='open';
     if(f==='iv')return reached(i)>=1;
     if(f==='offer')return i.status==='offer'||i.status==='accepted';
     if(f==='no')return i.status==='rejected'||i.status==='declined'||i.status==='ended';
     return true;
   }).sort((a,b)=>(b.date||'').localeCompare(a.date||''));
+  $('#appsTop').hidden=!!q;$('#qInfo').hidden=!q;
+  if(q)$('#qInfo').textContent=`Nalezeno: ${list.length} z ${items.length}${f||fc||fm?' (je zapnutý i filtr níže)':''}`;
   if(!list.length){$('#list').innerHTML=`<div class="empty">${items.length?'Nic nenalezeno.':'Zatím tu nic není. Klikni na „+ Přidat“.'}</div>`;return}
   $('#list').innerHTML=list.map(i=>{
     const st=STATUS[i.status]||STATUS.open;
@@ -676,7 +684,7 @@ $('#add').onclick=()=>openForm();
 $('#cancel').onclick=closeForm;
 $('#save').onclick=save;
 $('#m').addEventListener('click',e=>{if(e.target.id==='m')closeForm()});
-$('#q').oninput=render;$('#f').onchange=render;$('#fc').onchange=render;$('#fm').onchange=render;
+$('#q').oninput=()=>{render();const l=$('#list');l.style.scrollMarginTop='70px';if(l.getBoundingClientRect().top<0)l.scrollIntoView()};$('#f').onchange=render;$('#fc').onchange=render;$('#fm').onchange=render;
 $('#list').addEventListener('click',e=>{
   const ed=e.target.dataset.e,de=e.target.dataset.d;
   if(ed)openForm(items.find(x=>x.id===ed));
