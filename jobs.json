@@ -1,6 +1,773 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "jobs": [
+  {
+   "id": "https://beta.jobs.cz/nabidka/d5615bc0-8e4b-4c05-93d8-d4f39092655c/",
+   "src": "jobs",
+   "title": "Rozvíjejte obchod v prostředí IT infrastruktury | Senior Account Manager | Hybrid",
+   "company": "DRILL Business Services (klient neuveden)",
+   "loc": "Praha",
+   "salary": "",
+   "mode": "hybrid",
+   "url": "https://beta.jobs.cz/nabidka/d5615bc0-8e4b-4c05-93d8-d4f39092655c/",
+   "first": "2026-12-17",
+   "note": "",
+   "fit": "A",
+   "why": "IT infrastruktura, datová centra a cybersecurity pro enterprise a veřejný sektor přesně sedí.",
+   "type": "agentura",
+   "contract": "hpp",
+   "brief": "Strategické vztahy s firemními zákazníky (public i enterprise), rozvoj portfolia a nové příležitosti v IT infrastruktuře. Nabízí fix a nadstandardní provize, auto i soukromě a flexibilitu.",
+   "contactPerson": "Barbora Mrázková",
+   "applyVia": "formulář na jobs.cz"
+  },
+  {
+   "id": "https://www.startupjobs.cz/nabidka/110161/sales-manager-pro-ai-transformaci-firem",
+   "src": "startupjobs",
+   "title": "Sales Manager pro AI transformaci firem",
+   "company": "Granotic",
+   "loc": "Praha (remote)",
+   "salary": "",
+   "mode": "remote",
+   "url": "https://www.startupjobs.cz/nabidka/110161/sales-manager-pro-ai-transformaci-firem",
+   "first": "2026-12-17",
+   "note": "",
+   "fit": "A",
+   "why": "B2B akvizice AI řešení u středních a velkých firem, sedí na jeho IT/SW prodej.",
+   "type": "firma",
+   "contract": "",
+   "brief": "Aktivní akvizice, jednání s majiteli a CEO a vedení obchodu až po uzavření, spolupráce s CEO a AI architekty. Požaduje B2B sales ze software/tech prostředí; motivační systém vázaný na výsledky.",
+   "contactPerson": "",
+   "applyVia": "formulář na StartupJobs",
+   "research": "Co dělá: AI transformace firem: platforma, AI agenti a implementace\nSídlo: nevím\nPočet zaměstnanců: nevím\nPobočka v Praze: dle inzerátu lokalita Praha, práce remote\nOdhadovaný roční obrat: nevím\nZajímavost: vlastní Granotic Platforma, zaměření i na firmy řízené majiteli"
+  },
+  {
+   "id": "https://www.linkedin.com/jobs/view/4503096145/",
+   "src": "linkedin",
+   "title": "Inside Regional Account Manager",
+   "company": "Fortinet",
+   "loc": "Praha",
+   "salary": "",
+   "mode": "hybrid",
+   "url": "https://www.linkedin.com/jobs/view/4503096145/",
+   "first": "2026-12-17",
+   "note": "",
+   "fit": "A",
+   "why": "Kyberbezpečnost a lov nových klientů, jde ale o juniornější inside sales roli.",
+   "type": "firma",
+   "contract": "hpp",
+   "brief": "Account manager pro komerční zákazníky v regionu, získávání nových log, podpora partnerů a forecast v Salesforce. Požaduje 2+ roky v inside sales a ideálně zkušenost z cyber/networkingu.",
+   "contactPerson": "",
+   "applyVia": "LinkedIn",
+   "research": "Co dělá: světový dodavatel kybernetické bezpečnosti (firewally FortiGate, SASE, SecOps)\nSídlo: Sunnyvale, Kalifornie, USA\nPočet zaměstnanců: cca 14 000 (odhad 2025)\nPobočka v Praze: ano, obchodní zastoupení pro ČR\nOdhadovaný roční obrat: cca 6 mld. USD (odhad 2025)\nZajímavost: prodej přes distribuci a partnery, tendry a veřejný sektor"
+  },
+  {
+   "id": "https://beta.jobs.cz/nabidka/172aae28-7f8f-4363-8abd-0122fbfc199f/",
+   "src": "jobs",
+   "title": "Akviziční Key Account Manager (B2B)",
+   "company": "Renturi s.r.o.",
+   "loc": "Praha-Vršovice / Ostrava",
+   "salary": "80 000 – 100 000 Kč",
+   "mode": "",
+   "url": "https://beta.jobs.cz/nabidka/172aae28-7f8f-4363-8abd-0122fbfc199f/",
+   "first": "2026-12-17",
+   "note": "",
+   "fit": "B",
+   "why": "B2B akvizice u velkých firem na úrovni managementu, ale mimo IT.",
+   "type": "firma",
+   "contract": "",
+   "brief": "Oslovování nových firemních klientů, nabídky a smlouvy na dlouhodobé B2B služby na míru a péče o získané klienty. Požaduje obchodního ducha a řidičák B; 80–100 tis. Kč plus neomezené provize.",
+   "contactPerson": "Jan Krivý",
+   "applyVia": "formulář na jobs.cz",
+   "research": "Co dělá: dlouhodobé B2B služby na míru pro firmy (obor inzerát neupřesňuje)\nSídlo: Praha (podle rejstříků Praha 5)\nPočet zaměstnanců: nevím\nPobočka v Praze: inzerát uvádí pracoviště Praha-Vršovice\nOdhadovaný roční obrat: nevím\nZajímavost: rejstříkový profil: IČO 28405757"
+  },
+  {
+   "id": "https://securitas.jobs.cz/pd/2001594599",
+   "src": "jobs",
+   "title": "Business Development Manager",
+   "company": "SECURITAS ČR s.r.o.",
+   "loc": "Praha-Nové Město",
+   "salary": "",
+   "mode": "hybrid",
+   "url": "https://securitas.jobs.cz/pd/2001594599",
+   "first": "2026-12-17",
+   "note": "",
+   "fit": "B",
+   "why": "B2B akvizice komplexních řešení včetně tendrů, obor fyzické bezpečnosti je příbuzný jen zčásti.",
+   "type": "firma",
+   "contract": "hpp",
+   "brief": "Akvizice napříč segmenty, práce se stakeholdery, tendry, nacenění a prezentace bezpečnostních řešení. Požaduje B2B zkušenosti, angličtinu a řidičák; služební auto i soukromě.",
+   "contactPerson": "Andrea Borecká",
+   "applyVia": "formulář na jobs.cz",
+   "research": "Co dělá: bezpečnostní služby a technologie\nSídlo: Praha 2, Kateřinská\nPočet zaměstnanců: v ČR nevím; skupina přes 300 000 celosvětově (dle inzerátu)\nPobočka v Praze: ano, sídlo v Praze\nOdhadovaný roční obrat: cca 1,8 mld. Kč (dle Forbes.cz, poslední zveřejněný rok)\nZajímavost: součást švédské skupiny Securitas"
+  },
+  {
+   "id": "https://csg.jobs.cz/pd/2001594549",
+   "src": "jobs",
+   "title": "Business Development Manager",
+   "company": "TATRA DEFENCE VEHICLE a.s.",
+   "loc": "Praha-Karlín",
+   "salary": "",
+   "mode": "",
+   "url": "https://csg.jobs.cz/pd/2001594549",
+   "first": "2026-12-17",
+   "note": "",
+   "fit": "B",
+   "why": "Komplexní B2B obchod a tendry sedí, obranný a technický průmysl ale v CV nemá.",
+   "type": "firma",
+   "contract": "hpp",
+   "brief": "Rozvoj obchodu v obranném průmyslu na zahraničních trzích, nabídky, vyjednávání a předání zakázek. Požaduje 5 let obchodu v průmyslu, angličtinu C1 a cestování; smlouva na dobu určitou.",
+   "contactPerson": "",
+   "applyVia": "formulář na jobs.cz",
+   "research": "Co dělá: vývoj a výroba obrněných a speciálních vozidel (skupina CSG)\nSídlo: Praha-Karlín, výroba v Kopřivnici\nPočet zaměstnanců: 500+ dle inzerátu (průměr 198 v roce 2024)\nPobočka v Praze: ano, Karlín\nOdhadovaný roční obrat: cca 4,93 mld. Kč (2025, Ekonomický deník)\nZajímavost: tržby meziročně +63 %"
+  },
+  {
+   "id": "https://www.linkedin.com/jobs/view/4501473398/",
+   "src": "linkedin",
+   "title": "Senior Director, Global Sales, Central Europe",
+   "company": "Autodesk",
+   "loc": "Česko (remote)",
+   "salary": "",
+   "mode": "remote",
+   "url": "https://www.linkedin.com/jobs/view/4501473398/",
+   "first": "2026-12-17",
+   "note": "",
+   "fit": "B",
+   "why": "Seniorní vedení enterprise SW obchodu, ale řízení manažerů v oboru CAD/AEC softwaru.",
+   "type": "firma",
+   "contract": "hpp",
+   "brief": "Vedení týmů manažerů a Account Executives v regionu, upsell i nová akvizice a víceleté plány. Požaduje 12+ let B2B tech prodeje, z toho 4 roky vedení obchodních týmů, a angličtinu.",
+   "contactPerson": "",
+   "applyVia": "LinkedIn",
+   "research": "Co dělá: software pro projektování, stavebnictví a výrobu (AutoCAD, Revit)\nSídlo: San Francisco, USA\nPočet zaměstnanců: cca 15 000 (odhad 2025)\nPobočka v Praze: nevím\nOdhadovaný roční obrat: cca 7 mld. USD (fiskální rok 2026, odhad)\nZajímavost: role v rámci Global Expansion Sales pro střední Evropu"
+  },
+  {
+   "id": "https://www.linkedin.com/jobs/view/4503065392/",
+   "src": "linkedin",
+   "title": "Regional Sales Development Leader",
+   "company": "TÜV SÜD Czech",
+   "loc": "Praha",
+   "salary": "",
+   "mode": "hybrid",
+   "url": "https://www.linkedin.com/jobs/view/4503065392/",
+   "first": "2026-12-17",
+   "note": "",
+   "fit": "B",
+   "why": "Rozvoj obchodu a KAM napříč zeměmi, obor testování a certifikace.",
+   "type": "firma",
+   "contract": "hpp",
+   "brief": "Rozvoj obchodu ve východní Evropě, strategické příležitosti, sjednocení KAM a obchodních přehledů bez přímého vedení týmů. Výběrové řízení probíhá v angličtině.",
+   "contactPerson": "",
+   "applyVia": "LinkedIn",
+   "research": "Co dělá: testování, inspekce, certifikace a poradenství\nSídlo: Praha (mateřská skupina v Mnichově)\nPočet zaměstnanců: nevím\nPobočka v Praze: ano\nOdhadovaný roční obrat: nevím\nZajímavost: dle tiskové zprávy firmy v roce 2024 výrazný růst tržeb"
+  },
+  {
+   "id": "https://www.linkedin.com/jobs/view/4503205678/",
+   "src": "linkedin",
+   "title": "International Sales Manager",
+   "company": "BM4U s.r.o. (klient neuveden)",
+   "loc": "Praha",
+   "salary": "",
+   "mode": "hybrid",
+   "url": "https://www.linkedin.com/jobs/view/4503205678/",
+   "first": "2026-12-17",
+   "note": "",
+   "fit": "B",
+   "why": "Mezinárodní B2B akvizice a KAM, preferují ale výrobní a technické obory.",
+   "type": "agentura",
+   "contract": "hpp",
+   "brief": "Mezinárodní obchodní strategie, akvizice nových trhů, klíčoví zákazníci a celý prodejní cyklus. Požaduje B2B zkušenost, angličtinu C1, češtinu a 30–50 % cestování.",
+   "contactPerson": "",
+   "applyVia": "LinkedIn"
+  },
+  {
+   "id": "https://comap-control.jobs.cz/pd/2001595670",
+   "src": "jobs",
+   "title": "Product Owner – Industrial Communications",
+   "company": "ComAp a.s.",
+   "loc": "Praha-Holešovice",
+   "salary": "",
+   "mode": "",
+   "url": "https://comap-control.jobs.cz/pd/2001595670",
+   "first": "2026-12-17",
+   "note": "",
+   "fit": "C",
+   "why": "Produktová a technická role (průmyslové komunikační protokoly), ne obchod.",
+   "type": "firma",
+   "contract": "hpp",
+   "brief": "Strategie a specifikace komunikačních protokolů (IEC 61850, DNP3, Profinet, BACnet) pro řídicí jednotky. Požaduje technické zázemí v průmyslové komunikaci a angličtinu.",
+   "contactPerson": "",
+   "applyVia": "formulář na jobs.cz"
+  },
+  {
+   "id": "https://beta.jobs.cz/nabidka/53e21149-15e9-497c-bf2f-016f1a8b6a71/",
+   "src": "jobs",
+   "title": "Operations Director | Premium Hospitality & Gastronomy",
+   "company": "GROWTH VENTURES s.r.o.",
+   "loc": "Praha",
+   "salary": "100 000 – 150 000 Kč",
+   "mode": "",
+   "url": "https://beta.jobs.cz/nabidka/53e21149-15e9-497c-bf2f-016f1a8b6a71/",
+   "first": "2026-12-17",
+   "note": "",
+   "fit": "C",
+   "why": "Řízení gastro a eventového provozu, mimo jeho obor.",
+   "type": "firma",
+   "contract": "both",
+   "brief": "Komplexní řízení gastronomického a eventového konceptu, vedení týmu a odpovědnost za ekonomické výsledky. Požaduje seniorní zkušenost z gastronomie a hospitality.",
+   "contactPerson": "",
+   "applyVia": "formulář na jobs.cz"
+  },
+  {
+   "id": "https://beta.jobs.cz/firma/yx22et-philip-morris-cr/nabidka/a1168f73-8f91-4991-b21c-f203f18dd3c4/",
+   "src": "jobs",
+   "title": "Senior Specialista/Manager Trade Marketingu",
+   "company": "Philip Morris ČR",
+   "loc": "Praha-Nové Město",
+   "salary": "",
+   "mode": "hybrid",
+   "url": "https://beta.jobs.cz/firma/yx22et-philip-morris-cr/nabidka/a1168f73-8f91-4991-b21c-f203f18dd3c4/",
+   "first": "2026-12-17",
+   "note": "",
+   "fit": "C",
+   "why": "Trade marketing, ne B2B prodej v jeho oboru.",
+   "type": "firma",
+   "contract": "hpp",
+   "brief": "Plánování a spouštění komerčních aktivit v prodejnách IQOS, zákaznickém centru a e-commerce. Požaduje VŠ a pokročilou angličtinu.",
+   "contactPerson": "",
+   "applyVia": "formulář na jobs.cz"
+  },
+  {
+   "id": "https://beta.jobs.cz/nabidka/d361dfdd-50fe-4da7-a082-9cd330189e4b/",
+   "src": "jobs",
+   "title": "HR Manager - zaměření na procesy/s cestováním po ČR",
+   "company": "Adamantem HR s.r.o. (klient neuveden)",
+   "loc": "Praha",
+   "salary": "150 000 – 250 000 Kč",
+   "mode": "",
+   "url": "https://beta.jobs.cz/nabidka/d361dfdd-50fe-4da7-a082-9cd330189e4b/",
+   "first": "2026-12-17",
+   "note": "",
+   "fit": "C",
+   "why": "HR role.",
+   "type": "agentura",
+   "contract": "ico",
+   "brief": "Koordinace náboru a HR procesů napříč firmami investiční skupiny. Požaduje 5+ let v HR a angličtinu.",
+   "contactPerson": "",
+   "applyVia": "formulář na jobs.cz"
+  },
+  {
+   "id": "https://beta.jobs.cz/nabidka/8f4ff308-4dae-48a6-85e8-9c5aed0b4623/",
+   "src": "jobs",
+   "title": "Key Account Manager – Fleet Sales",
+   "company": "FORD MOTOR COMPANY, s. r. o.",
+   "loc": "Praha-Karlín",
+   "salary": "",
+   "mode": "hybrid",
+   "url": "https://beta.jobs.cz/nabidka/8f4ff308-4dae-48a6-85e8-9c5aed0b4623/",
+   "first": "2026-12-17",
+   "note": "",
+   "fit": "C",
+   "why": "Požaduje aspoň 3 roky v automotive, které v CV nemá.",
+   "type": "firma",
+   "contract": "hpp",
+   "brief": "Rozvoj flotilového prodeje, vztahy s leasingovými společnostmi a velkými zákazníky, podpora tendrů dealerů. Požaduje automotive praxi, hunter mindset a pokročilou angličtinu; bonusy a auto i soukromě.",
+   "contactPerson": "",
+   "applyVia": "formulář na jobs.cz"
+  },
+  {
+   "id": "https://bidfood.jobs.cz/pd/2001559349",
+   "src": "jobs",
+   "title": "Nákupčí_sortiment masa",
+   "company": "Bidfood Kralupy s.r.o.",
+   "loc": "Kralupy nad Vltavou",
+   "salary": "",
+   "mode": "",
+   "url": "https://bidfood.jobs.cz/pd/2001559349",
+   "first": "2026-12-17",
+   "note": "",
+   "fit": "C",
+   "why": "Nákupní role v potravinářství.",
+   "type": "firma",
+   "contract": "hpp",
+   "brief": "Operativní a strategický nákup masných surovin a vyjednávání s dodavateli. Požaduje zkušenost nákupčího a komunikativní angličtinu.",
+   "contactPerson": "",
+   "applyVia": "formulář na jobs.cz"
+  },
+  {
+   "id": "https://manpower.jobs.cz/pd/2001594277",
+   "src": "jobs",
+   "title": "Obchodní zástupce pro bezpečnostní systémy",
+   "company": "ManpowerGroup (klient neuveden)",
+   "loc": "Praha",
+   "salary": "60 000 – 90 000 Kč",
+   "mode": "",
+   "url": "https://manpower.jobs.cz/pd/2001594277",
+   "first": "2026-12-17",
+   "note": "",
+   "fit": "C",
+   "why": "Terénní prodej fyzických bezpečnostních technologií, kde požadují specifickou zkušenost.",
+   "type": "agentura",
+   "contract": "hpp",
+   "brief": "Akvizice bezpečnostních a instalačních firem, produktové prezentace a péče o menší portfolio. Požaduje zkušenost s alarmy a kamerami; variabilní složka a auto i soukromě.",
+   "contactPerson": "Andrea Bolvanová",
+   "applyVia": "formulář na jobs.cz"
+  },
+  {
+   "id": "https://beta.jobs.cz/nabidka/6ede9e12-7bf8-4f4f-8e1a-c9a47f50d78d/",
+   "src": "jobs",
+   "title": "Project Manager - divize Interiéry",
+   "company": "MIBA s.r.o.",
+   "loc": "Modletice",
+   "salary": "",
+   "mode": "hybrid",
+   "url": "https://beta.jobs.cz/nabidka/6ede9e12-7bf8-4f4f-8e1a-c9a47f50d78d/",
+   "first": "2026-12-17",
+   "note": "",
+   "fit": "C",
+   "why": "Realizace interiérů a nábytku, mimo jeho obor.",
+   "type": "firma",
+   "contract": "both",
+   "brief": "Řízení interiérových zakázek v B2B i B2C od poptávky po realizaci. Požaduje praxi v realizacích interiérů.",
+   "contactPerson": "",
+   "applyVia": "formulář na jobs.cz"
+  },
+  {
+   "id": "https://beta.jobs.cz/nabidka/ffc32e03-29af-4d70-95ad-358cce554ce3/",
+   "src": "jobs",
+   "title": "Key Account Manager - Jižní a Severní Morava",
+   "company": "Farmak International s.r.o.",
+   "loc": "Praha-Michle (region Morava)",
+   "salary": "",
+   "mode": "",
+   "url": "https://beta.jobs.cz/nabidka/ffc32e03-29af-4d70-95ad-358cce554ce3/",
+   "first": "2026-12-17",
+   "note": "",
+   "fit": "C",
+   "why": "Farmaceutický KAM pro Moravu.",
+   "type": "firma",
+   "contract": "hpp",
+   "brief": "Návštěvy klíčových zákazníků, sledování tendrů a akvizice v regionu Morava. Požaduje 3 roky jako KAM; služební auto a 5 týdnů dovolené.",
+   "contactPerson": "Magda Kaprova",
+   "applyVia": "formulář na jobs.cz"
+  },
+  {
+   "id": "https://beta.jobs.cz/firma/yczt6y-dodo-czech-s-r-o/nabidka/47ca8156-e102-4352-868f-42f0ad29e0fb/",
+   "src": "jobs",
+   "title": "Group Franchise Specialist/Manager",
+   "company": "DoDo Czech s.r.o.",
+   "loc": "Praha-Karlín",
+   "salary": "",
+   "mode": "hybrid",
+   "url": "https://beta.jobs.cz/firma/yczt6y-dodo-czech-s-r-o/nabidka/47ca8156-e102-4352-868f-42f0ad29e0fb/",
+   "first": "2026-12-17",
+   "note": "",
+   "fit": "C",
+   "why": "Procesy a analytika franšízového modelu v logistice.",
+   "type": "firma",
+   "contract": "hpp",
+   "brief": "Budování franšízové platformy, standardizace procesů a KPI napříč zeměmi. Požaduje angličtinu a analytické schopnosti.",
+   "contactPerson": "",
+   "applyVia": "formulář na jobs.cz"
+  },
+  {
+   "id": "https://beta.jobs.cz/nabidka/5309ef2f-8589-47a0-b929-bd77322c75af/",
+   "src": "jobs",
+   "title": "🚀 Real Estate & Expansion Manager",
+   "company": "21 Consult Group s.r.o. (klient neuveden)",
+   "loc": "Praha",
+   "salary": "80 000 – 110 000 Kč",
+   "mode": "hybrid",
+   "url": "https://beta.jobs.cz/nabidka/5309ef2f-8589-47a0-b929-bd77322c75af/",
+   "first": "2026-12-17",
+   "note": "",
+   "fit": "C",
+   "why": "Komerční nemovitosti a retailová expanze.",
+   "type": "agentura",
+   "contract": "both",
+   "brief": "Vyhledávání lokalit, jednání s pronajímateli a developery a koordinace expanze. Požaduje zkušenost z nemovitostí.",
+   "contactPerson": "",
+   "applyVia": "formulář na jobs.cz"
+  },
+  {
+   "id": "https://beta.jobs.cz/nabidka/49fc52e0-5b82-4608-aa5e-069a9509d1ab/",
+   "src": "jobs",
+   "title": "Regionální manažer sítě restaurací CZ+SK (m/ž)",
+   "company": "Personality HR Consulting, s.r.o. (klient neuveden)",
+   "loc": "Praha",
+   "salary": "75 000 – 80 000 Kč",
+   "mode": "",
+   "url": "https://beta.jobs.cz/nabidka/49fc52e0-5b82-4608-aa5e-069a9509d1ab/",
+   "first": "2026-12-17",
+   "note": "",
+   "fit": "C",
+   "why": "Řízení restaurací.",
+   "type": "agentura",
+   "contract": "hpp",
+   "brief": "Řízení sítě šesti restaurací v ČR a na Slovensku včetně ekonomických výsledků. Požaduje gastro zkušenost a němčinu; auto i soukromě.",
+   "contactPerson": "Lenka Učnayová",
+   "applyVia": "formulář na jobs.cz"
+  },
+  {
+   "id": "https://beta.jobs.cz/nabidka/7e0ae080-2617-43a8-aded-60faa5e917a4/",
+   "src": "jobs",
+   "title": "Obchodní zástupce B2B | Vlastní region, svoboda v terénu a provize bez stropu | 45 000–80",
+   "company": "SYPERA s.r.o.",
+   "loc": "Liberecký, Ústecký, Karlovarský, Plzeňský, Jihočeský a Středočeský kraj",
+   "salary": "45 000 – 80 000 Kč",
+   "mode": "",
+   "url": "https://beta.jobs.cz/nabidka/7e0ae080-2617-43a8-aded-60faa5e917a4/",
+   "first": "2026-12-17",
+   "note": "",
+   "fit": "C",
+   "why": "Terénní prodej čisticí chemie.",
+   "type": "firma",
+   "contract": "hpp",
+   "brief": "Akvizice a péče o zákazníky profesionální čisticí chemie, 4 až 8 návštěv denně. Nabízí auto i soukromě, notebook a provize.",
+   "contactPerson": "Petra Karlová",
+   "applyVia": "formulář na jobs.cz"
+  },
+  {
+   "id": "https://beta.jobs.cz/firma/yc4h07-kofola/nabidka/adbb280c-b9e6-4d34-9cb3-e903e9796b4b/",
+   "src": "jobs",
+   "title": "Area Sales Manager Retail - Moderní trh - Čechy",
+   "company": "Kofola",
+   "loc": "Praha / Čechy",
+   "salary": "",
+   "mode": "",
+   "url": "https://beta.jobs.cz/firma/yc4h07-kofola/nabidka/adbb280c-b9e6-4d34-9cb3-e903e9796b4b/",
+   "first": "2026-12-17",
+   "note": "",
+   "fit": "C",
+   "why": "FMCG retail se znalostí segmentu jako podmínkou.",
+   "type": "firma",
+   "contract": "hpp",
+   "brief": "Vedení dvanáctičlenného týmu obchodních zástupců v moderním trhu v Čechách. Požaduje řízení obchodního týmu a znalost FMCG; auto i soukromě.",
+   "contactPerson": "Petra Svačinová",
+   "applyVia": "formulář na jobs.cz"
+  },
+  {
+   "id": "https://www.linkedin.com/jobs/view/4501624079/",
+   "src": "linkedin",
+   "title": "Business Development",
+   "company": "Domy Zlatý Vrch",
+   "loc": "Praha",
+   "salary": "",
+   "mode": "hybrid",
+   "url": "https://www.linkedin.com/jobs/view/4501624079/",
+   "first": "2026-12-17",
+   "note": "",
+   "fit": "C",
+   "why": "Partnerství v bydlení a nemovitostech.",
+   "type": "firma",
+   "contract": "",
+   "brief": "Vyhledávání partnerů, dodavatelů a klientů v oblasti bydlení, nabídky a jednání o podmínkách. Požaduje obchodní zkušenost a češtinu.",
+   "contactPerson": "",
+   "applyVia": "LinkedIn"
+  },
+  {
+   "id": "https://www.linkedin.com/jobs/view/4502108692/",
+   "src": "linkedin",
+   "title": "Sales & Business Development Manager – Non-Construction Markets",
+   "company": "Boels Rental",
+   "loc": "Praha",
+   "salary": "",
+   "mode": "hybrid",
+   "url": "https://www.linkedin.com/jobs/view/4502108692/",
+   "first": "2026-12-17",
+   "note": "",
+   "fit": "C",
+   "why": "Pronájem strojů a techniky pro eventy a průmysl, mimo jeho obor.",
+   "type": "firma",
+   "contract": "hpp",
+   "brief": "Rozvoj nového segmentu mimo stavebnictví, zpočátku eventy, později průmysl a veřejný sektor.",
+   "contactPerson": "",
+   "applyVia": "LinkedIn"
+  },
+  {
+   "id": "https://www.linkedin.com/jobs/view/4503098622/",
+   "src": "linkedin",
+   "title": "Digital & MarTech Account Manager",
+   "company": "Publicis Production EMEA Hub",
+   "loc": "Praha",
+   "salary": "",
+   "mode": "hybrid",
+   "url": "https://www.linkedin.com/jobs/view/4503098622/",
+   "first": "2026-12-17",
+   "note": "",
+   "fit": "C",
+   "why": "Požaduje 5 let v digitálních kanálech a marketingových technologiích, které v CV nemá.",
+   "type": "firma",
+   "contract": "hpp",
+   "brief": "Péče o klienty, upsell digitálních a CRM řešení, nabídky a forecast. Požaduje 5 let account managementu v digitálu a pokročilou angličtinu a češtinu.",
+   "contactPerson": "",
+   "applyVia": "LinkedIn"
+  },
+  {
+   "id": "https://www.linkedin.com/jobs/view/4502122338/",
+   "src": "linkedin",
+   "title": "Area Manager",
+   "company": "Unilever",
+   "loc": "Praha (region Morava, remote)",
+   "salary": "",
+   "mode": "remote",
+   "url": "https://www.linkedin.com/jobs/view/4502122338/",
+   "first": "2026-12-17",
+   "note": "",
+   "fit": "C",
+   "why": "FMCG terénní role pro Moravu.",
+   "type": "firma",
+   "contract": "",
+   "brief": "Řízení přidělené oblasti a dostupnosti produktů v moderním a tradičním trhu ve východní části ČR.",
+   "contactPerson": "",
+   "applyVia": "LinkedIn"
+  },
+  {
+   "id": "https://www.linkedin.com/jobs/view/4503237404/",
+   "src": "linkedin",
+   "title": "HPE Networking SMB Digital Sales Representative- Romanian Speaker",
+   "company": "Hewlett Packard Enterprise",
+   "loc": "Praha",
+   "salary": "",
+   "mode": "",
+   "url": "https://www.linkedin.com/jobs/view/4503237404/",
+   "first": "2026-12-17",
+   "note": "",
+   "fit": "C",
+   "why": "Požadují rumunštinu.",
+   "type": "firma",
+   "contract": "hpp",
+   "brief": "Vzdálená péče o SMB zákazníky v Maďarsku a Rumunsku v oblasti síťových řešení, práce z kanceláře.",
+   "contactPerson": "",
+   "applyVia": "LinkedIn"
+  },
+  {
+   "id": "https://www.linkedin.com/jobs/view/4503056837/",
+   "src": "linkedin",
+   "title": "Event Sales Manager",
+   "company": "Antal Poland (klient neuveden)",
+   "loc": "Praha",
+   "salary": "",
+   "mode": "hybrid",
+   "url": "https://www.linkedin.com/jobs/view/4503056837/",
+   "first": "2026-12-17",
+   "note": "",
+   "fit": "C",
+   "why": "Prodej eventů pro koktejlový bar a restauraci.",
+   "type": "agentura",
+   "contract": "",
+   "brief": "Akvizice firemních a soukromých akcí a budování vztahů s agenturami a plánovači.",
+   "contactPerson": "",
+   "applyVia": "LinkedIn"
+  },
+  {
+   "id": "https://www.linkedin.com/jobs/view/4501164299/",
+   "src": "linkedin",
+   "title": "Obchodní zástupce / Key Account Manager – HoReCa (m/ž)",
+   "company": "Elite Foods",
+   "loc": "Praha",
+   "salary": "",
+   "mode": "",
+   "url": "https://www.linkedin.com/jobs/view/4501164299/",
+   "first": "2026-12-17",
+   "note": "",
+   "fit": "C",
+   "why": "Prodej potravin do gastra.",
+   "type": "firma",
+   "contract": "hpp",
+   "brief": "Dodávky potravin hotelům, barům a restauracím a akvizice nových zákazníků. Hledají lidi se zkušeností z gastra nebo prodeje potravin.",
+   "contactPerson": "",
+   "applyVia": "LinkedIn"
+  },
+  {
+   "id": "https://www.linkedin.com/jobs/view/4499140896/",
+   "src": "linkedin",
+   "title": "Generální ředitel/ka (Managing Director)",
+   "company": "S-Tech Group a.s.",
+   "loc": "Praha",
+   "salary": "",
+   "mode": "",
+   "url": "https://www.linkedin.com/jobs/view/4499140896/",
+   "first": "2026-12-17",
+   "note": "",
+   "fit": "C",
+   "why": "Vedení obranné dronové firmy, obor mimo CV.",
+   "type": "firma",
+   "contract": "hpp",
+   "brief": "Vedení Cyber Drone Solutions (bezosádkové pozemní prostředky) a vybudování obchodu kolem produktu před uvedením na trh.",
+   "contactPerson": "",
+   "applyVia": "LinkedIn"
+  },
+  {
+   "id": "https://www.linkedin.com/jobs/view/4503065547/",
+   "src": "linkedin",
+   "title": "Technical Success Manager, Threat Services",
+   "company": "SentinelOne",
+   "loc": "Praha (remote)",
+   "salary": "",
+   "mode": "remote",
+   "url": "https://www.linkedin.com/jobs/view/4503065547/",
+   "first": "2026-12-17",
+   "note": "",
+   "fit": "C",
+   "why": "Technická role kolem MDR a detekcí, ne obchod.",
+   "type": "firma",
+   "contract": "hpp",
+   "brief": "Vlastnictví zákazníků služeb detekce a reakce na hrozby, servisní revize, ladění detekcí a podpora obnov smluv.",
+   "contactPerson": "",
+   "applyVia": "LinkedIn"
+  },
+  {
+   "id": "https://www.linkedin.com/jobs/view/4501646092/",
+   "src": "linkedin",
+   "title": "CYBER SECURITY ARCHITECT",
+   "company": "RENOMIA",
+   "loc": "Praha (text: Rumunsko)",
+   "salary": "",
+   "mode": "",
+   "url": "https://www.linkedin.com/jobs/view/4501646092/",
+   "first": "2026-12-17",
+   "note": "Název neodpovídá obsahu inzerátu.",
+   "fit": "C",
+   "why": "Název neodpovídá obsahu: je to prodej pojištění firmám v Rumunsku.",
+   "type": "firma",
+   "contract": "hpp",
+   "brief": "Akvizice firemních klientů pro pojišťovacího makléře, jednání s CEO a CFO. Text popisuje pozici v Bukurešti a rumunskou legislativu.",
+   "contactPerson": "",
+   "applyVia": "LinkedIn"
+  },
+  {
+   "id": "https://www.linkedin.com/jobs/view/4503072196/",
+   "src": "linkedin",
+   "title": "Obchodní zástupce",
+   "company": "PKS | skupina firem",
+   "loc": "Praha",
+   "salary": "",
+   "mode": "",
+   "url": "https://www.linkedin.com/jobs/view/4503072196/",
+   "first": "2026-12-17",
+   "note": "",
+   "fit": "C",
+   "why": "Prodej oken a fasádních systémů.",
+   "type": "firma",
+   "contract": "hpp",
+   "brief": "Seniorní obchodník pro pražské zastoupení PKS okna, hledají zkušenost z výroby oken nebo stavebnictví.",
+   "contactPerson": "Michaela Kučerová",
+   "applyVia": "LinkedIn nebo kucerova@pks.cz"
+  },
+  {
+   "id": "https://www.linkedin.com/jobs/view/4501172284/",
+   "src": "linkedin",
+   "title": "Specialista prodeje",
+   "company": "UNLIMITAGE Prague",
+   "loc": "Praha",
+   "salary": "",
+   "mode": "",
+   "url": "https://www.linkedin.com/jobs/view/4501172284/",
+   "first": "2026-12-17",
+   "note": "",
+   "fit": "C",
+   "why": "Prodej v butiku s luxusním zbožím.",
+   "type": "firma",
+   "contract": "hpp",
+   "brief": "Osobní prodej kabelek, hodinek a šperků, péče o klientelu a expedice.",
+   "contactPerson": "",
+   "applyVia": "LinkedIn"
+  },
+  {
+   "id": "https://www.linkedin.com/jobs/view/4378539135/",
+   "src": "linkedin",
+   "title": "Hledám svého obchodního parťáka do světa financí",
+   "company": "Generali Česká pojišťovna",
+   "loc": "Praha",
+   "salary": "",
+   "mode": "hybrid",
+   "url": "https://www.linkedin.com/jobs/view/4378539135/",
+   "first": "2026-12-17",
+   "note": "",
+   "fit": "C",
+   "why": "Finanční poradenství na IČO.",
+   "type": "firma",
+   "contract": "ico",
+   "brief": "Péče o klienty, schůzky a poradenství v pojištění, investicích a penzích, budování vlastní klientely.",
+   "contactPerson": "",
+   "applyVia": "LinkedIn"
+  },
+  {
+   "id": "https://www.linkedin.com/jobs/view/4501146435/",
+   "src": "linkedin",
+   "title": "Marketing Consultant | Full-funnel strategie a rozvoj lídrů trhu",
+   "company": "ACOMWARE",
+   "loc": "Praha",
+   "salary": "",
+   "mode": "",
+   "url": "https://www.linkedin.com/jobs/view/4501146435/",
+   "first": "2026-12-17",
+   "note": "",
+   "fit": "C",
+   "why": "Marketingová konzultační role.",
+   "type": "firma",
+   "contract": "hpp",
+   "brief": "Strategické vedení portfolia klientů marketingové agentury, mediální plánování a datová analytika.",
+   "contactPerson": "",
+   "applyVia": "LinkedIn"
+  },
+  {
+   "id": "https://www.linkedin.com/jobs/view/4501189518/",
+   "src": "linkedin",
+   "title": "Auto Finance Manager",
+   "company": "Geely Auto Europe",
+   "loc": "Praha",
+   "salary": "",
+   "mode": "",
+   "url": "https://www.linkedin.com/jobs/view/4501189518/",
+   "first": "2026-12-17",
+   "note": "",
+   "fit": "C",
+   "why": "Automobilové financování.",
+   "type": "firma",
+   "contract": "hpp",
+   "brief": "Vybudování finančních služeb pro dealery a zákazníky před vstupem značky na český trh v roce 2027.",
+   "contactPerson": "",
+   "applyVia": "LinkedIn"
+  },
+  {
+   "id": "https://www.linkedin.com/jobs/view/4502168630/",
+   "src": "linkedin",
+   "title": "? Manažer/ka provozovny malého formátu ve výcviku (Praha)",
+   "company": "Tesco Czech Republic",
+   "loc": "Praha",
+   "salary": "",
+   "mode": "",
+   "url": "https://www.linkedin.com/jobs/view/4502168630/",
+   "first": "2026-12-17",
+   "note": "",
+   "fit": "C",
+   "why": "Vedení prodejny.",
+   "type": "firma",
+   "contract": "",
+   "brief": "Tréninkový program na vedoucího supermarketu nebo express prodejny.",
+   "contactPerson": "",
+   "applyVia": "LinkedIn"
+  },
+  {
+   "id": "https://www.linkedin.com/jobs/view/4501473482/",
+   "src": "linkedin",
+   "title": "Sales Manager",
+   "company": "CORWYN",
+   "loc": "Remote (EU)",
+   "salary": "",
+   "mode": "remote",
+   "url": "https://www.linkedin.com/jobs/view/4501473482/",
+   "first": "2026-12-17",
+   "note": "",
+   "fit": "C",
+   "why": "Prodej sázkových řešení pro iGaming.",
+   "type": "firma",
+   "contract": "ico",
+   "brief": "B2B akvizice operátorů a správa účtů pro sportsbook řešení, demo a vyjednávání.",
+   "contactPerson": "",
+   "applyVia": "LinkedIn"
+  },
   {
    "id": "https://beta.jobs.cz/nabidka/eef0af0a-baeb-4725-b01a-06e8984db241/",
    "src": "jobs",
@@ -91,7 +858,7 @@
    "mode": "remote",
    "url": "https://manpower.jobs.cz/pd/2001440659",
    "first": "2026-12-16",
-   "note": "",
+   "note": "Také na: LinkedIn https://www.linkedin.com/jobs/view/4501149509/",
    "fit": "C",
    "why": "Vyžaduje praxi v elektrotechnice.",
    "type": "agentura",
@@ -1011,7 +1778,7 @@
    "mode": "",
    "url": "https://www.linkedin.com/jobs/view/4501290550/",
    "first": "2026-12-15",
-   "note": "",
+   "note": "Také na: LinkedIn https://www.linkedin.com/jobs/view/4502303427/",
    "fit": "C",
    "why": "Franšízová klinika, mimo obor.",
    "type": "firma",
@@ -3239,7 +4006,8 @@
    "brief": "Mezinárodní obchod: aktivní vyhledávání a získávání nových strategických zákazníků (retail, logistika, průmysl) pro komplexní technologická řešení a digitalizaci provozu v oblasti security a facility. Čeština výborná, angličtina středně pokročilá, pracovní smlouva, plat neuveden.",
    "contactPerson": "",
    "applyVia": "tlačítko Odpovědět na jobs.cz",
-   "research": "Co dělá: technologické služby a digitalizace provozu budov (security, facility management)\nSídlo: Praha (Vladislavova, Nové Město)\nPočet zaměstnanců: nevím\nPobočka v Praze: ano, sídlo v Praze\nOdhadovaný roční obrat: nevím\nZajímavost: V inzerátu cílí na retailové řetězce, obchodní centra a průmysl, mezinárodní expanze; na jobs.cz má další inzeráty (BDM automatizace)."
+   "research": "Co dělá: technologické služby a digitalizace provozu budov (security, facility management)\nSídlo: Praha (Vladislavova, Nové Město)\nPočet zaměstnanců: nevím\nPobočka v Praze: ano, sídlo v Praze\nOdhadovaný roční obrat: nevím\nZajímavost: V inzerátu cílí na retailové řetězce, obchodní centra a průmysl, mezinárodní expanze; na jobs.cz má další inzeráty (BDM automatizace).",
+   "checked": "2026-12-17"
   },
   {
    "id": "https://beta.jobs.cz/nabidka/4997f23f-1f59-42a8-a056-183d87fac6d8/",
@@ -4401,7 +5169,8 @@
    "brief": "Akvizice nových zákazníků v automotive, dopravě a robotice, rozvoj nových trhů pro technologie a inženýrské služby, vedení obchodu od prvního kontaktu po uzavření. Požadavky: zkušenost s BD a akvizicí, síť kontaktů, B2B prodej technologií, čeština a angličtina. Benefity: home office, 5 týdnů dovolené, stravenky, MultiSport, penzijko.",
    "contactPerson": "Lenka Andres",
    "applyVia": "tlačítko Odpovědět na jobs.cz",
-   "research": "Co dělá: vývoj a testování elektroniky a softwaru pro auta skupiny Volkswagen (ADAS/autonomní řízení, VW.OS, infotainment, řízení baterií), testovací stavy a simulátory jako vlastní produkty.\nSídlo: Praha (Braník podle článku z 2023); další centra Mladá Boleslav, Brno, Plzeň (7 lokalit podle webu).\nPočet zaměstnanců: 800+ (web, rok neuveden); cca 700 v roce 2023.\nPobočka v Praze: ano, sídlo v Praze.\nObrat a zisk: obrat 100 mil. EUR v roce 2024 (web); zisk nenalezen.\nVlastník a skupina: CARIAD SE 51 %, Škoda Auto 49 % (součást Volkswagen Group).\nZákazníci: Škoda Auto a CARIAD tvoří cca 80 % zakázek (2023); dále LG, Continental, Bosch.\nVedení a novinky: CEO Marco Jähnisch od 8/2025, CFO Jens Ansel od 10/2026; firma slaví 25 let.\nHodnocení zaměstnavatele: nenalezeno (ověř v odkazech níže).\nCo to znamená pro tebe: role má vést expanzi mimo VW (doprava, robotika) – firma je na skupině silně závislá, nové zákazníky chce teprve budovat; technický prodej, ne IT/SW licence.\nZdroje: https://cc.cz/stovky-inzenyru-a-miliardy-trzeb-hi-tech-firma-z-ceska-vyviji-softwarove-srdce-pro-cely-volkswagen/ ; https://www.digiteqautomotive.com/en/about-us\n(Ověřeno z webu 10. 12. 2026, před pohovorem zkontroluj.)"
+   "research": "Co dělá: vývoj a testování elektroniky a softwaru pro auta skupiny Volkswagen (ADAS/autonomní řízení, VW.OS, infotainment, řízení baterií), testovací stavy a simulátory jako vlastní produkty.\nSídlo: Praha (Braník podle článku z 2023); další centra Mladá Boleslav, Brno, Plzeň (7 lokalit podle webu).\nPočet zaměstnanců: 800+ (web, rok neuveden); cca 700 v roce 2023.\nPobočka v Praze: ano, sídlo v Praze.\nObrat a zisk: obrat 100 mil. EUR v roce 2024 (web); zisk nenalezen.\nVlastník a skupina: CARIAD SE 51 %, Škoda Auto 49 % (součást Volkswagen Group).\nZákazníci: Škoda Auto a CARIAD tvoří cca 80 % zakázek (2023); dále LG, Continental, Bosch.\nVedení a novinky: CEO Marco Jähnisch od 8/2025, CFO Jens Ansel od 10/2026; firma slaví 25 let.\nHodnocení zaměstnavatele: nenalezeno (ověř v odkazech níže).\nCo to znamená pro tebe: role má vést expanzi mimo VW (doprava, robotika) – firma je na skupině silně závislá, nové zákazníky chce teprve budovat; technický prodej, ne IT/SW licence.\nZdroje: https://cc.cz/stovky-inzenyru-a-miliardy-trzeb-hi-tech-firma-z-ceska-vyviji-softwarove-srdce-pro-cely-volkswagen/ ; https://www.digiteqautomotive.com/en/about-us\n(Ověřeno z webu 10. 12. 2026, před pohovorem zkontroluj.)",
+   "checked": "2026-12-17"
   },
   {
    "id": "https://beta.jobs.cz/nabidka/077873b2-d735-478d-b5f9-bd0e035cec3a/",
@@ -4442,7 +5211,8 @@
    "brief": "Pro klienta (česká pobočka nadnárodního výrobce v automotive): obchodní strategie, cíle a cenová politika, vedení týmu prodejců, péče o VIP klienty, tendry a veřejné zakázky, podpora prodejní sítě. Min. 3 roky praxe, vedení týmu, AJ. Fix 80–90 tis. + procenta ze zisku, nástup leden/únor 2027, HPP, Praha-západ.",
    "contactPerson": "Iva Wojnarová (ManpowerGroup)",
    "applyVia": "tlačítko Odpovědět na manpower.jobs.cz",
-   "research": ""
+   "research": "",
+   "checked": "2026-12-17"
   },
   {
    "id": "https://www.linkedin.com/jobs/view/4497989553/",
@@ -5342,7 +6112,8 @@
    "brief": "Obchodní manažer pro průmyslová řešení (energetika, technické služby). Detail se nepodařilo načíst (web zaměstnavatele blokuje čtení), údaje jen z výpisu.",
    "contactPerson": "",
    "applyVia": "formulář na jobs.cz",
-   "research": "Co dělá: energetické, technické a průmyslové služby a řešení pro průmysl a budovy.\nSídlo: Praha (pobočka Kamýk); mateřská skupina EQUANS je francouzská (Bouygues)\nPočet zaměstnanců: nevím\nPobočka v Praze: ano\nOdhadovaný roční obrat: nevím\nZajímavost: jedna z největších světových firem v energetických a technických službách (součást Bouygues)."
+   "research": "Co dělá: energetické, technické a průmyslové služby a řešení pro průmysl a budovy.\nSídlo: Praha (pobočka Kamýk); mateřská skupina EQUANS je francouzská (Bouygues)\nPočet zaměstnanců: nevím\nPobočka v Praze: ano\nOdhadovaný roční obrat: nevím\nZajímavost: jedna z největších světových firem v energetických a technických službách (součást Bouygues).",
+   "checked": "2026-12-17"
   },
   {
    "id": "https://beta.jobs.cz/nabidka/ed8ca3cd-0ad4-47e6-93a7-2d5696237301/",
@@ -5395,7 +6166,7 @@
    "mode": "hybrid",
    "url": "https://mattoni1873.jobs.cz/pd/2001483531",
    "first": "2026-12-09",
-   "note": "Také na: LinkedIn https://www.linkedin.com/jobs/view/4499770459/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4501847662/",
+   "note": "Také na: LinkedIn https://www.linkedin.com/jobs/view/4499770459/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4501847662/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4502197819/",
    "fit": "C",
    "why": "Eventy a prodej nápojů, jiný obor.",
    "type": "firma",
@@ -6616,7 +7387,7 @@
    "mode": "",
    "url": "https://www.linkedin.com/jobs/view/4498663270/",
    "first": "2026-12-08",
-   "note": "Také na: LinkedIn https://www.linkedin.com/jobs/view/4499780206/",
+   "note": "Také na: LinkedIn https://www.linkedin.com/jobs/view/4499780206/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4502193855/",
    "fit": "C",
    "why": "Terénní prodej nápojů do gastra.",
    "type": "firma",
@@ -8269,7 +9040,7 @@
    "contactPerson": "Markéta Ragačová",
    "applyVia": "formulář na jobs.cz",
    "research": "Co dělá: ERP a podnikový software (např. Helios), cloudová řešení\nSídlo: Praha-Braník a Hradec Králové; skupina Asseco (Polsko)\nPočet zaměstnanců: nevím (orient. stovky)\nPobočka v Praze: ano\nOdhadovaný roční obrat: nevím\nZajímavost: ERP a cloud, přímo sedí na Business Central/F&O zkušenost",
-   "checked": "2026-12-08"
+   "checked": "2026-12-17"
   },
   {
    "id": "https://adecco.jobs.cz/pd/2001568457",
@@ -9739,7 +10510,7 @@
    "mode": "",
    "url": "https://www.linkedin.com/jobs/view/4495175078/",
    "first": "2026-12-03",
-   "note": "",
+   "note": "Také na: LinkedIn https://www.linkedin.com/jobs/view/4501174865/",
    "fit": "C",
    "why": "Podpora obchodu a výzkum trhu v korejské vládní agentuře, spíš juniorní.",
    "type": "firma",
@@ -10244,7 +11015,7 @@
    "contactPerson": "",
    "applyVia": "formulář na jobs.cz",
    "research": "",
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   {
    "id": "https://beta.jobs.cz/firma/s7cptk-henkel-cr-spol-s-r-o/nabidka/1a0ce022-4b4b-4c85-9332-6885c8629967/",
@@ -12892,7 +13663,7 @@
    "mode": "",
    "url": "https://www.linkedin.com/jobs/view/4496563812/",
    "first": "2026-12-01",
-   "note": "Také na: LinkedIn https://www.linkedin.com/jobs/view/4499493288/",
+   "note": "Také na: LinkedIn https://www.linkedin.com/jobs/view/4499493288/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4503411565/",
    "fit": "C",
    "why": "Prodej na prodejně nábytku.",
    "type": "firma",
@@ -12912,7 +13683,7 @@
    "mode": "",
    "url": "https://www.linkedin.com/jobs/view/4496574459/",
    "first": "2026-12-01",
-   "note": "Také na: LinkedIn https://www.linkedin.com/jobs/view/4499488300/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4500842025/",
+   "note": "Také na: LinkedIn https://www.linkedin.com/jobs/view/4499488300/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4500842025/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4503403910/",
    "fit": "C",
    "why": "Zaškolovací program na vedoucího prodejny.",
    "type": "firma",
@@ -13241,7 +14012,7 @@
    "contactPerson": "Denisa Longinová",
    "applyVia": "e-mail sales@acjobs.cz (v inzerátu) nebo formulář na jobs.cz",
    "research": "",
-   "checked": "2026-12-04"
+   "checked": "2026-12-17"
   },
   {
    "id": "https://randstad.jobs.cz/pd/2001557675",
@@ -13262,7 +14033,7 @@
    "contactPerson": "",
    "applyVia": "formulář na jobs.cz",
    "research": "",
-   "checked": "2026-12-04"
+   "checked": "2026-12-17"
   },
   {
    "id": "https://vodafone.jobs.cz/pd/2001447110",
@@ -13283,7 +14054,7 @@
    "contactPerson": "Ivana Mrázková",
    "applyVia": "formulář na jobs.cz",
    "research": "Co dělá: Mobilní a pevné telekomunikační služby, internet a řešení pro firmy\nSídlo: Náměstí Junkových 2808/2, Praha 5-Stodůlky\nPočet zaměstnanců: průměrně 2 172 v ČR (fiskální rok 2024/25)\nPobočka v Praze: Ano, centrála v Praze\nOdhadovaný roční obrat: 22,3 mld. Kč, česká firma (fiskální rok 2025/26, do března 2026)\nZajímavost: Vznikla v roce 1999 jako Český Mobil, od roku 2000 provozovala síť Oskar",
-   "checked": "2026-12-04"
+   "checked": "2026-12-17"
   },
   {
    "id": "https://www.startupjobs.cz/nabidka/105341/enterprise-account-manager-tapix",
@@ -13566,7 +14337,7 @@
    "contactPerson": "",
    "applyVia": "formulář na jobs.cz",
    "research": "Co dělá: IT služby a řešení: outsourcing, helpdesk, sítě, kyberbezpečnost (NIS2), weby\nSídlo: Kubánské náměstí 1391/11, Praha 10-Vršovice (IČO 45795576)\nPočet zaměstnanců: 50–99 (2023)\nPobočka v Praze: Ano, sídlo v Praze; pobočka v Brně\nOdhadovaný roční obrat: cca 100–200 mil. Kč, česká firma (2022, neověřený údaj z databáze)\nZajímavost: Firma vznikla v roce 1992; na Atmoskopu má hodnocení zaměstnavatele 86 %",
-   "checked": "2026-12-04"
+   "checked": "2026-12-17"
   },
   {
    "id": "https://arion.jobs.cz/pd/2001561125",
@@ -13587,7 +14358,7 @@
    "contactPerson": "",
    "applyVia": "formulář na jobs.cz",
    "research": "Co dělá: IT služby a řešení: outsourcing, helpdesk, sítě, kyberbezpečnost (NIS2), weby\nSídlo: Kubánské náměstí 1391/11, Praha 10-Vršovice (IČO 45795576)\nPočet zaměstnanců: 50–99 (2023)\nPobočka v Praze: Ano, sídlo v Praze; pobočka v Brně\nOdhadovaný roční obrat: cca 100–200 mil. Kč, česká firma (2022, neověřený údaj z databáze)\nZajímavost: Firma vznikla v roce 1992; na Atmoskopu má hodnocení zaměstnavatele 86 %",
-   "checked": "2026-12-04"
+   "checked": "2026-12-17"
   },
   {
    "id": "https://coca-cola.jobs.cz/pd/2001560860",
@@ -17971,7 +18742,7 @@
    "mode": "",
    "url": "https://oniverse.jobs.cz/pd/2001293553",
    "first": "2026-11-25",
-   "note": "",
+   "note": "Také na: LinkedIn https://www.linkedin.com/jobs/view/4501142357/",
    "fit": "C",
    "why": "Vedení prodejen módy, mimo jeho obor.",
    "type": "firma",
@@ -19407,7 +20178,7 @@
    "contactPerson": "",
    "applyVia": "formulář na jobs.cz",
    "research": "",
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   {
    "id": "https://arion.jobs.cz/pd/2001517236",
@@ -19428,7 +20199,7 @@
    "contactPerson": "",
    "applyVia": "formulář na jobs.cz",
    "research": "Co dělá: nevím (zjistit z webu firmy)\nSídlo: nevím\nPočet zaměstnanců: nevím\nPobočka v Praze: nevím\nOdhadovaný roční obrat: nevím\nZajímavost: nevím",
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   {
    "id": "https://konicaminolta.jobs.cz/pd/2001513694",
@@ -19449,7 +20220,7 @@
    "contactPerson": "",
    "applyVia": "formulář na jobs.cz",
    "research": "Co dělá: multifunkční tisk a dokumenty, IT služby, workplace a bezpečnostní/kamerové systémy pro firmy\nSídlo: Tokio (Japonsko); české zastoupení v Praze\nPočet zaměstnanců: v ČR nevím (orient. stovky)\nPobočka v Praze: ano\nOdhadovaný roční obrat: ČR nevím\nZajímavost: tvůj nedávný zaměstnavatel (2025–2026)",
-   "checked": "2026-12-08"
+   "checked": "2026-12-17"
   },
   {
    "id": "https://beta.jobs.cz/nabidka/7c44472a-a48b-4460-b8c4-28c2f5abbf1b/",
@@ -19492,7 +20263,7 @@
    "contactPerson": "",
    "applyVia": "formulář na jobs.cz",
    "research": "Co dělá: ERP a podnikový software (např. Helios), cloudová řešení\nSídlo: Praha-Braník a Hradec Králové; skupina Asseco (Polsko)\nPočet zaměstnanců: nevím (orient. stovky)\nPobočka v Praze: ano\nOdhadovaný roční obrat: nevím\nZajímavost: ERP a cloud, přímo sedí na Business Central/F&O zkušenost",
-   "checked": "2026-12-08"
+   "checked": "2026-12-17"
   },
   {
    "id": "https://beta.jobs.cz/nabidka/f1a0724d-e727-469b-80cb-fb338bffa59f/",
@@ -19752,7 +20523,7 @@
    "contactPerson": "",
    "applyVia": "formulář na jobs.cz",
    "research": "",
-   "checked": "2026-12-08"
+   "checked": "2026-12-17"
   },
   {
    "id": "https://beta.jobs.cz/firma/6pz60x-m2c/nabidka/56d04738-deed-4059-9c44-bf445b3a1dfc/",
@@ -19773,7 +20544,7 @@
    "contactPerson": "",
    "applyVia": "formulář na jobs.cz",
    "research": "Co dělá: nevím (zjistit z webu firmy)\nSídlo: nevím\nPočet zaměstnanců: nevím\nPobočka v Praze: nevím\nOdhadovaný roční obrat: nevím\nZajímavost: nevím",
-   "checked": "2026-12-11"
+   "checked": "2026-12-17"
   },
   {
    "id": "https://beta.jobs.cz/firma/70f56q-bilfinger-czech-republic-s-r-o/nabidka/e99d42e0-d81f-46e0-bc2b-3429109d0deb/",
@@ -19878,7 +20649,7 @@
    "contactPerson": "",
    "applyVia": "formulář na jobs.cz",
    "research": "",
-   "checked": "2026-12-08"
+   "checked": "2026-12-17"
   },
   {
    "id": "https://vodafone.jobs.cz/pd/2000568159",
@@ -19899,7 +20670,7 @@
    "contactPerson": "",
    "applyVia": "formulář na jobs.cz",
    "research": "Co dělá: telekomunikace a ICT služby pro firmy (mobilní a fixní sítě, cloud, bezpečnost, IoT)\nSídlo: Vodafone Group, Newbury (UK); v ČR Praha\nPočet zaměstnanců: v ČR nevím (orient. tisíce)\nPobočka v Praze: ano (Stodůlky)\nOdhadovaný roční obrat: v ČR nevím\nZajímavost: B2B segment Vodafone Business, prodej ICT a cloudu",
-   "checked": "2026-12-08"
+   "checked": "2026-12-17"
   },
   {
    "id": "https://gigroup.jobs.cz/pd/2001541160",
@@ -19920,7 +20691,7 @@
    "contactPerson": "",
    "applyVia": "formulář na jobs.cz",
    "research": "",
-   "checked": "2026-12-08"
+   "checked": "2026-12-17"
   },
   {
    "id": "https://mafra.jobs.cz/pd/2001540996",
@@ -19932,7 +20703,7 @@
    "mode": "",
    "url": "https://mafra.jobs.cz/pd/2001540996",
    "first": "2026-11-24",
-   "note": "Také na: LinkedIn https://www.linkedin.com/jobs/view/4493362596/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4493296761/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4494429460/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4495207642/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4495563138/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4496304202/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4496054364/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4496537217/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4497220303/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4497841626/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4498271131/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4498927445/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4496125063/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4499214047/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4499443586/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4497409782/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4501050632/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4501735752/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4502245700/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4502767892/",
+   "note": "Také na: LinkedIn https://www.linkedin.com/jobs/view/4493362596/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4493296761/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4494429460/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4495207642/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4495563138/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4496304202/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4496054364/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4496537217/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4497220303/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4497841626/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4498271131/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4498927445/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4496125063/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4499214047/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4499443586/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4497409782/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4501050632/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4501735752/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4502245700/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4502767892/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4503292047/",
    "fit": "B",
    "why": "Částečně sedí: příbuzný obor nebo obchodní role s částí tvých zkušeností",
    "type": "firma",
@@ -19941,7 +20712,7 @@
    "contactPerson": "",
    "applyVia": "formulář na jobs.cz",
    "research": "Co dělá: mediální skupina (deníky, weby), digitální produkty včetně PassMachine\nSídlo: Praha (Smíchov)\nPočet zaměstnanců: nevím\nPobočka v Praze: ano\nOdhadovaný roční obrat: nevím\nZajímavost: digitální karty do Apple/Google/Samsung Wallet",
-   "checked": "2026-12-08"
+   "checked": "2026-12-17"
   },
   {
    "id": "https://renomia.jobs.cz/pd/2000560730",
@@ -19962,7 +20733,7 @@
    "contactPerson": "",
    "applyVia": "formulář na jobs.cz",
    "research": "Co dělá: pojišťovací makléř a finanční poradenství\nSídlo: Praha\nPočet zaměstnanců: nevím\nPobočka v Praze: ano\nOdhadovaný roční obrat: nevím\nZajímavost: vedení obchodního týmu",
-   "checked": "2026-12-08"
+   "checked": "2026-12-17"
   },
   {
    "id": "https://beta.jobs.cz/nabidka/e788c269-d064-460e-8cbf-3a3818dbf089/",
@@ -20004,7 +20775,7 @@
    "contactPerson": "",
    "applyVia": "formulář na jobs.cz",
    "research": "Co dělá: techniky pro železnice a energetiku\nSídlo: Ženeva (Švýcarsko); Praha-Běchovice\nPočet zaměstnanců: nevím\nPobočka v Praze: ano\nOdhadovaný roční obrat: nevím\nZajímavost: nevím",
-   "checked": "2026-12-08"
+   "checked": "2026-12-17"
   },
   {
    "id": "https://beta.jobs.cz/nabidka/7050fd8b-a70d-4891-ba50-5ce25646a964/",
@@ -20047,7 +20818,7 @@
    "contactPerson": "",
    "applyVia": "formulář na jobs.cz",
    "research": "Co dělá: energetika (výroba, distribuce, obchod, služby)\nSídlo: Praha\nPočet zaměstnanců: skupina cca 28 000 (orient.)\nPobočka v Praze: ano (sídlo)\nOdhadovaný roční obrat: skupina stovky mld Kč (orient.)\nZajímavost: komerční developeři jako segment",
-   "checked": "2026-12-08"
+   "checked": "2026-12-17"
   },
   {
    "id": "https://beta.jobs.cz/nabidka/d57ca1cd-e52d-44ab-b429-84740fdc328d/",
@@ -20090,7 +20861,7 @@
    "contactPerson": "",
    "applyVia": "formulář na jobs.cz",
    "research": "Co dělá: pojišťovna, skupina Vienna Insurance Group, správa aktiv\nSídlo: Praha\nPočet zaměstnanců: nevím\nPobočka v Praze: ano\nOdhadovaný roční obrat: nevím\nZajímavost: role míří na investiční prodej institucím",
-   "checked": "2026-12-08"
+   "checked": "2026-12-17"
   },
   {
    "id": "https://beta.jobs.cz/nabidka/edd849a0-1aaf-4b8c-852f-343c1c71cd60/",
@@ -20133,7 +20904,7 @@
    "contactPerson": "",
    "applyVia": "formulář na jobs.cz",
    "research": "",
-   "checked": "2026-12-08"
+   "checked": "2026-12-17"
   },
   {
    "id": "https://vodafone.jobs.cz/pd/2001519160",
@@ -20154,7 +20925,7 @@
    "contactPerson": "",
    "applyVia": "formulář na jobs.cz",
    "research": "Co dělá: telekomunikace a ICT služby pro firmy (mobilní a fixní sítě, cloud, bezpečnost, IoT)\nSídlo: Vodafone Group, Newbury (UK); v ČR Praha\nPočet zaměstnanců: v ČR nevím (orient. tisíce)\nPobočka v Praze: ano (Stodůlky)\nOdhadovaný roční obrat: v ČR nevím\nZajímavost: B2B segment Vodafone Business, prodej ICT a cloudu",
-   "checked": "2026-12-08"
+   "checked": "2026-12-17"
   },
   {
    "id": "https://beta.jobs.cz/nabidka/139605a0-c67c-41ed-9337-5b7e85edbf14/",
@@ -20219,7 +20990,7 @@
    "contactPerson": "",
    "applyVia": "formulář na jobs.cz",
    "research": "Co dělá: stavebnictví a facility management\nSídlo: Essen (Německo); v ČR Praha\nPočet zaměstnanců: v ČR nevím\nPobočka v Praze: ano\nOdhadovaný roční obrat: v ČR nevím\nZajímavost: role pro technický facility management",
-   "checked": "2026-12-08"
+   "checked": "2026-12-17"
   },
   {
    "id": "https://beta.jobs.cz/nabidka/8af88e34-819a-4ac6-934c-80557fb6dc76/",
@@ -20350,7 +21121,7 @@
    "contactPerson": "",
    "applyVia": "formulář na jobs.cz",
    "research": "Co dělá: telekomunikace, internet a ICT služby pro firmy i domácnosti, člen skupiny PPF\nSídlo: Praha (Michle)\nPočet zaměstnanců: nevím (orient. tisíce)\nPobočka v Praze: ano (sídlo)\nOdhadovaný roční obrat: nevím\nZajímavost: nevím",
-   "checked": "2026-12-08"
+   "checked": "2026-12-17"
   },
   {
    "id": "https://beta.jobs.cz/nabidka/c6eb9373-e458-4d14-b336-275112cabfa0/",
@@ -20393,7 +21164,7 @@
    "contactPerson": "",
    "applyVia": "formulář na jobs.cz",
    "research": "",
-   "checked": "2026-12-08"
+   "checked": "2026-12-17"
   },
   {
    "id": "https://jablotron.jobs.cz/pd/2001412174",
@@ -20414,7 +21185,7 @@
    "contactPerson": "",
    "applyVia": "formulář na jobs.cz",
    "research": "Co dělá: zabezpečovací systémy a alarmy, bezpečnostní služby\nSídlo: Jablonec nad Nisou; pobočka Praha-Chodov\nPočet zaměstnanců: nevím\nPobočka v Praze: ano\nOdhadovaný roční obrat: nevím\nZajímavost: obchodní ředitel pro Českou republiku, řídící role",
-   "checked": "2026-12-08"
+   "checked": "2026-12-17"
   },
   {
    "id": "https://beta.jobs.cz/nabidka/0b66d26d-4460-4609-b093-332d84548ce3/",
@@ -20499,7 +21270,7 @@
    "contactPerson": "",
    "applyVia": "formulář na jobs.cz",
    "research": "Co dělá: banka, skupina KBC\nSídlo: Praha\nPočet zaměstnanců: nevím (orient. jednotky tisíc)\nPobočka v Praze: ano (sídlo)\nOdhadovaný roční obrat: nevím\nZajímavost: role akceptace karet pro obchodníky, banka je ti blízká prostředím",
-   "checked": "2026-12-08"
+   "checked": "2026-12-17"
   },
   {
    "id": "https://o2.jobs.cz/pd/1633135714",
@@ -20520,7 +21291,7 @@
    "contactPerson": "",
    "applyVia": "formulář na jobs.cz",
    "research": "Co dělá: telekomunikace, internet a ICT služby pro firmy i domácnosti, člen skupiny PPF\nSídlo: Praha (Michle)\nPočet zaměstnanců: nevím (orient. tisíce)\nPobočka v Praze: ano (sídlo)\nOdhadovaný roční obrat: nevím\nZajímavost: nevím",
-   "checked": "2026-12-08"
+   "checked": "2026-12-17"
   },
   {
    "id": "https://beta.jobs.cz/nabidka/afcee960-47c3-4364-843a-97b9d676714d/",
@@ -22505,7 +23276,7 @@
    "mode": "",
    "url": "https://o2.jobs.cz/pd/2001184843",
    "first": "2026-11-24",
-   "note": "",
+   "note": "Také na: LinkedIn https://www.linkedin.com/jobs/view/4490890092/",
    "fit": "C",
    "why": "Juniorní pozice pod tvojí úrovní",
    "type": "firma",
@@ -23965,7 +24736,7 @@
    "mode": "",
    "url": "https://helios.jobs.cz/pd/2001525004",
    "first": "2026-11-24",
-   "note": "",
+   "note": "Také na: jobs.cz https://helios.jobs.cz/pd/2001594076",
    "fit": "C",
    "why": "Mimo tvůj obor nebo nejasná náplň; přidáno kvůli pravidlu radši víc než míň",
    "type": "firma",
@@ -27325,7 +28096,7 @@
    "mode": "",
    "url": "https://ippolna.jobs.cz/pd/2001550175",
    "first": "2026-11-24",
-   "note": "Také na: LinkedIn https://www.linkedin.com/jobs/view/4493489660/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4493867691/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4494504628/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4494567211/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4497289816/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4495471059/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4495782391/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4496434497/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4499807914/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4500659529/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4499113869/",
+   "note": "Také na: LinkedIn https://www.linkedin.com/jobs/view/4493489660/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4493867691/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4494504628/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4494567211/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4497289816/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4495471059/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4495782391/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4496434497/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4499807914/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4500659529/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4499113869/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4501659164/",
    "fit": "C",
    "why": "Mimo tvůj obor nebo nejasná náplň; přidáno kvůli pravidlu radši víc než míň",
    "type": "firma",
@@ -28185,7 +28956,7 @@
    "mode": "",
    "url": "https://ippolna.jobs.cz/pd/2001498126",
    "first": "2026-11-24",
-   "note": "Také na: jobs.cz https://ippolna.jobs.cz/pd/2001555241\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4493864790/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4494296961/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4494571082/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4497294468/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4495451825/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4495789071/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4496437370/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4499816356/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4500646850/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4499117586/",
+   "note": "Také na: jobs.cz https://ippolna.jobs.cz/pd/2001555241\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4493864790/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4494296961/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4494571082/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4497294468/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4495451825/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4495789071/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4496437370/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4499816356/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4500646850/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4499117586/\nTaké na: LinkedIn https://www.linkedin.com/jobs/view/4501648559/",
    "fit": "C",
    "why": "Mimo tvůj obor nebo nejasná náplň; přidáno kvůli pravidlu radši víc než míň",
    "type": "firma",
@@ -29166,7 +29937,7 @@
    "note": "",
    "fit": "B",
    "why": "KAM u operátora, sedí na velké B2B zákazníky; telco nový obor",
-   "checked": "2026-12-08"
+   "checked": "2026-12-17"
   },
   {
    "id": "https://beta.jobs.cz/nabidka/eb921dc5-3e44-4348-86f6-8f16006af1ae/",
@@ -29330,7 +30101,7 @@
    "note": "",
    "fit": "B",
    "why": "Head of Sales, tvoje manažerské zkušenosti; obor neuveden",
-   "checked": "2026-12-11"
+   "checked": "2026-12-17"
   },
   {
    "id": "https://randstad.jobs.cz/pd/2001529052",
@@ -30764,7 +31535,8 @@
    "brief": "Prodej HW/SW řešení a servisu firmám a školám včetně MDM, SLA a leasingů, firma patří do ELKO Group a provozuje iStores (Apple Premium Partner). Požadují 8+ let B2B prodeje IT, VŠ, angličtinu B2/C1, řidičský průkaz skupiny B a zájem o Apple; nabízejí flexibilní home office, plat neuvedený.",
    "contract": "",
    "contactPerson": "",
-   "applyVia": "formulář na jobs.cz"
+   "applyVia": "formulář na jobs.cz",
+   "checked": "2026-12-17"
   },
   {
    "id": "https://www.jobs.cz/rpd/2001577604/",
@@ -30783,7 +31555,8 @@
    "brief": "",
    "contract": "",
    "contactPerson": "",
-   "applyVia": "formulář na jobs.cz"
+   "applyVia": "formulář na jobs.cz",
+   "checked": "2026-12-17"
   },
   {
    "id": "https://www.jobs.cz/rpd/2001577605/",
@@ -31483,7 +32256,8 @@
    "contract": "ico",
    "brief": "Rozvoj klientů a hledání nových obchodů, jednání, spolupráce s delivery týmy, plnění obchodního plánu. Požadují 7+ let obchodu v IT, prodej IT řešení středním a velkým firmám, orientaci v LMS/CRM/ERP, zájem o cloud (IaaS). IČO, fix + provize. Inzerát uvádí práci převážně z domova i jen občasný home office – ověřit.",
    "contactPerson": "",
-   "applyVia": "formulář na jobs.cz"
+   "applyVia": "formulář na jobs.cz",
+   "checked": "2026-12-17"
   },
   {
    "id": "https://www.jobs.cz/rpd/2001490130/",
@@ -31503,7 +32277,8 @@
    "brief": "Akviziční obchodník/ce v Aricomě (Praha), odpověď do 2 týdnů, možnost občasné práce z domova. Inzerát vložen 20. 10.; plný text se nepodařilo načíst, ověř, že je stále aktivní. Aricoma má i druhý stejný inzerát (jobs.cz/rpd/2001172458).",
    "contactPerson": "",
    "applyVia": "tlačítko Odpovědět na jobs.cz",
-   "research": ""
+   "research": "",
+   "checked": "2026-12-17"
   },
   {
    "id": "https://www.jobs.cz/rpd/2001442988/",
@@ -31523,7 +32298,9 @@
    "brief": "Seniorní Account Manager do CRM týmu: získávat nové klienty a rozvíjet stávající vztahy, hlavně kolem Microsoft Dynamics 365 a Power Platform, a hledat příležitosti i v dalším portfoliu ACTUM. Inzerát je v angličtině; plný text se nepodařilo načíst, ostatní podmínky ověř v inzerátu.",
    "contactPerson": "",
    "applyVia": "formulář na jobs.cz",
-   "research": ""
+   "research": "",
+   "checked": "2026-12-17",
+   "gone": "2026-12-17"
   }
  ]
 }
