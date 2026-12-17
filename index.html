@@ -189,7 +189,7 @@ button[data-reply],button[data-mine]{background:#fae8ff;border-color:#f0abfc;col
       <div class="act"><button data-deepall="1">Kopírovat zadání pro všechny odpovězené</button><button data-deeppaste="1">Vložit research ze schránky</button></div>
       <textarea id="deepTxt" rows="5" style="width:100%;margin-top:8px" placeholder="Sem vlož hotový research (=== Firma === …)"></textarea>
       <div class="act"><button class="pri" data-deepsave="1">Uložit research</button></div></details>
-    <div class="bar"><input id="jq" placeholder="Hledat firmu, pozici…"><select id="js"><option value="">Aktivní</option><option value="new">Jen nové</option><option value="todo">Neodpovězené</option><option value="app">Odpovězené</option><option value="fu">Ozvat se znovu</option><option value="hid">Skryté</option></select><select id="jf"><option value="AB">Shoda A + B</option><option value="A">Jen shoda A</option><option value="B">Jen shoda B</option><option value="C">Jen shoda C</option><option value="arch">Archiv (C starší 7 dní)</option><option value="ALL">Všechny (A, B, C)</option></select><select id="jp"><option value="">Všechny portály</option><option value="jobs">jobs.cz</option><option value="linkedin">LinkedIn</option><option value="startupjobs">StartupJobs</option><option value="jooble">Jooble</option><option value="other">Jiný portál</option></select></div>
+    <div class="bar"><input id="jq" placeholder="Hledat firmu, pozici…"><select id="js"><option value="">Aktivní</option><option value="new">Jen nové</option><option value="todo">Neodpovězené</option><option value="app">Odpovězené</option><option value="fu">Ozvat se znovu</option><option value="hid">Skryté</option></select><select id="jf"><option value="AB">Shoda A + B</option><option value="A">Jen shoda A</option><option value="B">Jen shoda B</option><option value="C">Jen shoda C</option><option value="arch">Archiv (C starší 7 dní)</option><option value="ALL">Všechny (A, B, C)</option></select><select id="jp"><option value="">Všechny portály</option><option value="jobs">jobs.cz</option><option value="linkedin">LinkedIn</option><option value="startupjobs">StartupJobs</option><option value="jooble">Jooble</option><option value="web">Web firmy</option><option value="other">Jiný portál</option></select></div>
     <details style="margin:0 0 10px;padding:10px 12px;border:1px solid var(--line,#d0d5dd);border-radius:10px;font-size:14px"><summary style="cursor:pointer;font-weight:600">Jak odpovědět na inzerát (motivační dopis)</summary>
     <ol style="margin:8px 0 0;padding-left:20px;line-height:1.5">
       <li>U inzerátu klepni na <b>Odpověď</b>. Zadání se zkopíruje do schránky.</li>
@@ -733,8 +733,8 @@ function replyHtml(r){
   ${r.ad?`<div style="margin-top:10px"><i>Text inzerátu v době odpovědi</i></div>
   <div>${nl(r.ad)}</div>`:''}</details>`;
 }
-const SRC={jobs:'jobs.cz',linkedin:'LinkedIn',startupjobs:'StartupJobs',jooble:'Jooble',other:'Jiný portál'};
-const SRCC={jobs:'src-j',linkedin:'src-l',startupjobs:'src-s',jooble:'src-o'};
+const SRC={jobs:'jobs.cz',linkedin:'LinkedIn',startupjobs:'StartupJobs',jooble:'Jooble',web:'Web firmy',other:'Jiný portál'};
+const SRCC={jobs:'src-j',linkedin:'src-l',startupjobs:'src-s',jooble:'src-o',web:'src-o'};
 function persistJobState(){try{localStorage.setItem('hp_jobstate',JSON.stringify(jobState))}catch(e){toast('Uložení se nepovedlo, udělej zálohu')}syncSoon();
   if(mode==='db'&&col){try{col.doc('jobstate').set(jobState)}catch(e){}}}
 function saveJobState(){persistJobState();renderJobs();renderSearch()}
