@@ -2,6 +2,26 @@
  "updated": "2026-12-22",
  "jobs": [
   {
+   "id": "https://aricoma.jobs.cz/pd/944e8086-9235-4fdc-abdc-e8d1e7268f34",
+   "src": "jobs",
+   "title": "Key Account Manager pro Enterprise Segment - IT",
+   "company": "Aricoma",
+   "loc": "Praha",
+   "salary": "",
+   "mode": "hybrid",
+   "url": "https://aricoma.jobs.cz/pd/944e8086-9235-4fdc-abdc-e8d1e7268f34",
+   "first": "2026-12-22",
+   "note": "Také na: LinkedIn https://www.linkedin.com/jobs/view/4504026682/",
+   "fit": "A",
+   "why": "Enterprise KAM v IT (HW, SW, infrastruktura, cloud) u velkých zákazníků – přímo jeho obor, banky/pojišťovny/státní sektor.",
+   "type": "firma",
+   "contract": "hpp",
+   "brief": "Péče o přidělené enterprise zákazníky, identifikace potřeb, nabídky a prezentace, případná akvizice. Požadavky: obchodní zkušenost s velkými zákazníky v HW/SW/infrastruktuře/cloudu, síť kontaktů (telco, banky, pojišťovny, stát), aktivní angličtina. HPP, fix + variabilní složka na KPI, služební vůz, neomezená dovolená, kancelář Praha 10.",
+   "contactPerson": "",
+   "applyVia": "formulář na jobs.cz",
+   "research": "Co dělá: největší česká IT skupina – infrastruktura, hybridní cloud, digitální platformy, architektura a konzultace\nSídlo: Praha (kancelář Vinohradská 230, Praha 10)\nPočet zaměstnanců: nevím přesně (orientačně několik tisíc)\nPobočka v Praze: ano\nOdhadovaný roční obrat: 12+ mld. Kč (dle inzerátu)\nZajímavost: patří do skupiny KKCG"
+  },
+  {
    "id": "https://beta.jobs.cz/nabidka/86417cc9-29fd-4591-8be2-96a65d4a16bb/",
    "src": "jobs",
    "title": "Data Center Development Manager",
@@ -240,26 +260,6 @@
    "contactPerson": "",
    "applyVia": "StartupJobs",
    "research": ""
-  },
-  {
-   "id": "https://www.linkedin.com/jobs/view/4504026682/",
-   "src": "linkedin",
-   "title": "Key Account Manager pro Enterprise Segment - IT",
-   "company": "Aricoma",
-   "loc": "Praha - metropolitní oblast",
-   "salary": "",
-   "mode": "hybrid",
-   "url": "https://www.linkedin.com/jobs/view/4504026682/",
-   "first": "2026-12-22",
-   "note": "Také na: jobs.cz https://aricoma.jobs.cz/pd/944e8086-9235-4fdc-abdc-e8d1e7268f34",
-   "fit": "A",
-   "why": "Enterprise KAM v IT (HW, SW, infrastruktura, cloud) u velkých zákazníků – přímo jeho obor, banky/pojišťovny/státní sektor.",
-   "type": "firma",
-   "contract": "hpp",
-   "brief": "Péče o přidělené enterprise zákazníky, identifikace potřeb, nabídky a prezentace, případná akvizice. Požadavky: obchodní zkušenost s velkými zákazníky v HW/SW/infrastruktuře/cloudu, síť kontaktů (telco, banky, pojišťovny, stát), aktivní angličtina. HPP, fix + variabilní složka na KPI, služební vůz, neomezená dovolená, kancelář Praha 10.",
-   "contactPerson": "",
-   "applyVia": "LinkedIn (odpovědi mimo LinkedIn)",
-   "research": "Co dělá: největší česká IT skupina – infrastruktura, hybridní cloud, digitální platformy, architektura a konzultace\nSídlo: Praha (kancelář Vinohradská 230, Praha 10)\nPočet zaměstnanců: nevím přesně (orientačně několik tisíc)\nPobočka v Praze: ano\nOdhadovaný roční obrat: 12+ mld. Kč (dle inzerátu)\nZajímavost: patří do skupiny KKCG"
   },
   {
    "id": "https://www.linkedin.com/jobs/view/4504821317/",
