@@ -1,6 +1,106 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "jobs": [
+  {
+   "id": "https://www.linkedin.com/jobs/view/4504488403/",
+   "src": "linkedin",
+   "title": "Account Executive",
+   "company": "Teradata",
+   "loc": "Praha",
+   "salary": "",
+   "mode": "hybrid",
+   "url": "https://www.linkedin.com/jobs/view/4504488403/",
+   "first": "2026-12-23",
+   "note": "",
+   "fit": "A",
+   "why": "Enterprise prodej datového/AI softwaru finančním institucím a velkým firmám, včetně celého prodejního cyklu.",
+   "type": "firma",
+   "contract": "",
+   "brief": "Správa stávajících finančních účtů a akvizice nových enterprise a mid-market zákazníků ve východní Evropě, celý cyklus od prospectingu po uzavření smlouvy. Spolupráce se solution architekty, forecast a pipeline v CRM.",
+   "contactPerson": "",
+   "applyVia": "odpovědi spravované mimo LinkedIn (přes web zaměstnavatele)",
+   "research": "Co dělá: platforma pro analytiku dat a AI (Teradata Autonomous Knowledge Platform), on-premises i cloud\nSídlo: USA (San Diego), v ČR pobočka v Praze\nPočet zaměstnanců: nevím přesně, globálně řádově několik tisíc\nPobočka v Praze: ano\nOdhadovaný roční obrat: nevím přesně, globálně cca 1,7 mld. USD (odhad, 2024)\nZajímavost: dlouholetý dodavatel datových skladů pro banky a velké korporace"
+  },
+  {
+   "id": "https://www.linkedin.com/jobs/view/4505186171/",
+   "src": "linkedin",
+   "title": "Customer Success Manager",
+   "company": "Vertiv",
+   "loc": "Praha",
+   "salary": "",
+   "mode": "",
+   "url": "https://www.linkedin.com/jobs/view/4505186171/",
+   "first": "2026-12-23",
+   "note": "",
+   "fit": "B",
+   "why": "Správa klíčových zákazníků v oboru infrastruktury datových center; role je spíš servisně-účetní než akviziční.",
+   "type": "firma",
+   "contract": "",
+   "brief": "Správa vybraných klíčových zákazníků (account plány, čtvrtletní business review, renewals ve spolupráci s prodejem), region Rumunsko, Maďarsko, ČR. Požaduje 3+ roky práce se zákazníky, analytické schopnosti, cestování k zákazníkům.",
+   "contactPerson": "",
+   "applyVia": "odpovědi spravované mimo LinkedIn (web zaměstnavatele)",
+   "research": "Co dělá: napájení, chlazení a infrastruktura pro datová centra a kritické provozy\nSídlo: Columbus/Westerville, Ohio (USA)\nPočet zaměstnanců: nevím přesně, řádově desítky tisíc globálně\nPobočka v Praze: nevím\nOdhadovaný roční obrat: cca 6,9 mld. USD (dle inzerátu)\nZajímavost: dodavatel pro hyperscale datacentra a AI infrastrukturu"
+  },
+  {
+   "id": "https://www.linkedin.com/jobs/view/4505420242/",
+   "src": "linkedin",
+   "title": "Junior/Senior Business Development Manager",
+   "company": "Mplus",
+   "loc": "Praha",
+   "salary": "",
+   "mode": "hybrid",
+   "url": "https://www.linkedin.com/jobs/view/4505420242/",
+   "first": "2026-12-23",
+   "note": "",
+   "fit": "B",
+   "why": "B2B akvizice technologických a BPO služeb včetně AI, ale firma a obor jsou mu neznámé.",
+   "type": "firma",
+   "contract": "",
+   "brief": "Akvizice nových B2B klientů v ČR i zahraničí pro portfolio BPO, customer experience, technologií a AI. Celý obchodní cyklus od prospectingu po uzavření smlouvy, spolupráce s provozem a technologickým týmem.",
+   "contactPerson": "",
+   "applyVia": "odpovědi spravované mimo LinkedIn (web zaměstnavatele)",
+   "research": "Co dělá: BPO, customer experience a technologická řešení (Experience Intelligence)\nSídlo: nevím\nPočet zaměstnanců: nevím\nPobočka v Praze: nevím\nOdhadovaný roční obrat: nevím\nZajímavost: nevím"
+  },
+  {
+   "id": "https://www.linkedin.com/jobs/view/4503186653/",
+   "src": "linkedin",
+   "title": "Senior Technical Customer Success Manager",
+   "company": "Apify",
+   "loc": "Praha",
+   "salary": "",
+   "mode": "hybrid",
+   "url": "https://www.linkedin.com/jobs/view/4503186653/",
+   "first": "2026-12-23",
+   "note": "",
+   "fit": "B",
+   "why": "Péče o enterprise zákazníky SaaS platformy a jejich růst (renewals, expanze), ale s technickým přesahem.",
+   "type": "firma",
+   "contract": "",
+   "brief": "Správa desítek enterprise klientů po uzavření obchodu: renewals, expanze, čtvrtletní review, kick-off nových účtů předaných z prodeje, vztahy s rozhodovateli i techniky, cestování.",
+   "contactPerson": "",
+   "applyVia": "odpovědi spravované mimo LinkedIn (web zaměstnavatele)",
+   "research": "Co dělá: platforma a marketplace nástrojů pro automatizaci webu a data pro AI (Apify Actors)\nSídlo: Praha\nPočet zaměstnanců: nevím přesně, cca 150 až 250 (odhad, 2025)\nPobočka v Praze: ano, sídlo\nOdhadovaný roční obrat: nevím\nZajímavost: původně český startup, dnes globální platforma"
+  },
+  {
+   "id": "https://www.startupjobs.cz/nabidka/110289/business-development-partnerships-manager-cz-sk-pro-expandeo-com-remote",
+   "src": "startupjobs",
+   "title": "Business Development & Partnerships Manager CZ/SK pro Expandeo.com (remote)",
+   "company": "Expandeo.com",
+   "loc": "Remote (CZ/SK)",
+   "salary": "",
+   "mode": "remote",
+   "url": "https://www.startupjobs.cz/nabidka/110289/business-development-partnerships-manager-cz-sk-pro-expandeo-com-remote",
+   "first": "2026-12-23",
+   "note": "",
+   "fit": "B",
+   "why": "B2B partnerships a key account v e-commerce a online marketingu, plně remote; obor je mu nový.",
+   "type": "firma",
+   "contract": "",
+   "brief": "Převzetí trhu CZ/SK: otevírání spoluprací s velkými e-shopy a affiliate sítěmi, vyjednávání podmínek, předání obchodů performance týmu. Požaduje několik let v obchodu, partnerships nebo KAM, ideálně e-commerce či B2B SaaS, a angličtinu.",
+   "contactPerson": "",
+   "applyVia": "formulář na StartupJobs",
+   "research": "Co dělá: performance služba pro e-shopy (nákupní reklama Google, Microsoft, AI asistenti), platba za výsledek\nSídlo: nevím\nPočet zaměstnanců: nevím\nPobočka v Praze: nevím\nOdhadovaný roční obrat: nevím\nZajímavost: napojení na tisíce e-shopů v Evropě"
+  },
   {
    "id": "https://beta.jobs.cz/nabidka/ffe6bf5c-4d34-46df-ba32-ab2b61a02e09/",
    "src": "jobs",
@@ -251,7 +351,7 @@
    "mode": "",
    "url": "https://jablotron.jobs.cz/pd/2001454253",
    "first": "2026-12-22",
-   "note": "",
+   "note": "Také na: jobs.cz https://jablotron.jobs.cz/pd/612b646e-7c9f-44ca-b4f7-b391c5704e81",
    "fit": "B",
    "why": "Čistá B2B akvizice bezpečnostních služeb; příbuzný obor.",
    "type": "firma",
@@ -271,7 +371,7 @@
    "mode": "",
    "url": "https://skupinappf.jobs.cz/pd/2001495701",
    "first": "2026-12-22",
-   "note": "",
+   "note": "Také na: jobs.cz https://skupinappf.jobs.cz/pd/907f84c0-b77f-4464-9a37-7968af3eeb4c",
    "fit": "B",
    "why": "Konzultativní B2B prodej SaaS řešení pro velké klienty; logistika je nový obor.",
    "type": "firma",
@@ -474,7 +574,7 @@
    "mode": "",
    "url": "https://helios.jobs.cz/pd/2001596154",
    "first": "2026-12-18",
-   "note": "",
+   "note": "Také na: jobs.cz https://helios.jobs.cz/pd/728fa1fc-11ca-441c-a0d9-db87c47335e5",
    "fit": "A",
    "why": "Prodej cloudu pro ERP Helios, IT infrastruktury a kyberbezpečnosti; navazuje na Business Central a ERP v Konica Minolta.",
    "type": "firma",
@@ -694,7 +794,7 @@
    "mode": "hybrid",
    "url": "https://securitas.jobs.cz/pd/2001594599",
    "first": "2026-12-17",
-   "note": "",
+   "note": "Také na: jobs.cz https://securitas.jobs.cz/pd/74918b7c-d129-4b29-805b-0ae1e7e26ac6",
    "fit": "B",
    "why": "B2B akvizice komplexních řešení včetně tendrů, obor fyzické bezpečnosti je příbuzný jen zčásti.",
    "type": "firma",
@@ -1190,7 +1290,7 @@
    "contactPerson": "",
    "applyVia": "",
    "research": "Co dělá: IT dodavatel pro firmy.\nSídlo: nevím.\nPočet zaměstnanců: nevím.\nPobočka v Praze: nevím.\nOdhadovaný roční obrat: nevím.\nZajímavost: nevím.",
-   "checked": "2026-12-18"
+   "checked": "2026-12-23"
   },
   {
    "id": "https://www.startupjobs.cz/nabidka/110131/outbound-sdr-business-development-specialist",
@@ -1211,7 +1311,7 @@
    "contactPerson": "",
    "applyVia": "",
    "research": "Co dělá: AI automatizace zpracování dokumentů.\nSídlo: nevím.\nPočet zaměstnanců: nevím (startup).\nPobočka v Praze: nevím.\nOdhadovaný roční obrat: nevím.\nZajímavost: nevím.",
-   "checked": "2026-12-18"
+   "checked": "2026-12-23"
   },
   {
    "id": "https://www.startupjobs.cz/nabidka/109797/ai-konzultant-se-zamerenim-na-copilot",
@@ -1232,7 +1332,7 @@
    "contactPerson": "",
    "applyVia": "",
    "research": "Co dělá: IT skupina (systémová integrace, cloud, software).\nSídlo: Praha (orientačně).\nPočet zaměstnanců: nevím.\nPobočka v Praze: ano (orientačně).\nOdhadovaný roční obrat: nevím.\nZajímavost: nevím.",
-   "checked": "2026-12-18"
+   "checked": "2026-12-23"
   },
   {
    "id": "https://www.startupjobs.cz/nabidka/110079/product-manazer-manazerka-pro-kybernetickou-bezpecnost-managed-cyber-defence",
@@ -1253,7 +1353,7 @@
    "contactPerson": "",
    "applyVia": "",
    "research": "Co dělá: telekomunikační operátor s ICT službami.\nSídlo: Praha.\nPočet zaměstnanců: nevím.\nPobočka v Praze: ano.\nOdhadovaný roční obrat: nevím.\nZajímavost: součást Deutsche Telekom.",
-   "checked": "2026-12-18"
+   "checked": "2026-12-23"
   },
   {
    "id": "https://www.startupjobs.cz/nabidka/109813/manazer-ka-pece-o-klienty-pro-software-na-planovani-smen-ve-zdravotnictvi",
@@ -1274,7 +1374,7 @@
    "contactPerson": "",
    "applyVia": "",
    "research": "Co dělá: software pro plánování směn ve zdravotnictví.\nSídlo: nevím.\nPočet zaměstnanců: nevím (startup).\nPobočka v Praze: nevím.\nOdhadovaný roční obrat: nevím.\nZajímavost: odměna 350–600 Kč/h.",
-   "checked": "2026-12-18"
+   "checked": "2026-12-23"
   },
   {
    "id": "https://www.linkedin.com/jobs/view/4499935375/",
@@ -1569,7 +1669,7 @@
    "mode": "hybrid",
    "url": "https://digiteqautomotive.jobs.cz/pd/2001580468",
    "first": "2026-12-10",
-   "note": "",
+   "note": "Také na: jobs.cz https://digiteqautomotive.jobs.cz/pd/caf8cc48-01ba-40d4-b6e9-a5acac5ac7c2",
    "fit": "B",
    "why": "B2B akvizice nových zákazníků a trhů pro technologie a inženýrské služby, ale automotive/robotika, ne IT/SW.",
    "type": "firma",
@@ -1599,7 +1699,7 @@
    "contactPerson": "",
    "applyVia": "formulář na jobs.cz (Odpovědět)",
    "research": "Co dělá: největší e-grocery ve střední Evropě (Rohlik.cz, Knuspr v Německu, Kifli, Gurkerl, Sezamo); vlastní technologie a logistika, platforma Veloq pro další obchodníky.\nSídlo: Praha.\nPočet zaměstnanců: nenalezeno.\nPobočka v Praze: ano, sídlo v Praze.\nObrat a zisk: účetní rok 2025/26 (do 30. 4. 2026) tržby 1,48 mld. EUR (cca 36 mld. Kč, +33 %); Česko cca 57 % tržeb; upravená EBITDA +23,2 mil. EUR, čistá ztráta 66,1 mil. EUR (loni 94,3 mil.). Cíl: čistý zisk v roce 2026/27.\nVlastník a skupina: zakladatel Tomáš Čupr a investoři (fond Rohlik Growth), ocenění skupiny cca 2,06 mld. EUR (6/2026); dluhopisy kotované na pražské burze; po konci roku dokapitalizace 50 mil. EUR.\nNovinky: Vídeň první místo s automatizovanou expedicí na AutoStore (10/2026), robotická ramena v Berlíně (8/2026), úvěr EIB 30 mil. EUR pro Veloq.\nHodnocení zaměstnavatele: nenalezeno (ověř v odkazech níže).\nCo to znamená pro tebe: rychle rostoucí firma na cestě k zisku, B2B kanál se teprve buduje; prodej je ale spotřební/HoReCa, ne IT enterprise.\nZdroje: https://zpravy.kurzy.cz/876255-skupina-rohlik-group-oznamila-vysledky-hospodareni-za-ucetni-rok-2025-26/ ; https://www.lupa.cz/aktuality/rohlik-vyrostl-s-trzbami-na-skoro-36-miliard-dale-je-ve-ztrate-tu-ale-odkrajuje/\n(Ověřeno z webu 10. 12. 2026, před pohovorem zkontroluj.)",
-   "checked": "2026-12-18"
+   "checked": "2026-12-23"
   },
   {
    "id": "https://manpower.jobs.cz/pd/2001579915",
@@ -1762,7 +1862,7 @@
    "contactPerson": "",
    "applyVia": "formulář na jobs.cz",
    "research": "Co dělá: vývoj a prodej vlastních softwarových řešení (právní informace, datové schránky, práce s firemními daty).\nSídlo: Praha 4 – Chodov (V parku 2335/20)\nPočet zaměstnanců: nevím\nPobočka v Praze: ano, sídlo v Praze\nOdhadovaný roční obrat: nevím\nZajímavost: česká technologická firma s více než 30letou historií; produkty CODEXIS (právní informace) a ONEPOST pro správu datových schránek.",
-   "checked": "2026-12-18"
+   "checked": "2026-12-23"
   },
   {
    "id": "https://www.startupjobs.cz/nabidka/108007/head-of-enterprise-sales-nemocnice-a-kliniky-cz-sk",
@@ -1964,7 +2064,7 @@
    "contactPerson": "Recruitment Team, tel. 771 270 492",
    "applyVia": "formulář na jobs.cz",
    "research": "Co dělá: český poskytovatel cloudových a IT služeb pro firmy (Geetoo Technology, mateřská Geetoo Holding).\nSídlo: Praha (inzerát uvádí Praha-Nusle); firma začínala v Přerově.\nPočet zaměstnanců: nevím.\nPobočka v Praze: ano.\nOdhadovaný roční obrat: kolem 600 mil. Kč (podle CzechCrunch, 2021).\nZajímavost: Geetoo Holding podle Forbesu plánuje akvizice desítek IT firem.",
-   "checked": "2026-12-18"
+   "checked": "2026-12-23"
   },
   {
    "id": "https://beta.jobs.cz/nabidka/d210c8ab-586b-478e-9106-979b2cf7e197/",
@@ -1985,7 +2085,7 @@
    "contactPerson": "Vít Lichtenberg",
    "applyVia": "formulář na jobs.cz",
    "research": "Co dělá: telekomunikační operátor – firemní konektivita a IT služby (člen RIPE NCC).\nSídlo: Praha (inzerát uvádí Praha-Michle).\nPočet zaměstnanců: nevím.\nPobočka v Praze: ano.\nOdhadovaný roční obrat: nevím.\nZajímavost: nevím.",
-   "checked": "2026-12-18"
+   "checked": "2026-12-23"
   },
   {
    "id": "https://www.startupjobs.cz/nabidka/109959/obchodnik-s-vlastnim-portfoliem-klientu-bez-cold-callingu",
@@ -2460,7 +2560,7 @@
    "mode": "hybrid",
    "url": "https://www.linkedin.com/jobs/view/4454241761/",
    "first": "2026-12-04",
-   "note": "",
+   "note": "Také na: LinkedIn https://www.linkedin.com/jobs/view/4504600038/",
    "fit": "B",
    "why": "Vedení inside sales a digitální akvizice pro SMB (palivové karty, flotily).",
    "type": "firma",
@@ -2609,7 +2709,7 @@
    "contactPerson": "",
    "applyVia": "formulář na jobs.cz",
    "research": "Co dělá: technologie pro řízení letového provozu, radiokomunikace, bezpečnostní a monitorovací systémy, strukturovaná kabeláž, IT\nSídlo: Baarova 231/36, Praha 4-Michle (Moskevská, Praha 10 je provozovna)\nPočet zaměstnanců: pásmo 100–199 (EMIS 2025)\nPobočka v Praze: ano\nOdhadovaný roční obrat: orientačně 300–500 mil. Kč (2022)\nZajímavost: založena 1991; dodala systém TEVOGS 3.0 pro sledování vozidel na letištích",
-   "checked": "2026-12-18"
+   "checked": "2026-12-23"
   },
   {
    "id": "https://www.startupjobs.cz/nabidka/108005/chief-commercial-officer-health-tech-cz-sk",
@@ -2710,7 +2810,7 @@
    "contactPerson": "",
    "applyVia": "formulář na jobs.cz",
    "research": "Co dělá: mobilní bezpečnost a digitální identita pro banky a fintech (silná autentizace, zabezpečení mobilních aplikací, schvalování transakcí)\nSídlo: Praha-Nusle\nPočet zaměstnanců: nevím (spíše menší firma, desítky)\nPobočka v Praze: ano, sídlo\nOdhadovaný roční obrat: nevím\nZajímavost: zákazníci jsou banky včetně ČNB; podle Lupy.cz firma meziročně vyrostla o 70 % (rok nevím)",
-   "checked": "2026-12-18"
+   "checked": "2026-12-23"
   },
   {
    "id": "https://hofmann-personal.jobs.cz/pd/2001565317",
@@ -2722,7 +2822,7 @@
    "mode": "hybrid",
    "url": "https://hofmann-personal.jobs.cz/pd/2001565317",
    "first": "2026-12-02",
-   "note": "Také na: LinkedIn https://www.linkedin.com/jobs/view/4497609138/",
+   "note": "Také na: LinkedIn https://www.linkedin.com/jobs/view/4497609138/\nTaké na: jobs.cz https://hofmann-personal.jobs.cz/pd/6287fedd-0885-4d6c-9af0-9b9053e88c8e",
    "fit": "B",
    "why": "Akviziční obchod IT contractingu a poradenství; nevyžadují IT zkušenost, ale jde o službu a fix není uveden.",
    "type": "agentura",
@@ -3155,7 +3255,7 @@
    "contactPerson": "",
    "applyVia": "formulář na jobs.cz",
    "research": "",
-   "checked": "2026-12-18"
+   "checked": "2026-12-23"
   },
   {
    "id": "https://beta.jobs.cz/nabidka/9fcf2fd9-62db-4543-80b2-470243f7d4a4/",
@@ -3540,7 +3640,7 @@
    "mode": "",
    "url": "https://acjobs.jobs.cz/pd/2001559550",
    "first": "2026-11-30",
-   "note": "",
+   "note": "Také na: jobs.cz https://acjobs.jobs.cz/pd/6b0806e7-f8ad-4d08-939d-5df209fa33e4",
    "fit": "A",
    "why": "Akviziční B2B prodej IT a softwarových řešení přesně odpovídá tvé praxi.",
    "type": "agentura",
@@ -4177,7 +4277,7 @@
    "contactPerson": "Anastassiya Gladilina (601 532 661)",
    "applyVia": "formulář na jobs.cz",
    "research": "",
-   "checked": "2026-12-18"
+   "checked": "2026-12-23"
   },
   {
    "id": "https://beta.jobs.cz/nabidka/e8b2b9b8-49ba-4412-8394-2e7f60014d16/",
@@ -4198,7 +4298,7 @@
    "contactPerson": "Veronika Shaw (725 843 774)",
    "applyVia": "formulář na jobs.cz",
    "research": "",
-   "checked": "2026-12-18"
+   "checked": "2026-12-23"
   },
   {
    "id": "https://www.startupjobs.cz/nabidka/109711/senior-b2b-sales-consultant",
@@ -4423,7 +4523,7 @@
    "contactPerson": "",
    "applyVia": "formulář na jobs.cz",
    "research": "Co dělá: provozovatel vysílacích sítí a služeb pro TV a rádio, rozvoj 5G Broadcast\nSídlo: Praha (Skokanská, Břevnov)\nPočet zaměstnanců: nevím\nPobočka v Praze: sídlo v Praze\nOdhadovaný roční obrat: nevím\nZajímavost: Hledají člověka s produktovým a obchodním myšlením, ne technologického architekta (údaj z inzerátu)",
-   "checked": "2026-12-18"
+   "checked": "2026-12-23"
   },
   {
    "id": "https://beta.jobs.cz/nabidka/c091797d-1866-45eb-8721-a1c119c9af53/",
@@ -4466,7 +4566,7 @@
    "contactPerson": "",
    "applyVia": "formulář na jobs.cz",
    "research": "Co dělá: data, analytika a digitální řešení pro stavební průmysl (sledování projektů, dodavatelé, veřejné zakázky)\nSídlo: nevím (mezinárodní skupina Hubexo)\nPočet zaměstnanců: nevím\nPobočka v Praze: ano, Praha-Smíchov\nOdhadovaný roční obrat: nevím\nZajímavost: Působí ve více než 25 zemích (údaj z inzerátu); role cílí na největší zákazníky",
-   "checked": "2026-12-18"
+   "checked": "2026-12-23"
   },
   {
    "id": "https://beta.jobs.cz/nabidka/e77e24d9-c58a-4590-b4ce-890d0c0b94b4/",
@@ -4487,7 +4587,7 @@
    "contactPerson": "",
    "applyVia": "formulář na jobs.cz",
    "research": "Co dělá: služby v energetice, certifikace výrobních zdrojů (RfG), projektová činnost\nSídlo: nevím\nPočet zaměstnanců: nevím\nPobočka v Praze: ano, Praha-Krč\nOdhadovaný roční obrat: nevím\nZajímavost: Nejde o prodej FVE ani energií, ale o odborné služby pro energetiku",
-   "checked": "2026-12-18"
+   "checked": "2026-12-23"
   },
   {
    "id": "https://beta.jobs.cz/nabidka/640b900b-1ad6-4f86-a6b4-411465c151a0/",
@@ -4508,7 +4608,7 @@
    "contactPerson": "",
    "applyVia": "formulář na jobs.cz",
    "research": "Co dělá: české vydavatelství (přes 26 let na trhu), prodej inzerce a mediálních řešení\nSídlo: Praha-Strašnice\nPočet zaměstnanců: nevím\nPobočka v Praze: ano, sídlo v Praze\nOdhadovaný roční obrat: nevím\nZajímavost: Jednání přímo s majitelem, vysoký podíl provize",
-   "checked": "2026-12-18"
+   "checked": "2026-12-23"
   },
   {
    "id": "https://www.startupjobs.cz/nabidka/109643/business-development-manager-e-mailing",
@@ -4529,7 +4629,7 @@
    "contactPerson": "",
    "applyVia": "formulář na StartupJobs",
    "research": "Co dělá: e-mailing a marketing automation (SaaS)\nSídlo: nevím\nPočet zaměstnanců: nevím\nPobočka v Praze: nevím (remote)\nOdhadovaný roční obrat: nevím\nZajímavost: Důraz na samostatnost a vliv na obchodní strategii (údaj z inzerátu)",
-   "checked": "2026-12-18"
+   "checked": "2026-12-23"
   },
   {
    "id": "https://www.startupjobs.cz/nabidka/109669/junior-key-account-manager-pece-o-klienty-a-upsell",
@@ -4550,7 +4650,7 @@
    "contactPerson": "",
    "applyVia": "formulář na StartupJobs",
    "research": "Co dělá: prodej a implementace CRM Pipedrive, školení a konzultace\nSídlo: Praha\nPočet zaměstnanců: nevím\nPobočka v Praze: sídlo v Praze\nOdhadovaný roční obrat: nevím\nZajímavost: Role je o péči o stávající klienty, ne o lovu",
-   "checked": "2026-12-18"
+   "checked": "2026-12-23"
   },
   {
    "id": "https://www.startupjobs.cz/nabidka/107783/partnership-development-manager",
@@ -4913,7 +5013,7 @@
    "contactPerson": "",
    "applyVia": "formulář na jobs.cz",
    "research": "Co dělá: globální poskytovatel IT a technologických služeb (NTT DATA)\nSídlo: Tokio (Japonsko); v ČR Praha-Krč\nPočet zaměstnanců: v ČR nevím\nPobočka v Praze: ano\nOdhadovaný roční obrat: nevím\nZajímavost: stejná firma jako dřívější záznam Senior Client Manager – Public sector",
-   "checked": "2026-12-18"
+   "checked": "2026-12-23"
   },
   {
    "id": "https://beta.jobs.cz/nabidka/5a8935ce-a168-4f18-92fc-9400e552b6c2/",
@@ -5032,7 +5132,7 @@
    "mode": "",
    "url": "https://helios.jobs.cz/pd/2001511074",
    "first": "2026-11-24",
-   "note": "Také na: jobs.cz https://helios.jobs.cz/pd/2001577480",
+   "note": "Také na: jobs.cz https://helios.jobs.cz/pd/2001577480\nTaké na: jobs.cz https://helios.jobs.cz/pd/8be37673-e8ae-42b4-82a5-b884ab18ed17",
    "fit": "A",
    "why": "Sedí na tvoji zkušenost: B2B prodej IT/SW, cloud, cyber nebo digitalizace",
    "type": "firma",
@@ -5238,7 +5338,8 @@
    "contactPerson": "",
    "applyVia": "formulář na StartupJobs",
    "research": "Co dělá: nevím (zjistit z webu firmy)\nSídlo: nevím\nPočet zaměstnanců: nevím\nPobočka v Praze: nevím\nOdhadovaný roční obrat: nevím\nZajímavost: nevím",
-   "checked": "2026-12-18"
+   "checked": "2026-12-23",
+   "gone": "2026-12-23"
   },
   {
    "id": "https://beta.jobs.cz/nabidka/1302b030-a8f5-4dc2-95be-4318315d8066/",
@@ -5259,7 +5360,7 @@
    "contactPerson": "",
    "applyVia": "formulář na jobs.cz",
    "research": "",
-   "checked": "2026-12-18"
+   "checked": "2026-12-23"
   },
   {
    "id": "https://beta.jobs.cz/nabidka/a16801fa-1cd5-4b2a-ae1c-2a8fd1f2ef71/",
@@ -5280,7 +5381,7 @@
    "contactPerson": "",
    "applyVia": "formulář na jobs.cz",
    "research": "Co dělá: B2B platforma propojující provozovatele digitálních produktů s komerčními partnery (podle inzerátu)\nSídlo: Praha (Karlín)\nPočet zaměstnanců: nevím\nPobočka v Praze: ano (sídlo)\nOdhadovaný roční obrat: nevím\nZajímavost: role pro britský trh, fix 80–100 tis. + bonus až 50 %",
-   "checked": "2026-12-18"
+   "checked": "2026-12-23"
   },
   {
    "id": "https://manpower.jobs.cz/pd/2001496391",
@@ -5343,7 +5444,7 @@
    "contactPerson": "",
    "applyVia": "formulář na jobs.cz",
    "research": "Co dělá: průmyslové služby a údržba, inženýring pro energetiku a chemii\nSídlo: Mannheim (Německo); v ČR Praha-Karlín\nPočet zaměstnanců: globálně cca 30 000 (orient.); ČR nevím\nPobočka v Praze: ano\nOdhadovaný roční obrat: globálně cca 4,5 mld EUR (orient.)\nZajímavost: Sales Manager CZ&SK",
-   "checked": "2026-12-18"
+   "checked": "2026-12-23"
   },
   {
    "id": "https://beta.jobs.cz/nabidka/98cb2de8-89b9-49c1-88f3-a02f48cc58c0/",
@@ -5364,7 +5465,7 @@
    "contactPerson": "",
    "applyVia": "formulář na jobs.cz",
    "research": "Co dělá: logistika náhradních dílů pro technologické firmy (service supply chain)\nSídlo: USA; Praha jako evropské centrum\nPočet zaměstnanců: nevím\nPobočka v Praze: ano\nOdhadovaný roční obrat: nevím\nZajímavost: remote role",
-   "checked": "2026-12-18"
+   "checked": "2026-12-23"
   },
   {
    "id": "https://beta.jobs.cz/nabidka/0562cc37-360f-4f69-89e6-d6839df316e6/",
@@ -5385,7 +5486,8 @@
    "contactPerson": "",
    "applyVia": "formulář na jobs.cz",
    "research": "Co dělá: technologie pro identifikaci dronů (Remote ID), prodej přes partnery\nSídlo: Praha\nPočet zaměstnanců: nevím (startup)\nPobočka v Praze: ano\nOdhadovaný roční obrat: nevím\nZajímavost: nevím",
-   "checked": "2026-12-18"
+   "checked": "2026-12-23",
+   "gone": "2026-12-23"
   },
   {
    "id": "https://beta.jobs.cz/nabidka/26980d14-0cec-4f8c-9d9f-272a88eaa1c5/",
@@ -5406,7 +5508,8 @@
    "contactPerson": "",
    "applyVia": "formulář na jobs.cz",
    "research": "Co dělá: nevím (zjistit z webu firmy)\nSídlo: nevím\nPočet zaměstnanců: nevím\nPobočka v Praze: nevím\nOdhadovaný roční obrat: nevím\nZajímavost: nevím",
-   "checked": "2026-12-18"
+   "checked": "2026-12-23",
+   "gone": "2026-12-23"
   },
   {
    "id": "https://grafton.jobs.cz/pd/2001498479",
@@ -5696,7 +5799,7 @@
    "mode": "",
    "url": "https://vodafone.jobs.cz/pd/2001519160",
    "first": "2026-11-24",
-   "note": "Také na: jobs.cz https://vodafone.jobs.cz/pd/2001447110",
+   "note": "Také na: jobs.cz https://vodafone.jobs.cz/pd/2001447110\nTaké na: jobs.cz https://vodafone.jobs.cz/pd/816f9d13-acc8-42ef-85ce-717c10ee45e7",
    "fit": "B",
    "why": "Částečně sedí: příbuzný obor nebo obchodní role s částí tvých zkušeností",
    "type": "firma",
@@ -5986,7 +6089,8 @@
    "contactPerson": "",
    "applyVia": "formulář na jobs.cz",
    "research": "",
-   "checked": "2026-12-18"
+   "checked": "2026-12-23",
+   "gone": "2026-12-23"
   },
   {
    "id": "https://beta.jobs.cz/nabidka/244726a4-fef8-4cd0-a819-137fe0231ed0/",
@@ -6269,7 +6373,7 @@
    "contactPerson": "",
    "applyVia": "formulář na StartupJobs",
    "research": "Co dělá: nevím (zjistit z webu firmy)\nSídlo: nevím\nPočet zaměstnanců: nevím\nPobočka v Praze: nevím\nOdhadovaný roční obrat: nevím\nZajímavost: nevím",
-   "checked": "2026-12-18"
+   "checked": "2026-12-23"
   },
   {
    "id": "https://www.startupjobs.cz/nabidka/109463/obchodni-zastupce-pro-technologicka-reseni-madhoney",
@@ -6290,7 +6394,8 @@
    "contactPerson": "",
    "applyVia": "formulář na StartupJobs",
    "research": "Co dělá: nevím (zjistit z webu firmy)\nSídlo: nevím\nPočet zaměstnanců: nevím\nPobočka v Praze: nevím\nOdhadovaný roční obrat: nevím\nZajímavost: nevím",
-   "checked": "2026-12-18"
+   "checked": "2026-12-23",
+   "gone": "2026-12-23"
   },
   {
    "id": "https://www.startupjobs.cz/nabidka/109411/b2b-sales-consultant-account-executive-moderni-technologie",
@@ -6614,7 +6719,8 @@
    "note": "",
    "fit": "B",
    "why": "Partnerský prodej v IT/telco, tvoje crossselling zkušenost",
-   "checked": "2026-12-18"
+   "checked": "2026-12-23",
+   "gone": "2026-12-23"
   },
   {
    "id": "https://beta.jobs.cz/nabidka/a66f5cb9-dc12-4bb8-8ea8-413858f1fb4c/",
@@ -6663,7 +6769,7 @@
    "mode": "hybrid",
    "url": "https://t-mobile.jobs.cz/pd/2001549231",
    "first": "2026-11-23",
-   "note": "",
+   "note": "Také na: jobs.cz https://t-mobile.jobs.cz/pd/bc1c1740-380c-4388-b147-08e25fe082a4",
    "fit": "B",
    "why": "KAM u operátora, sedí na velké B2B zákazníky; telco nový obor",
    "checked": "2026-12-17"
