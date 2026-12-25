@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "jobs": [
+  {
+   "id": "https://beta.jobs.cz/firma/6365bx-rhenus-logistics-s-r-o/nabidka/4c066616-26db-4f7d-a553-88bf8c384142/",
+   "src": "jobs",
+   "title": "HEAD OF SALES / OBCHODNÍ ŘEDITEL - LOGISTIKA & SPEDICE",
+   "company": "Rhenus Logistics s.r.o.",
+   "loc": "Chrášťany",
+   "salary": "",
+   "mode": "",
+   "url": "https://beta.jobs.cz/firma/6365bx-rhenus-logistics-s-r-o/nabidka/4c066616-26db-4f7d-a553-88bf8c384142/",
+   "first": "2026-12-25",
+   "note": "",
+   "fit": "B",
+   "why": "Vedení obchodního týmu a akvizice B2B zákazníků jako u Canonu a Iron Mountain, ale v logistice a spedici, ne v IT.",
+   "type": "firma",
+   "contract": "hpp",
+   "brief": "Head of Sales přebírá obchodní tým a zákaznické portfolio, nastavuje KPI, pipeline reviews, coaching a systematickou akvizici nových zákazníků. Cílem je růst nového businessu, zdravá pipeline a samostatně fungující tým do 12 měsíců. Pracoviště centrála v Chrášťanech u Prahy (případně další pobočka); plat v inzerátu uveden není.",
+   "contactPerson": "",
+   "applyVia": "formulář na jobs.cz",
+   "research": "Co dělá: německá skupina Rhenus, globální logistika (kontraktní logistika, spedice, doprava, supply chain).\nSídlo: Holzwickede (Německo); česká společnost má centrálu v Chrášťanech u Prahy.\nPočet zaměstnanců: asi 40 000 celosvětově (odhad 2024); v ČR nevím.\nPobočka v Praze: ano (centrála Rhenus Logistics v Chrášťanech u Prahy).\nOdhadovaný roční obrat: řádově 7 až 8 mld. EUR celosvětově (odhad 2024); v ČR nevím.\nZajímavost: rodinná skupina (součást Rethmann Group), jedna z největších logistických firem v Evropě."
+  },
   {
    "id": "https://www.linkedin.com/jobs/view/4503822796/",
    "src": "linkedin",
@@ -479,7 +499,8 @@
    "brief": "Péče o síť zhruba 30 zahraničních distributorů, koordinace obchodních příležitostí, rozvoj společnosti na světových trzích, pravidelné cesty; není to klasická akvizice. Klient: americký výrobce prémiových stavebních materiálů, tým v Praze.",
    "contactPerson": "",
    "applyVia": "formulář na jobs.cz",
-   "research": ""
+   "research": "",
+   "checked": "2026-12-25"
   },
   {
    "id": "https://www.startupjobs.cz/nabidka/110243/customer-success-lead-pro-industry-4-0-v-rychle-rostoucim-deep-tech-startupu",
@@ -499,7 +520,8 @@
    "brief": "Vést tým implementačních inženýrů, nastavit procesy onboardingu a péče o zákazníky, pre-sales podklady s Account Executives, post-sales eskalace, prodloužení a rozšíření smluv, cestování za zákazníky. Požaduje 5+ let CS/implementace/account managementu v B2B, 2+ roky vedení týmu, češtinu/slovenštinu a angličtinu. Salary neuvedeno; ESOP.",
    "contactPerson": "",
    "applyVia": "formulář na StartupJobs",
-   "research": "Co dělá: AI diagnostická platforma pro průmyslovou údržbu (hledání příčin poruch strojů).\nSídlo: Ostrava (podle tiskových zpráv).\nPočet zaměstnanců: cca 20 (údaj z inzerátu, 2026).\nPobočka v Praze: nabídka uvádí Prahu + 1 další lokalitu; přesnou pobočku nevím.\nOdhadovaný roční obrat: nevím (startup, investice 2,5 mil. EUR v roce 2025 podle médií).\nZajímavost: platformu používá přes 15 výrobních závodů v ČR; startup podpořený VC fondy."
+   "research": "Co dělá: AI diagnostická platforma pro průmyslovou údržbu (hledání příčin poruch strojů).\nSídlo: Ostrava (podle tiskových zpráv).\nPočet zaměstnanců: cca 20 (údaj z inzerátu, 2026).\nPobočka v Praze: nabídka uvádí Prahu + 1 další lokalitu; přesnou pobočku nevím.\nOdhadovaný roční obrat: nevím (startup, investice 2,5 mil. EUR v roce 2025 podle médií).\nZajímavost: platformu používá přes 15 výrobních závodů v ČR; startup podpořený VC fondy.",
+   "checked": "2026-12-25"
   },
   {
    "id": "https://www.linkedin.com/jobs/view/4504124187/",
@@ -580,7 +602,7 @@
    "contactPerson": "",
    "applyVia": "formulář na jobs.cz",
    "research": "Co dělá: platební technologie a služby (terminály, acquiring). / Sídlo: Bezons, Francie. / Počet zaměstnanců: cca 18 000 (odhad 2025). / Pobočka v Praze: ano. / Odhadovaný roční obrat: cca 4,6 mld. EUR (odhad 2024). / Zajímavost: KB SmartPay je platební řešení pro obchodníky ve spolupráci s Komerční bankou.",
-   "checked": "2026-12-22"
+   "checked": "2026-12-25"
   },
   {
    "id": "https://beta.jobs.cz/nabidka/28c71ac3-732f-4d31-8d63-5e103d24bd78/",
@@ -601,7 +623,7 @@
    "contactPerson": "",
    "applyVia": "formulář na jobs.cz",
    "research": "",
-   "checked": "2026-12-22"
+   "checked": "2026-12-25"
   },
   {
    "id": "https://beta.jobs.cz/nabidka/17a0dd27-b18e-4147-b307-ffc386cdd5bb/",
@@ -622,7 +644,7 @@
    "contactPerson": "",
    "applyVia": "formulář na jobs.cz",
    "research": "",
-   "checked": "2026-12-22"
+   "checked": "2026-12-25"
   },
   {
    "id": "https://helios.jobs.cz/pd/2001596154",
@@ -5483,7 +5505,8 @@
    "contactPerson": "",
    "applyVia": "formulář na jobs.cz",
    "research": "Co dělá: nevím (zjistit z webu firmy)\nSídlo: nevím\nPočet zaměstnanců: nevím\nPobočka v Praze: nevím\nOdhadovaný roční obrat: nevím\nZajímavost: nevím",
-   "checked": "2026-12-22"
+   "checked": "2026-12-25",
+   "gone": "2026-12-25"
   },
   {
    "id": "https://beta.jobs.cz/firma/70f56q-bilfinger-czech-republic-s-r-o/nabidka/e99d42e0-d81f-46e0-bc2b-3429109d0deb/",
@@ -6966,7 +6989,8 @@
    "note": "",
    "fit": "B",
    "why": "Head of Sales, tvoje manažerské zkušenosti; obor neuveden",
-   "checked": "2026-12-17"
+   "checked": "2026-12-25",
+   "gone": "2026-12-25"
   },
   {
    "id": "https://beta.jobs.cz/nabidka/d0b87010-448f-412b-8d36-417f9d776ac8/",
@@ -7002,7 +7026,7 @@
    "contract": "",
    "contactPerson": "",
    "applyVia": "formulář na jobs.cz",
-   "checked": "2026-12-17"
+   "checked": "2026-12-25"
   },
   {
    "id": "https://www.jobs.cz/rpd/2001577604/",
@@ -7022,7 +7046,7 @@
    "contract": "",
    "contactPerson": "",
    "applyVia": "formulář na jobs.cz",
-   "checked": "2026-12-17"
+   "checked": "2026-12-25"
   },
   {
    "id": "https://www.jobs.cz/rpd/2001575436/",
@@ -7042,7 +7066,8 @@
    "brief": "Rozvoj klientů a hledání nových obchodů, jednání, spolupráce s delivery týmy, plnění obchodního plánu. Požadují 7+ let obchodu v IT, prodej IT řešení středním a velkým firmám, orientaci v LMS/CRM/ERP, zájem o cloud (IaaS). IČO, fix + provize. Inzerát uvádí práci převážně z domova i jen občasný home office – ověřit.",
    "contactPerson": "",
    "applyVia": "formulář na jobs.cz",
-   "checked": "2026-12-17"
+   "checked": "2026-12-25",
+   "gone": "2026-12-25"
   },
   {
    "id": "https://www.jobs.cz/rpd/2001490130/",

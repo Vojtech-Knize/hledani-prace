@@ -2,6 +2,1301 @@
  "note": "Inzeráty se shodou C: neukládají se do jobs.json a znovu se nepřidávají.",
  "skipped": [
   {
+   "id": "https://www.linkedin.com/jobs/view/4505677167/",
+   "company": "",
+   "title": "(LinkedIn nabídka)",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://www.linkedin.com/jobs/view/4504680747/",
+   "company": "Digital Waffle",
+   "title": "Sales Account Manager",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://www.linkedin.com/jobs/view/4505104660/",
+   "company": "TTN Talent",
+   "title": "BPO Sales Director",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://www.linkedin.com/jobs/view/4505412625/",
+   "company": "SmartLunch",
+   "title": "Key Account Manager",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://www.linkedin.com/jobs/view/4504689698/",
+   "company": "Farmak International",
+   "title": "Manager",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://www.linkedin.com/jobs/view/4505959160/",
+   "company": "Spraga Kombucha",
+   "title": "Senior Key Account Manager",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://www.linkedin.com/jobs/view/4504693885/",
+   "company": "Mercuri Urval",
+   "title": "Sales Manager (FMCG)",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://www.linkedin.com/jobs/view/4503527086/",
+   "company": "Silverline Real Estate",
+   "title": "Manažer prodeje",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://www.linkedin.com/jobs/view/4423393929/",
+   "company": "Hager CZ & SK",
+   "title": "Regionální obchodní manažer pro Prahu",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://www.startupjobs.cz/nabidka/109739/business-development-representative-bdr",
+   "company": "",
+   "title": "Business Development Representative (BDR)",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://www.startupjobs.cz/nabidka/109925/stan-se-specialistou-prodeje-a-zakaznicke-pece-v-t-mobile-jihlava-z-m",
+   "company": "",
+   "title": "Specialista prodeje T-Mobile Jihlava",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://www.startupjobs.cz/nabidka/109973/specialista-specialistka-prodeje-a-zakaznicke-pece-t-mobile-hradec-kralove",
+   "company": "",
+   "title": "Specialista prodeje T-Mobile Hradec Králové",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://www.startupjobs.cz/nabidka/109951/akvizicni-obchodnik-pro-b2b-internet-a-telekomunikacni-sluzby",
+   "company": "",
+   "title": "Akviziční obchodník pro B2B internet",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://www.startupjobs.cz/nabidka/109817/specialista-ka-technicke-zakaznicke-podpory",
+   "company": "",
+   "title": "Specialista/ka technické zákaznické podpory",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://www.startupjobs.cz/nabidka/110283/obchodne-technicky-zastupce-zastupkyne-pro-moravu",
+   "company": "",
+   "title": "Obchodně-technický zástupce pro Moravu",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://www.startupjobs.cz/nabidka/110009/obchodnik-ce",
+   "company": "",
+   "title": "Obchodník/ce",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://www.startupjobs.cz/nabidka/110097/sap-hcm-konzultant-konzultantka",
+   "company": "",
+   "title": "SAP HCM Konzultant",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://beta.jobs.cz/nabidka/2cab8264-7086-401e-a5a8-cda8f2c3a7cb/",
+   "company": "OPENN",
+   "title": "Account Manager / KAM potravinářství",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://tvojebudoucnost.jobs.cz/pd/b35950dc-b849-4ef6-a78c-a1f664f16aca",
+   "company": "Česká pošta",
+   "title": "Key Account Executive známková tvorba",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://profeskontakt.jobs.cz/pd/e263cb36-016f-4cfe-935d-92cd44e3ac75",
+   "company": "ProfesKontakt",
+   "title": "Vedoucí půjčovny stavební technika",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://profeskontakt.jobs.cz/pd/53811015-0fcf-468e-87ca-a5ff4150436b",
+   "company": "ProfesKontakt",
+   "title": "Obchodní zástupci stavební technika",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://profeskontakt.jobs.cz/pd/c663c5e2-e553-4546-9d1c-b8e23b212df1",
+   "company": "ProfesKontakt",
+   "title": "ROAD FREIGHT MANAGER",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://profeskontakt.jobs.cz/pd/5fe86bd6-039f-4bc8-a9c3-e5f0a5d31079",
+   "company": "ProfesKontakt",
+   "title": "Produktový specialista vakuové technologie",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://oniverse.jobs.cz/pd/b5bf0506-7b27-4319-8168-d55d03f9002f",
+   "company": "Oniverse",
+   "title": "District Manager Calzedonia",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://dhl.jobs.cz/pd/9cb4048f-ab6a-42fc-9119-4d8a76793f27",
+   "company": "DHL Supply Chain",
+   "title": "HR Project Delivery Manager CEE",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://profeskontakt.jobs.cz/pd/94e8403f-07dc-495c-9a96-ddf60464c528",
+   "company": "ProfesKontakt",
+   "title": "Business Development Manager zdravotnictví",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://csob.jobs.cz/pd/ad037a29-64e3-41cc-ae4d-10d6c8b6c2a5",
+   "company": "ČSOB",
+   "title": "Specialista pro obchody s Českou poštou",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://jpf.jobs.cz/pd/cbace030-f5f6-4b81-b3d4-9c64c8c29968",
+   "company": "JPF Czech",
+   "title": "Výkonný ředitel/ka",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://beta.jobs.cz/nabidka/7d569d32-1e1a-4f74-b986-c4e0782c1c4e/",
+   "company": "AHK Services",
+   "title": "Technický redaktor",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://beta.jobs.cz/nabidka/5f0f3807-a3dd-4600-976a-cc1fa09b53fd/",
+   "company": "People for You Company",
+   "title": "BUSINESS DEVELOPMENT MANAGER",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://synergie.jobs.cz/pd/b10ed6e4-fc04-41d2-b4a4-79a47004c320",
+   "company": "SYNERGIE",
+   "title": "Head Revenue Management Retail/FMCG",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://beta.jobs.cz/nabidka/7c23d62e-7cdc-424e-91f3-f7065cc28ca6/",
+   "company": "Almanac X Alcron",
+   "title": "International Sales Manager",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://o2.jobs.cz/pd/f518f5ca-0057-4c84-999a-08463aa4a6a8",
+   "company": "O2 Czech Republic",
+   "title": "Software Engineer Dataclair AI",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://synergie.jobs.cz/pd/bacd2629-f088-4570-8767-03c980bb3cc1",
+   "company": "SYNERGIE",
+   "title": "Business Development Manager HR služby",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://solarturbines.jobs.cz/pd/a041d805-b804-4d90-a15a-9bebdb335fcc",
+   "company": "Solar Turbines",
+   "title": "Senior Applications Engineer",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://kdejinde.jobs.cz/pd/eaa217c6-9a1d-4b1a-9122-3fa0c4b6a012",
+   "company": "ČEZ",
+   "title": "Portfolio manažer IT projektů",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://beta.jobs.cz/firma/gx7hhq-trenkwalder-a-s/nabidka/f72b9781-ca93-4ea7-aafd-444fbe2a6844/",
+   "company": "Trenkwalder",
+   "title": "Obchodní podpora s aktivní AJ",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://beta.jobs.cz/nabidka/679be45f-d4be-420f-bd5d-384df0c6e8b9/",
+   "company": "Prime Ventures",
+   "title": "Administrativa a zákaznická komunikace",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://mmreality.jobs.cz/pd/f151ef3f-c0b5-4274-b7d6-5a58c3d83603",
+   "company": "M&M reality",
+   "title": "Realitní makléř/ka",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://comap-control.jobs.cz/pd/5218ff8d-9828-4dba-91be-11d6940e2fbb",
+   "company": "ComAp",
+   "title": "Product Owner HMG Segment",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://tsr.jobs.cz/pd/a69092ce-c269-45d7-8432-90f5b5eeaf30",
+   "company": "TSR Czech",
+   "title": "Junior Commodity Manager Fe",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://dhl.jobs.cz/pd/b1e9af55-16dc-454f-b41a-41d43bef714e",
+   "company": "DHL Supply Chain",
+   "title": "Head of Transport Europe & EMEA BD",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://dhl.jobs.cz/pd/6f2585fa-3ba9-41e7-9142-2365a8cc82d6",
+   "company": "DHL IS",
+   "title": "DevOps Technical Lead",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://albert.jobs.cz/pd/c8eec154-0422-4dbf-8072-0a0c625daf05",
+   "company": "Albert",
+   "title": "IT Risk & Control Specialist",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://innomotics.jobs.cz/pd/896add57-3604-4cfa-a513-797375106b02",
+   "company": "Innomotics",
+   "title": "Product Manager",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://kooperativa.jobs.cz/pd/39a9d7c6-a903-4449-bf14-63460795efd3",
+   "company": "Kooperativa",
+   "title": "Trenér obchodních dovedností",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://coca-cola.jobs.cz/pd/5553f906-3651-4a91-8a6c-720ad163cca6",
+   "company": "Coca-Cola",
+   "title": "Sales Capability Lead HoReCa",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://cpihotels.jobs.cz/pd/46dd6071-d26f-4140-8c82-640a471854b8",
+   "company": "CPI Hotels",
+   "title": "Cluster Revenue Executive",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://grafton.jobs.cz/pd/cbeef80b-97a9-4f23-914b-c76e0cb25355",
+   "company": "Grafton Recruitment",
+   "title": "OBCHODNÍ MANAŽER námořní spedice",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://t-mobile.jobs.cz/pd/c4a4e6c9-abba-4a0b-a401-01f96d56d928",
+   "company": "T-Mobile",
+   "title": "IT systems Security Governance Specialist",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://t-mobile.jobs.cz/pd/64ce6dd9-fa6f-48cf-8c12-b984478c3345",
+   "company": "T-Mobile",
+   "title": "Kubernetes Security Governance Specialist",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://t-mobile.jobs.cz/pd/5d4beba3-eb5e-4c21-8ee6-0715c436972b",
+   "company": "T-Mobile",
+   "title": "Microsoft Azure Security Governance Specialist",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://beta.jobs.cz/nabidka/1b310d37-3484-4397-beb4-cd8495c4654c/",
+   "company": "myHeRoes",
+   "title": "Obchodník pro firemní klienty B2B IT & telco",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://t-mobile.jobs.cz/pd/5a760b4e-5ff0-42ce-9932-4b0a074bf482",
+   "company": "T-Mobile",
+   "title": "Segment Manager Mobile Base",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://preciosa.jobs.cz/pd/ef9bf680-d850-465f-8a7c-727a6d9f12c2",
+   "company": "PRECIOSA",
+   "title": "SALES COORDINATOR",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://beta.jobs.cz/nabidka/38517999-d992-45f3-a2b9-46364ef73440/",
+   "company": "SPGroup",
+   "title": "Ředitel/ka byznys klubu",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://asahi.jobs.cz/pd/8b7983ee-842d-424e-aa8c-eed15cc53543",
+   "company": "Asahi",
+   "title": "Regional CRM Salesforce Solution Architect",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://secheron.jobs.cz/pd/e4621677-09d1-41d3-827f-ea34d1c2269a",
+   "company": "Sécheron Hasler CZ",
+   "title": "Service Sales Manager trakční napájení",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://asahi.jobs.cz/pd/469e410c-975f-4ac9-abbb-b4d5d49e10a6",
+   "company": "Asahi",
+   "title": "Regional CRM Release Owner",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://beta.jobs.cz/nabidka/7062c8c5-b1a1-4e9e-b56c-10bf3044311e/",
+   "company": "PŘEDVÝBĚR.CZ",
+   "title": "Technický manažer energetika",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://hilti.jobs.cz/pd/b3711766-1f63-4a4f-9804-e58cf6ad8b8a",
+   "company": "Hilti ČR",
+   "title": "Obchodně technický zástupce",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://metrogroup.jobs.cz/pd/89e24427-c6a1-4d65-8afd-0a89817a6831",
+   "company": "MAKRO",
+   "title": "Digital Solution Representative",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://ptacek.jobs.cz/pd/ae3c0c55-1508-4cf7-829e-218173b3c56f",
+   "company": "Ptáček",
+   "title": "Obchodník pro instalatérský sortiment",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://nestle.jobs.cz/pd/bb9907e9-1320-4ffb-87bb-821fd4e6c57d",
+   "company": "Nestlé",
+   "title": "Key Account Manager - Food",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://t-mobile.jobs.cz/pd/fecd69b6-5bd9-407b-8f07-7a255ecea317",
+   "company": "T-Mobile",
+   "title": "Senior Software Engineer",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://kb.jobs.cz/pd/bce88217-d8e0-4a17-861b-80f199c2936b",
+   "company": "Komerční banka",
+   "title": "Bankéř/ka pro movitou klientelu Smíchov",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://stock.jobs.cz/pd/7b3ae209-c965-4425-9382-50dfc5cac66a",
+   "company": "STOCK Plzeň-Božkov",
+   "title": "RGM Business Partner",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://wpp.jobs.cz/pd/6a1c2969-dff4-4775-89bf-06da52eaeb2d",
+   "company": "VML Czechia",
+   "title": "Senior Account Manager",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://innogy.jobs.cz/pd/d11e4ca7-4da3-47ab-8540-edb14a66d2f8",
+   "company": "MVM ONEnergy",
+   "title": "Portfolio Manager Power",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://t-mobile.jobs.cz/pd/3e9f621c-d0c6-4690-ba06-640cbcbf7f7f",
+   "company": "T-Mobile",
+   "title": "Business Consultant",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://wpp.jobs.cz/pd/aa3d1ad1-577e-4c0f-896e-fbcbe340fce7",
+   "company": "VML Czechia",
+   "title": "Junior Account Manager",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://adecco.jobs.cz/pd/f218344a-8bea-4c4f-947f-52a0604ef978",
+   "company": "ADECCO",
+   "title": "Service Manager CZ & SK",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://orlenunipetrol.jobs.cz/pd/c32233fe-cde3-45d1-ad0e-bea8a394bc6a",
+   "company": "ORLEN Unipetrol",
+   "title": "Vedoucí odboru Shop",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://innomotics.jobs.cz/pd/e63ab51a-481a-4168-a8d1-f30b10b77005",
+   "company": "Innomotics",
+   "title": "Cash Manager Backoffice",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://manpower.jobs.cz/pd/d3d0877f-2690-420f-b6fb-9dd9cf08c08c",
+   "company": "ManpowerGroup",
+   "title": "Obchodní zástupce stavební technika",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://mmczech.jobs.cz/pd/78d8464e-dc88-46eb-b662-6d3719e62cc1",
+   "company": "Media Market Consulting",
+   "title": "Obchodník pro prodej na lince (Vodafone)",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://billa.jobs.cz/pd/d42e1e10-a761-4316-9bbd-aa05ba337061",
+   "company": "BILLA",
+   "title": "HEAD OF REAL ESTATE",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://saint-gobain.jobs.cz/pd/723ea49b-9c99-49e6-8277-97e19dbe1fe7",
+   "company": "SAINT-GOBAIN",
+   "title": "Obchodně technický zástupce Rigips",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://generaliceska.jobs.cz/pd/a178b98d-67fe-42e1-b4bf-73836e16d442",
+   "company": "Generali Česká Distribuce",
+   "title": "MANAŽER/KA OBCHODNÍ SKUPINY",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://beta.jobs.cz/nabidka/83010ed1-f06f-4029-a546-e8c4c19de809/",
+   "company": "Czech Invest Solutions",
+   "title": "Hledáš práci se stabilním příjmem",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://mattoni1873.jobs.cz/pd/cc152710-de87-477b-adb4-fc8868310b67",
+   "company": "Mattoni 1873",
+   "title": "Obchodní zástupce HORECA",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://heineken.jobs.cz/pd/e92566a3-4805-4e21-8d4c-b352dfcff695",
+   "company": "Heineken",
+   "title": "Junior Event Manager",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://beta.jobs.cz/nabidka/283e4ebf-296e-450d-91fb-b4b31925bc20/",
+   "company": "PŘEDVÝBĚR.CZ",
+   "title": "Area Sales Mngr. HORECA",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://heineken.jobs.cz/pd/f5089b5f-4ca9-4a17-83b0-3ea36efc1825",
+   "company": "Heineken",
+   "title": "BUSINESS DEVELOPER obchodní zástupce",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://moneta.jobs.cz/pd/424b9aa0-d3a1-4543-b47d-bb2a9a034e1a",
+   "company": "MONETA",
+   "title": "Senior Analytik/čka Cyber Security",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://moneta.jobs.cz/pd/8fa0aff5-934c-4953-9452-a51ec940bfb9",
+   "company": "MONETA",
+   "title": "Cyber Security Architekt/ka",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://csob.jobs.cz/pd/56d4eba4-94d4-4945-8a15-52880e31cac8",
+   "company": "ČSOB",
+   "title": "Pojišťovací specialista/ka",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://beta.jobs.cz/nabidka/a29fe2d1-5715-493c-aaf8-9b28b4a2d2f8/",
+   "company": "PRODOMIA",
+   "title": "B2B obchodník/ce pro SVJ",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://beta.jobs.cz/nabidka/d7f1ae67-2c7a-4bb2-ab41-75ecc486c371/",
+   "company": "REFLECTA Development",
+   "title": "Junior Leasing Agent",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://manpower.jobs.cz/pd/34abbc42-ff96-47fa-9f98-3af5c5ffbc67",
+   "company": "ManpowerGroup",
+   "title": "Prodejce stavební techniky",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://beta.jobs.cz/nabidka/8a9c594b-769a-4771-8dca-f9aa5b8bca11/",
+   "company": "StringData",
+   "title": "Business Development Representative Junior IT",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://beta.jobs.cz/nabidka/ab5a8aab-2551-4f36-9880-c05be0c1b2b8/",
+   "company": "VEBLO",
+   "title": "Asistent/ka obchodního oddělení",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://kb.jobs.cz/pd/8fc5f6cc-a9c9-4dba-ad23-6ee34030dcc4",
+   "company": "Komerční banka",
+   "title": "Bankéř/ka pro movitou klientelu Dejvice",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://kb.jobs.cz/pd/a7a124c9-71b3-4b65-8328-a9a668370cd8",
+   "company": "Komerční banka",
+   "title": "Bankéř/ka pro movitou klientelu Horní Počernice",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://csas.jobs.cz/pd/df8ac860-bb46-4f37-b0be-09eae962f691",
+   "company": "Česká spořitelna",
+   "title": "Retail Team Lead Praha Východ",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://beta.jobs.cz/nabidka/a3097113-2e40-49a5-94be-3eed8c3a4386/",
+   "company": "VTS Czech Republic",
+   "title": "Obchodně-technický zástupce vzduchotechnika",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://ey.jobs.cz/pd/721ca7fa-67ff-444d-a560-f1e127177af2",
+   "company": "EY",
+   "title": "Senior Consultant - Strategy & Execution",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://ey.jobs.cz/pd/648f2ba0-7571-4987-a0bc-b3fe010a302a",
+   "company": "EY",
+   "title": "Manager - Strategy & Execution",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://commerzbank.jobs.cz/pd/564e9682-1779-4183-ae51-c19f428326fd",
+   "company": "COMMERZBANK",
+   "title": "Quantum Computing & PQC Specialist",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://beta.jobs.cz/nabidka/0f7a4fc2-3d40-4b6f-9771-6596b0b694af/",
+   "company": "AGROTEC",
+   "title": "Obchodní zástupce - prodej nových strojů",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://uniqa.jobs.cz/pd/a570f980-459b-42b8-9be5-c35b0e54bc40",
+   "company": "UNIQA",
+   "title": "Telesales tým",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://generaliceeholding.jobs.cz/pd/59d97116-52f5-44f2-8ea7-41b0f68e8301",
+   "company": "Generali CEE",
+   "title": "CEE Regional Project Manager",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://unilabs.jobs.cz/pd/759104be-bfd6-45b8-bb1d-1f265f1cdf3f",
+   "company": "Unilabs",
+   "title": "Account Manager/Medicínský reprezentant",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://trinitybank.jobs.cz/pd/e217a286-c665-4084-8dd9-0526dd0c7335",
+   "company": "TRINITY BANK",
+   "title": "PRIVÁTNÍ BANKÉŘ/KA",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://porsche.jobs.cz/pd/c82a72fe-ad14-489c-8f46-032c1fe0610a",
+   "company": "Porsche ČR",
+   "title": "After Sales Area Manager",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://kb.jobs.cz/pd/fe4ddae2-e76f-4bab-b628-9a715196ac2a",
+   "company": "Komerční banka",
+   "title": "Bankéř/ka pro movitou klientelu Praha 1",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://t-mobile.jobs.cz/pd/a4c56283-4ddb-4ea9-ae27-8bb6aeb37db5",
+   "company": "T-Mobile",
+   "title": "Senior Business Consultant CLM",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://beta.jobs.cz/nabidka/9b83251d-c803-4ced-bfc5-4745671ebfa4/",
+   "company": "Czech Invest Solutions",
+   "title": "Pojď si vydělat na cestování",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://comap-control.jobs.cz/pd/eca17dd5-4688-4fd2-a60b-097415bb18cb",
+   "company": "ComAp",
+   "title": "Junior Product Owner HMG",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://eon.jobs.cz/pd/c9ac8fac-a644-4cfc-a429-4483acc946cc",
+   "company": "E.ON",
+   "title": "IT Area Leader Customer Care",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://eon.jobs.cz/pd/a14b03af-2ffe-4d18-8d09-42bb43914dd4",
+   "company": "E.ON",
+   "title": "IT Area Leader Customer Engagement",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://commerzbank.jobs.cz/pd/d8a3ecb7-fa80-414c-87c3-0ac058d50681",
+   "company": "COMMERZBANK",
+   "title": "AI ICT Risk Specialist",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://beta.jobs.cz/nabidka/16de409d-39c8-40a3-bdb1-514a285b8c7c/",
+   "company": "BlueTouch",
+   "title": "Obchodní zástupce B2B světelná terapie",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://beta.jobs.cz/nabidka/486accf4-5388-4719-a174-cb09e8f4fee1/",
+   "company": "Terpees",
+   "title": "Sales Manager / KAM FMCG",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://beta.jobs.cz/nabidka/e4f39238-4731-45e1-989d-f48077559466/",
+   "company": "Prime Ventures",
+   "title": "Bez praxe, fix 36 000 Kč",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://beta.jobs.cz/firma/m65d20-wienerberger-s-r-o/nabidka/7ec22f15-4625-4749-9596-c21f9812f851/",
+   "company": "Wienerberger",
+   "title": "Oblastní manažer Tondach Plzeňsko",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://skupinappf.jobs.cz/pd/b3430ca7-6f45-4035-bfa2-c3aef32db935",
+   "company": "TV Nova",
+   "title": "Key Account Manager (mediální plánování)",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://helios.jobs.cz/pd/605b9a26-0cc2-43bb-85de-eb3c6e273a23",
+   "company": "Asseco Solutions",
+   "title": "Vedoucí realizace",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://beta.jobs.cz/nabidka/6bb113f2-401f-4631-afb1-52b418a7effe/",
+   "company": "SOLID TDB",
+   "title": "Obchodní a projektový manažer úklid",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://comap-control.jobs.cz/pd/4a7d4f12-2894-431d-92cd-cf55b7a781cb",
+   "company": "ComAp",
+   "title": "Product Owner Industrial Communications",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://kaufland.jobs.cz/pd/599cd6f2-c692-4689-bb5a-88d8a1eeeb96",
+   "company": "Kaufland",
+   "title": "Manažer prodejny",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://beta.jobs.cz/nabidka/7dfcc4a2-9605-495a-ba2f-7bf9e1d0040d/",
+   "company": "Prime Ventures",
+   "title": "Klasická kancelář? Právě že vůbec",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://podnikejkb.jobs.cz/pd/978576ce-7b39-4705-9626-83a983a74d15",
+   "company": "KB Poradenství",
+   "title": "Poradce/poradkyně pro KB poradenské místo",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://beta.jobs.cz/firma/xmqqgt-concentrix/nabidka/1d381aa4-5f8a-4b39-9a95-66a03c55f75d/",
+   "company": "Concentrix",
+   "title": "Inside Sales Representative Slovenian",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://lppczech.jobs.cz/pd/53bf9846-9f08-4f5a-896a-b5c2737f019e",
+   "company": "LPP Czech Republic",
+   "title": "Regional Sales Manager MOHITO",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://acjobs.jobs.cz/pd/40866b61-467a-4cda-aadb-6c83a5de5c6f",
+   "company": "Advantage Consulting",
+   "title": "VEDOUCÍ ZDRAVOTNICKÉ DIVIZE",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://beta.jobs.cz/nabidka/5e792146-e53e-4747-9bf9-ae8e3d6705d3/",
+   "company": "MANAGEMENT TC",
+   "title": "Obchodní manažer studia MBA",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://beta.jobs.cz/nabidka/d7a05da8-6114-4a2c-97e8-37922695be44/",
+   "company": "Rentokil Initial",
+   "title": "Obchodní poradce",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://beta.jobs.cz/nabidka/44bbd845-7863-4373-a139-f547652efa00/",
+   "company": "Rytmus",
+   "title": "Fundraiser*ka",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://beta.jobs.cz/nabidka/40bd0f90-7805-4364-8210-21b2cd089ae9/",
+   "company": "Projects 4GASTRONOMY",
+   "title": "SALES MANAGER",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://beta.jobs.cz/nabidka/4b411a03-076f-46cc-a728-f068a186dd1f/",
+   "company": "SOLID SECURITY",
+   "title": "Obchodník s jistým platem a provizemi",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://beta.jobs.cz/nabidka/ffdb8b49-a3f0-43f4-b3b8-89adf12c0059/",
+   "company": "DOK.Incubator",
+   "title": "vedoucí mezinárodních workshopů",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://beta.jobs.cz/nabidka/206b8044-1954-4215-89b4-dcd824c014ae/",
+   "company": "Smartizen",
+   "title": "Obchodně-technický zástupce",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://arion.jobs.cz/pd/4ececcf5-023a-465d-8bd0-69df18408bf5",
+   "company": "ARION",
+   "title": "Asistent obchodního oddělení",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://beta.jobs.cz/nabidka/94664414-98eb-465d-ae99-ff2cd5b49bc6/",
+   "company": "MEMOS Software",
+   "title": "Obchodník pro vývoj softwaru na míru",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://beta.jobs.cz/firma/580gbp-prospanek-se/nabidka/8ef0f576-56a2-4957-86e0-62f4d00cd61e/",
+   "company": "ProSpánek",
+   "title": "Obchodník a poradce prodejny",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://officeo.jobs.cz/pd/4507f3c4-b87e-409d-a1e2-f42d6f0ec18f",
+   "company": "OFFICEO",
+   "title": "OBCHODNÍK PO TELEFONU",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://partnersholdco.jobs.cz/pd/2bb52182-fe54-4627-8ba9-634b337af4c2",
+   "company": "Partners Financial Services",
+   "title": "Junior obchodník / manažer",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://partnersholdco.jobs.cz/pd/9e73fa98-ca9d-4c85-b713-1f4ca9c094e0",
+   "company": "Partners Banka",
+   "title": "JUNIOR obchodník/manažer Smíchov",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://beta.jobs.cz/nabidka/83bfc3b5-98b6-4525-89c8-791649999b34/",
+   "company": "KODANO.CZ",
+   "title": "Vedoucí prodejny optiky",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://beta.jobs.cz/nabidka/502f9de9-03c9-41d1-8f2a-a82c7c8ee320/",
+   "company": "momenti design",
+   "title": "Konzultant/ka prodeje showroom Kave Home",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://beta.jobs.cz/nabidka/8d5119a1-1485-4a76-b2e2-0db4a9d97115/",
+   "company": "SmartResearch",
+   "title": "Customer Support Specialist",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://beta.jobs.cz/nabidka/9fc1d398-b425-43db-b693-2f412b059ff8/",
+   "company": "CAG",
+   "title": "Obchodník a poradce vzorkové prodejny",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://beta.jobs.cz/nabidka/b9425b48-b8f9-4fc2-8c21-eb70320202c5/",
+   "company": "KPCS CZ",
+   "title": "Manažer/ka konzultačního týmu",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://beta.jobs.cz/nabidka/a95d305f-4a47-477e-a264-2fae4d471363/",
+   "company": "Sdružení plzeňských obkladačů",
+   "title": "Showroom and sales manager",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://beta.jobs.cz/firma/n1pww3-stredisko-spolecnych-cinnosti-av-cr-v-v-i/nabidka/a3f396bf-c007-4ef1-91d1-0697a05cbc77/",
+   "company": "SSČ AV ČR",
+   "title": "Cluster Sales Manager",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://skoda-x.jobs.cz/pd/d703022c-fb14-49b0-83bb-44ff8a321295",
+   "company": "Škoda X",
+   "title": "Project Manager - Business Consulting in automotive",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://skoda-x.jobs.cz/pd/5b224977-43c0-4a82-bf88-8ebf979a1cf8",
+   "company": "Škoda X",
+   "title": "Junior / Senior Consultant in automotive",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://hilti.jobs.cz/pd/57e39265-af2b-4b97-9c5e-ba1dc29aad40",
+   "company": "Hilti ČR",
+   "title": "Obchodní specialista na prodejně Hilti Praha",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://beta.jobs.cz/nabidka/9c60f8e3-768c-429f-8e82-0f0d44172377/",
+   "company": "TU Prague City",
+   "title": "Admissions and Recruitment Administrator",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://kb.jobs.cz/pd/6732754a-7119-4532-893e-7d3d586df361",
+   "company": "Komerční banka",
+   "title": "Bankéř/ka pro movitou klientelu Kladno",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://beta.jobs.cz/nabidka/db5f222e-b826-4fa6-a996-4ba6d50aa169/",
+   "company": "ARH+",
+   "title": "General Manager",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://kb.jobs.cz/pd/da4fef3e-ee37-42b1-a9c3-9176f616d7be",
+   "company": "Komerční banka",
+   "title": "Bankéř/ka pro movitou klientelu Neratovice",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://kb.jobs.cz/pd/f3e2f0ea-e8eb-4e3f-8367-2c048a2a3f75",
+   "company": "Komerční banka",
+   "title": "Bankéř/ka pro movitou klientelu Praha 5 Butovice",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://kb.jobs.cz/pd/f2ee3809-21df-4192-812b-042d4e9b361d",
+   "company": "Komerční banka",
+   "title": "Bankéř/ka pro movitou klientelu Praha 7",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://kb.jobs.cz/pd/ccfdbb3c-8b25-493f-92a3-5568ef786ea3",
+   "company": "Komerční banka",
+   "title": "Bankéř/ka pro movitou klientelu Praha 9",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://beta.jobs.cz/nabidka/6d43d1dc-ab89-40a5-aa96-58829960a64a/",
+   "company": "SmartLunch",
+   "title": "Key Account Manager",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://beta.jobs.cz/nabidka/201d5260-91ad-45a1-8ae3-a75e88606949/",
+   "company": "People for You Company",
+   "title": "Vedoucí finančního oddělení",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://beta.jobs.cz/nabidka/6971b803-b2f6-4255-8e3d-88e6a472255c/",
+   "company": "Středočeské inovační centrum",
+   "title": "Startup konzultant/ka",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://beta.jobs.cz/nabidka/64510a04-bbdb-4e06-be7a-bb5c650bf212/",
+   "company": "Barceló Hotel Group CZ",
+   "title": "Sales & Marketing Assistant",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://beta.jobs.cz/nabidka/3e2b2dd6-a04a-4f5f-88c3-835a2a9360c7/",
+   "company": "XTB",
+   "title": "MARKETING MANAGER CZ/SK",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://beta.jobs.cz/nabidka/4ed5f626-ac8c-46c8-ba09-f39063b33c79/",
+   "company": "Česká filharmonie",
+   "title": "Manažer/ka strategických partnerství",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://beta.jobs.cz/nabidka/12040949-4838-4b1a-8b49-01013ba5275c/",
+   "company": "PHOENIX",
+   "title": "AREA PHARMACY MANAGER",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://beta.jobs.cz/nabidka/6b3ed494-4988-4a3b-8172-76a30c342461/",
+   "company": "ZNZ ELECTRONICS",
+   "title": "Brand Account Manager Fragrance & Beauty",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://beta.jobs.cz/nabidka/49f57481-d38d-4cd2-bcf5-a5a5f8bd41b5/",
+   "company": "AGROMEX",
+   "title": "OBCHODNÍK zemědělská technika",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://bidfood.jobs.cz/pd/9cdf3451-f480-49e6-a611-e3121d7a8881",
+   "company": "Bidfood",
+   "title": "Nákupčí sortiment masa",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://buhler.jobs.cz/pd/4573bb71-ebe6-43d3-962a-71d87a8198f8",
+   "company": "Bühler Praha",
+   "title": "Field Service Technician",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://rmgastro.jobs.cz/pd/a9551459-1874-4109-a5b0-564fe2d0eeaa",
+   "company": "RM GASTRO",
+   "title": "OBCHODNÍ KONZULTANT",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://beta.jobs.cz/nabidka/2a967da2-d8aa-4ec6-9e22-6980306e0902/",
+   "company": "Martin Peroutka",
+   "title": "Obchodní zástupce/zástupkyně",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://beta.jobs.cz/nabidka/fb2956ee-20d3-4e7d-a33b-795ec6a03d97/",
+   "company": "KODANO.CZ",
+   "title": "Obchodní zástupce - brýlové obruby",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://beta.jobs.cz/nabidka/d03ec3f3-0165-4811-b355-af77d533abc4/",
+   "company": "Panorama by Verdi Hotels",
+   "title": "Sales Operations Executive (MICE)",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://beta.jobs.cz/nabidka/f9cef48e-02e7-4e53-9df7-531b57ee6a58/",
+   "company": "Český fond půdy",
+   "title": "Obchodní zástupce - střední a východní Čechy",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://beta.jobs.cz/nabidka/43bf7272-c876-4a05-8e9f-57edb9d4e7de/",
+   "company": "PAYMONT",
+   "title": "AML Specialist",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://buhler.jobs.cz/pd/735abc7a-12ac-4b75-a113-7033a8be6e86",
+   "company": "Bühler Praha",
+   "title": "Quotation Specialist for Automation",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://beta.jobs.cz/nabidka/281bd62a-1d9a-47e7-a8dc-dd8665e25480/",
+   "company": "Puratos CZ",
+   "title": "Obchodní zástupce/Account Manager v potravinářství",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://beta.jobs.cz/nabidka/ebc51641-66ef-42c4-9bd2-dde6be8347d5/",
+   "company": "BTL partner & media",
+   "title": "project/event manager",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://msd.jobs.cz/pd/997f9211-0d78-45ee-abe7-47f773363406",
+   "company": "MSD IT",
+   "title": "Standards & Guardrails Product Manager",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://beta.jobs.cz/nabidka/18212094-50f4-4a13-8a8d-57d1e41c248b/",
+   "company": "Amnesty International ČR",
+   "title": "Vedoucí kampaní a advocacy",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://mcdonalds.jobs.cz/pd/92e8d277-9c58-4fef-9cc2-a004e9ce4488",
+   "company": "McDonald's",
+   "title": "Accounting Operations Specialist",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://mcdonalds.jobs.cz/pd/b3b6ca0b-4565-4a60-bdb6-116d2fe9281d",
+   "company": "McDonald's",
+   "title": "Tax Operations Supervisor",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://beta.jobs.cz/nabidka/7fbb4cd5-b212-41b5-ac51-573b06dfcd64/",
+   "company": "PURE MODEL",
+   "title": "Influencer Account Manager",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://mol.jobs.cz/pd/9a9f2b8c-c0be-47b5-b582-19170428bc44",
+   "company": "MOL",
+   "title": "Manažer/ka stavebních projektů",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://msd.jobs.cz/pd/f3b89f6a-6a7f-402e-8302-55ee9c6f989b",
+   "company": "MSD IT",
+   "title": "StS Settlements Support Specialist",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://beta.jobs.cz/nabidka/7b310e42-6684-4030-a420-9556207e77c0/",
+   "company": "TITBIT",
+   "title": "Key Account Manager/ka pro obchodní řetězce",
+   "loc": "",
+   "also": []
+  },
+  {
+   "id": "https://beta.jobs.cz/nabidka/d7b09708-c420-4732-81f2-f5d0d315d10b/",
+   "company": "ZEN DIAMOND",
+   "title": "Store Manager",
+   "loc": "",
+   "also": []
+  },
+  {
    "id": "https://siko.jobs.cz/pd/2b31e7cc-2ac8-4ab4-970d-88943f4954e0",
    "company": "SIKO KOUPELNY a.s.",
    "title": "Part-time pozice pro studenty VŠ",
