@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-28",
  "jobs": [
+  {
+   "id": "https://monetplus.jobs.cz/pd/a9d47b74-cb35-4fe5-bc6c-0e78897b8a14",
+   "src": "jobs",
+   "title": "SALES MANAGER",
+   "company": "MONET+, a.s.",
+   "loc": "Praha-Nové Město + Zlín, Brno",
+   "salary": "",
+   "mode": "hybrid",
+   "url": "https://monetplus.jobs.cz/pd/a9d47b74-cb35-4fe5-bc6c-0e78897b8a14",
+   "first": "2026-12-28",
+   "note": "",
+   "fit": "A",
+   "why": "Akvizice a rozvoj obchodu u softwarové firmy s digitální identitou a platbami pro banky a veřejný sektor – sedí na ESET, Simac i bankovní zkušenost.",
+   "type": "firma",
+   "contract": "hpp",
+   "brief": "Samostatné vyhledávání obchodních příležitostí v oblasti digitální bezpečnosti (platforma ProID, 170 000 identit), jednání se zákazníky z bank, veřejného sektoru a korporací, účast na veletrzích, příprava nabídek a smluv. Požadavky: obchodní zkušenost, proaktivita, čeština, angličtina výhodou. Nabízí 5 týdnů dovolené, flexibilní dobu, motivační bonusy, auto, notebook, mobil a stravenky; plat v inzerátu uveden není.",
+   "contactPerson": "Magdaléna Vančurová",
+   "applyVia": "tlačítko Odpovědět na monetplus.jobs.cz",
+   "research": "Co dělá: česká softwarová firma, digitální identita zaměstnanců (platforma ProID) a systémy pro elektronické platby, klienti banky, veřejný sektor, doprava\nSídlo: Zlín (Štípa)\nPočet zaměstnanců: nevím\nPobočka v Praze: ano, Praha-Nové Město (další Brno, Zlín)\nOdhadovaný roční obrat: nevím\nZajímavost: ProID podle firmy spravuje přes 170 000 identit napříč bankami, ministerstvy a nemocnicemi; firma slaví 30 let (2026)"
+  },
+  {
+   "id": "https://beta.jobs.cz/nabidka/6be2aaa5-23a9-461a-b38d-c5b41cae472c/",
+   "src": "jobs",
+   "title": "Obchodník / obchodnice pro průmyslovou AI",
+   "company": "Gotostock a.s.",
+   "loc": "Praha",
+   "salary": "3 000 – 3 500 €",
+   "mode": "remote",
+   "url": "https://beta.jobs.cz/nabidka/6be2aaa5-23a9-461a-b38d-c5b41cae472c/",
+   "first": "2026-12-28",
+   "note": "",
+   "fit": "B",
+   "why": "B2B prodej softwarové AI platformy s vedením obchodu od prvního kontaktu po smlouvu; chybí ale zkušenost z výroby, kterou inzerát preferuje.",
+   "type": "firma",
+   "contract": "both",
+   "brief": "Prodej AI platformy Machine ID výrobním firmám (strojírenství, potravinářství, farmacie): oslovování závodů, schůzky a ukázky u zákazníka, vedení obchodu od pilotu po podpis. Požadavky: několik let B2B prodeje, ideálně do výroby, plynulá čeština/slovenština, angličtina, práce v terénu. Základ 3 000–3 500 EUR hrubého měsíčně plus provize.",
+   "contactPerson": "Peter Kvasnica",
+   "applyVia": "tlačítko Odpovědět na jobs.cz (životopis a pár vět o obchodu)",
+   "research": "Co dělá: malá firma, AI platforma Machine ID pro průmysl (asistent Midas nad dokumentací a daty strojů), pilotní projekty s výrobci CNC strojů\nSídlo: Praha\nPočet zaměstnanců: nevím (malý tým se zakladateli)\nPobočka v Praze: sídlo v Praze\nOdhadovaný roční obrat: nevím\nZajímavost: produkt je ve fázi pilotů, web machine-id.com"
+  },
   {
    "id": "https://www.linkedin.com/jobs/view/4489943269/",
    "src": "linkedin",
@@ -259,7 +299,8 @@
    "brief": "Otevírání a rozvoj partnerství s nemocničními skupinami a farmaceutickými firmami v Evropě, od prvního kontaktu po běžící projekt. Požaduje 1 rok (Associate) nebo 3+ roky (Manager) v B2B obchodu či BD a profesionální angličtinu. IČO, notebook, 5 týdnů dovolené, plat neuveden.",
    "contactPerson": "Tereza Podhorská",
    "applyVia": "formulář na jobs.cz",
-   "research": "Co dělá: AI software pro radiology (vyhodnocování lékařských snímků), certifikace MDR\nSídlo: Praha (pracoviště Libušina, Vyšehrad)\nPočet zaměstnanců: nevím\nPobočka v Praze: ano\nOdhadovaný roční obrat: nevím\nZajímavost: podle inzerátu řešení používají nemocnice po celé Evropě"
+   "research": "Co dělá: AI software pro radiology (vyhodnocování lékařských snímků), certifikace MDR\nSídlo: Praha (pracoviště Libušina, Vyšehrad)\nPočet zaměstnanců: nevím\nPobočka v Praze: ano\nOdhadovaný roční obrat: nevím\nZajímavost: podle inzerátu řešení používají nemocnice po celé Evropě",
+   "checked": "2026-12-28"
   },
   {
    "id": "https://beta.jobs.cz/nabidka/f9dd5d37-65f2-4c4f-bfe6-cd4bc7da719c/",
@@ -279,7 +320,8 @@
    "brief": "Business Development Manager pro kyberbezpečnost, software na míru a digitalizaci/automatizaci s AI: pochopit byznys zákazníka, najít příležitost a s techniky navrhnout řešení. Požaduje VŠ, smlouva HPP, možnost občasné práce z domova.",
    "contactPerson": "",
    "applyVia": "formulář na jobs.cz",
-   "research": "Co dělá: kyberbezpečnost, vývoj software na míru, digitalizace a automatizace s AI\nSídlo: Praha-Chodov (Türkova)\nPočet zaměstnanců: nevím\nPobočka v Praze: ano\nOdhadovaný roční obrat: nevím\nZajímavost: podle inzerátu přes 25 let na trhu, klienti v ČR i Švýcarsku"
+   "research": "Co dělá: kyberbezpečnost, vývoj software na míru, digitalizace a automatizace s AI\nSídlo: Praha-Chodov (Türkova)\nPočet zaměstnanců: nevím\nPobočka v Praze: ano\nOdhadovaný roční obrat: nevím\nZajímavost: podle inzerátu přes 25 let na trhu, klienti v ČR i Švýcarsku",
+   "checked": "2026-12-28"
   },
   {
    "id": "https://beta.jobs.cz/firma/aqg1mf-softec/nabidka/a0992c12-3ee9-4bdc-9016-92a22793acf1/",
@@ -299,7 +341,8 @@
    "brief": "Péče o svěřené zákazníky od získání projektu po dodávku a hledání nových příležitostí u stávajících i nových klientů. Konzultační softwarová firma zaměřená na bankovnictví, pojišťovnictví a telco, práce s AI. HPP nebo IČO.",
    "contactPerson": "",
    "applyVia": "formulář na jobs.cz",
-   "research": "Co dělá: softwarové a konzultační služby pro banky, pojišťovny a telco\nSídlo: Praha (Na Strži)\nPočet zaměstnanců: nevím\nPobočka v Praze: ano\nOdhadovaný roční obrat: nevím\nZajímavost: podle inzerátu přes 35 let na trhu, působí ve střední a východní Evropě"
+   "research": "Co dělá: softwarové a konzultační služby pro banky, pojišťovny a telco\nSídlo: Praha (Na Strži)\nPočet zaměstnanců: nevím\nPobočka v Praze: ano\nOdhadovaný roční obrat: nevím\nZajímavost: podle inzerátu přes 35 let na trhu, působí ve střední a východní Evropě",
+   "checked": "2026-12-28"
   },
   {
    "id": "https://beta.jobs.cz/nabidka/562ee859-30b5-445e-89a4-5f51be00ef28/",
@@ -319,7 +362,9 @@
    "brief": "Strategický rozvoj obchodu napříč Microsoft produkty, digitalizací, kyberbezpečností, cloudem a AI: klíčoví zákazníci, akvizice, partnerství a vyjednávání smluv. Požaduje 5–7 let v IT obchodu nebo business developmentu a znalost Microsoft licencování.",
    "contactPerson": "",
    "applyVia": "formulář na jobs.cz",
-   "research": "Co dělá: IT integrátor a Microsoft Solution Partner (Modern Work, Security, Azure), infrastruktura, vývoj software\nSídlo: Praha-Nusle (odštěpný závod)\nPočet zaměstnanců: nevím\nPobočka v Praze: ano\nOdhadovaný roční obrat: nevím\nZajímavost: podle inzerátu více než 30 let tradice"
+   "research": "Co dělá: IT integrátor a Microsoft Solution Partner (Modern Work, Security, Azure), infrastruktura, vývoj software\nSídlo: Praha-Nusle (odštěpný závod)\nPočet zaměstnanců: nevím\nPobočka v Praze: ano\nOdhadovaný roční obrat: nevím\nZajímavost: podle inzerátu více než 30 let tradice",
+   "gone": "2026-12-28",
+   "checked": "2026-12-28"
   },
   {
    "id": "https://beta.jobs.cz/nabidka/38ae4e3e-fe6d-498d-805d-d36220a8f4f4/",
@@ -339,7 +384,8 @@
    "brief": "Převzetí rozjednaných obchodů v ČR a SR a oslovování nových klientů pro software na oceňování bytů. Fix plus provize 5–20 % bez stropu, práce v pražské kanceláři, HPP nebo IČO.",
    "contactPerson": "",
    "applyVia": "formulář na jobs.cz",
-   "research": "Co dělá: software s AI pro nastavování cen a nájemného bytů\nSídlo: Praha\nPočet zaměstnanců: nevím\nPobočka v Praze: ano\nOdhadovaný roční obrat: nevím\nZajímavost: podle inzerátu vznikli na Harvardu, působí v 9 zemích"
+   "research": "Co dělá: software s AI pro nastavování cen a nájemného bytů\nSídlo: Praha\nPočet zaměstnanců: nevím\nPobočka v Praze: ano\nOdhadovaný roční obrat: nevím\nZajímavost: podle inzerátu vznikli na Harvardu, působí v 9 zemích",
+   "checked": "2026-12-28"
   },
   {
    "id": "https://manpower.jobs.cz/pd/27927320-107e-4d2e-b194-94068c9b332e",
@@ -379,7 +425,8 @@
    "brief": "Komerční validace nových iniciativ v inkubačním týmu: jednání s dopravci, burzami, bankami a pojišťovnami, piloty a letters of intent. Požaduje 6+ let B2B BD v logistice, fintechu nebo marketplaces, plynulou angličtinu.",
    "contactPerson": "",
    "applyVia": "formulář na jobs.cz",
-   "research": "Co dělá: platební a mobilitní řešení pro komerční dopravu (Eurowag)\nSídlo: Praha\nPočet zaměstnanců: nevím (tisíce, odhad)\nPobočka v Praze: ano\nOdhadovaný roční obrat: nevím\nZajímavost: součástí skupiny jsou např. Sygic a WebEye"
+   "research": "Co dělá: platební a mobilitní řešení pro komerční dopravu (Eurowag)\nSídlo: Praha\nPočet zaměstnanců: nevím (tisíce, odhad)\nPobočka v Praze: ano\nOdhadovaný roční obrat: nevím\nZajímavost: součástí skupiny jsou např. Sygic a WebEye",
+   "checked": "2026-12-28"
   },
   {
    "id": "https://t-mobile.jobs.cz/pd/2001587570",
@@ -419,7 +466,8 @@
    "brief": "Akvizice a řešení zákaznických projektů v oblasti měřicích a servisních přístrojů pro IP, optické a mobilní sítě. Požaduje B2B obchodní zkušenost, technická angličtina výhodou.",
    "contactPerson": "",
    "applyVia": "formulář na jobs.cz",
-   "research": "Co dělá: služby, technologie a měřicí technika pro telekomunikace a optické sítě\nSídlo: Praha-Modřany\nPočet zaměstnanců: nevím\nPobočka v Praze: ano\nOdhadovaný roční obrat: nevím\nZajímavost: nevím"
+   "research": "Co dělá: služby, technologie a měřicí technika pro telekomunikace a optické sítě\nSídlo: Praha-Modřany\nPočet zaměstnanců: nevím\nPobočka v Praze: ano\nOdhadovaný roční obrat: nevím\nZajímavost: nevím",
+   "checked": "2026-12-28"
   },
   {
    "id": "https://arval.jobs.cz/pd/2001568189",
@@ -459,7 +507,8 @@
    "brief": "Skládání nabídek z podkladů od různých lidí a vedení zakázky od prvních podkladů po předání do realizace v IT firmě (kyberbezpečnost, software, digitalizace). HPP, IČO nebo dohoda.",
    "contactPerson": "",
    "applyVia": "formulář na jobs.cz",
-   "research": "Co dělá: kyberbezpečnost, vývoj software na míru, digitalizace a automatizace s AI\nSídlo: Praha-Chodov (Türkova)\nPočet zaměstnanců: nevím\nPobočka v Praze: ano\nOdhadovaný roční obrat: nevím\nZajímavost: podle inzerátu přes 25 let na trhu"
+   "research": "Co dělá: kyberbezpečnost, vývoj software na míru, digitalizace a automatizace s AI\nSídlo: Praha-Chodov (Türkova)\nPočet zaměstnanců: nevím\nPobočka v Praze: ano\nOdhadovaný roční obrat: nevím\nZajímavost: podle inzerátu přes 25 let na trhu",
+   "checked": "2026-12-28"
   },
   {
    "id": "https://beta.jobs.cz/nabidka/8e184928-97cd-4110-88d5-21532cdc453b/",
@@ -479,7 +528,9 @@
    "brief": "Získávání měst, obcí a škol pro chytré výdejní boxy, elektronické úřední desky a panely ve třech krajích, příprava nabídek a vyjednávání.",
    "contactPerson": "",
    "applyVia": "formulář na jobs.cz",
-   "research": "Co dělá: chytré výdejní boxy a samoobslužná řešení (OX Point) ze skupiny CONTEG\nSídlo: Praha-Nusle (pracoviště)\nPočet zaměstnanců: nevím\nPobočka v Praze: ano\nOdhadovaný roční obrat: skupina CONTEG podle médií přes 2 mld. Kč (starší údaj)\nZajímavost: CONTEG dodává i do datových center"
+   "research": "Co dělá: chytré výdejní boxy a samoobslužná řešení (OX Point) ze skupiny CONTEG\nSídlo: Praha-Nusle (pracoviště)\nPočet zaměstnanců: nevím\nPobočka v Praze: ano\nOdhadovaný roční obrat: skupina CONTEG podle médií přes 2 mld. Kč (starší údaj)\nZajímavost: CONTEG dodává i do datových center",
+   "gone": "2026-12-28",
+   "checked": "2026-12-28"
   },
   {
    "id": "https://jablotron.jobs.cz/pd/2001454253",
@@ -5155,7 +5206,7 @@
    "contactPerson": "",
    "applyVia": "formulář na jobs.cz",
    "research": "Co dělá: globální poskytovatel IT a technologických služeb (NTT DATA)\nSídlo: Tokio (Japonsko); v ČR Praha-Krč\nPočet zaměstnanců: v ČR nevím\nPobočka v Praze: ano\nOdhadovaný roční obrat: nevím\nZajímavost: stejná firma jako dřívější záznam Senior Client Manager – Public sector",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "id": "https://beta.jobs.cz/nabidka/5a8935ce-a168-4f18-92fc-9400e552b6c2/",

@@ -2,6 +2,69 @@
  "note": "Inzeráty se shodou C: neukládají se do jobs.json a znovu se nepřidávají.",
  "skipped": [
   {
+   "id": "https://www.linkedin.com/jobs/view/4497555010/",
+   "company": "Aeven",
+   "title": "Manager – Microsoft 365, Exchange, SharePoint and Printing Managed Services",
+   "loc": "Praha",
+   "also": []
+  },
+  {
+   "id": "https://www.linkedin.com/jobs/view/4506382841/",
+   "company": "Photon Energy Group",
+   "title": "Sales Engineer",
+   "loc": "Praha",
+   "also": []
+  },
+  {
+   "id": "https://www.linkedin.com/jobs/view/4506603462/",
+   "company": "Sungrow Europe",
+   "title": "C&I ESS Technical Sales Manager - Czech Republic",
+   "loc": "Praha",
+   "also": []
+  },
+  {
+   "id": "https://www.linkedin.com/jobs/view/4504756102/",
+   "company": "MID Energie",
+   "title": "B2B Sales Manager – Battery Energy Storage (BESS) & Solar PV",
+   "loc": "Praha",
+   "also": []
+  },
+  {
+   "id": "https://www.linkedin.com/jobs/view/4504744480/",
+   "company": "4fin",
+   "title": "Obchodní manažer – budoucí vedoucí vlastního týmu",
+   "loc": "Praha",
+   "also": []
+  },
+  {
+   "id": "https://beta.jobs.cz/nabidka/828f8fac-8fad-4a2d-a226-4b167b3ee43e/",
+   "company": "Contipro a.s.",
+   "title": "Obchodník pro zahraniční trhy | Geloren nebo farmaceutické suroviny",
+   "loc": "Česko",
+   "also": []
+  },
+  {
+   "id": "https://beta.jobs.cz/nabidka/44e84a62-dc9f-4382-99c3-988712c3c44b/",
+   "company": "Traditional Stocks Marketing s.r.o.",
+   "title": "Pracovník/Pracovnice call centra Fix až 55 000 Kč + bonusy",
+   "loc": "Praha-Nové Město",
+   "also": []
+  },
+  {
+   "id": "https://beta.jobs.cz/nabidka/6b58a823-092f-4ac4-a48a-1be16c1e083a/",
+   "company": "Asmodee Czech Republic s.r.o.",
+   "title": "Operations Manager (Procesy, Automatizace & ERP)",
+   "loc": "Praha-Hostavice",
+   "also": []
+  },
+  {
+   "id": "https://beta.jobs.cz/nabidka/8f0a0058-92b7-4dd2-8a9b-0cffc8784461/",
+   "company": "IZOMAT stavebniny s.r.o.",
+   "title": "OBCHODNÍ ZÁSTUPCE DO STAVEBNIN - NERATOVICE",
+   "loc": "Mělník",
+   "also": []
+  },
+  {
    "id": "https://www.linkedin.com/jobs/view/4505677167/",
    "company": "",
    "title": "(LinkedIn nabídka)",
@@ -874,7 +937,9 @@
    "company": "LPP Czech Republic",
    "title": "Regional Sales Manager MOHITO",
    "loc": "",
-   "also": []
+   "also": [
+    "https://www.linkedin.com/jobs/view/4505282932/"
+   ]
   },
   {
    "id": "https://acjobs.jobs.cz/pd/40866b61-467a-4cda-aadb-6c83a5de5c6f",
@@ -2666,7 +2731,9 @@
    "company": "Up Česká republika s.r.o.",
    "title": "Hledáme KAM (Chomutov, Ústí/Labem, Kladno)",
    "loc": "Středočeský",
-   "also": []
+   "also": [
+    "https://beta.jobs.cz/nabidka/b87ae47d-0e78-4455-a51c-7983f014f2b7/"
+   ]
   },
   {
    "id": "https://beta.jobs.cz/nabidka/baf79477-2862-4f49-86e7-56300498386c/",
@@ -2708,7 +2775,9 @@
    "company": "Rödl Consulting & Valuation, s.r.o.",
    "title": "Country Manager (ž/m/d)",
    "loc": "Středočeský",
-   "also": []
+   "also": [
+    "https://roedl.jobs.cz/pd/b1d9c905-32ae-446f-8b0e-33d0d1e308db"
+   ]
   },
   {
    "id": "https://profeskontakt.jobs.cz/pd/2001549282",
@@ -8559,14 +8628,18 @@
    "company": "IZOMAT stavebniny s.r.o.",
    "title": "OBCHODNÍ ZÁSTUPCE DO STAVEBNIN - KLADNO",
    "loc": "Kladno",
-   "also": []
+   "also": [
+    "https://beta.jobs.cz/nabidka/811a010c-780e-4fe5-a22d-b865ea1977ff/"
+   ]
   },
   {
    "id": "https://www.linkedin.com/jobs/view/4494974237/",
    "company": "IZOMAT stavebniny s.r.o.",
    "title": "OBCHODNÍ ZÁSTUPCE DO STAVEBNIN - ÚVALY",
    "loc": "Úvaly",
-   "also": []
+   "also": [
+    "https://beta.jobs.cz/nabidka/17b56404-36db-45c1-bbb3-6208cbc9cb7c/"
+   ]
   },
   {
    "id": "https://www.linkedin.com/jobs/view/4493408439/",
