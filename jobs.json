@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "jobs": [
+  {
+   "id": "https://www.linkedin.com/jobs/view/4507043011/",
+   "src": "linkedin",
+   "title": "Account Executive - Public Sector - Prague",
+   "company": "Cisco",
+   "loc": "Praha",
+   "salary": "",
+   "mode": "",
+   "url": "https://www.linkedin.com/jobs/view/4507043011/",
+   "first": "2026-12-30",
+   "note": "",
+   "fit": "A",
+   "why": "Enterprise prodej síťových a bezpečnostních technologií veřejnému sektoru (hodnoceno podle názvu, text inzerátu zatím nepřečtený).",
+   "type": "firma",
+   "contract": "",
+   "brief": "Account Executive pro veřejný sektor v Praze. Nalezeno v upozornění LinkedIn; plný text inzerátu nebyl načten, požadavky a podmínky ověř přímo v něm.",
+   "contactPerson": "",
+   "applyVia": "LinkedIn",
+   "research": "Co dělá: síťové technologie, kybernetická bezpečnost, spolupráce a software\nSídlo: San Jose, USA\nPočet zaměstnanců: cca 86 000 celosvětově (odhad, 2025)\nPobočka v Praze: ano\nOdhadovaný roční obrat: cca 57 mld. USD (fiskální rok 2025)\nZajímavost: prodej v ČR staví hlavně na partnerské síti"
+  },
   {
    "id": "https://monetplus.jobs.cz/pd/a9d47b74-cb35-4fe5-bc6c-0e78897b8a14",
    "src": "jobs",
