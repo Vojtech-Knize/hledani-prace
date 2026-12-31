@@ -3866,7 +3866,9 @@
    "company": "Katapult",
    "title": "Account Executive - Remote",
    "loc": "Evropská unie (dálkově)",
-   "also": []
+   "also": [
+    "https://www.linkedin.com/jobs/view/4506270030/"
+   ]
   },
   {
    "id": "https://www.linkedin.com/jobs/view/4432967595/",
@@ -3908,7 +3910,9 @@
    "company": "Mattoni 1873",
    "title": "Event Sales Manager pro jedničku na trhu nápojů | Mattoni 1873",
    "loc": "Praha",
-   "also": []
+   "also": [
+    "https://www.linkedin.com/jobs/view/4506529249/"
+   ]
   },
   {
    "id": "https://www.linkedin.com/jobs/view/4501236707/",
@@ -13697,6 +13701,34 @@
    "company": "Scrumworks, s.r.o.",
    "title": "Administrátor/ka obsahu na portálu pro dospělé",
    "loc": "Praha",
+   "also": []
+  },
+  {
+   "id": "https://t-mobile.jobs.cz/pd/7e5b2f2c-945c-432b-bcf7-b7b7e28008d2",
+   "company": "T-Mobile Czech Republic a.s.",
+   "title": "AI Agentic Developer (f/m)",
+   "loc": "Praha-Chodov",
+   "also": []
+  },
+  {
+   "id": "https://manpower.jobs.cz/pd/a4f8e4ae-74e9-40a4-ae4a-121454a692f5",
+   "company": "ManpowerGroup s.r.o.",
+   "title": "Obchodní zástupce pro čistírny textilu, prádelny",
+   "loc": "Praha-Žižkov",
+   "also": []
+  },
+  {
+   "id": "https://beta.jobs.cz/nabidka/f9472564-8393-4ef0-9602-eda8e494b187/",
+   "company": "Camozzi",
+   "title": "Application & Design Engineer Pneumatics",
+   "loc": "Praha",
+   "also": []
+  },
+  {
+   "id": "https://www.startupjobs.cz/nabidka/107217/sales-manager-pro-slovensko",
+   "company": "XDENT",
+   "title": "Sales Manager pro Slovensko",
+   "loc": "Bratislava",
    "also": []
   }
  ]
